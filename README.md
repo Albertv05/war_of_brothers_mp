@@ -39,5 +39,10 @@ Versión actual y cambios: ver [CHANGELOG.md](CHANGELOG.md).
 - **SCW TEAM** (mod *Spanish Civil War*): iconos de unidades, de categoría y de doctrina.
 - **Best Way / Barbedwire Studios**: Call to Arms – Gates of Hell.
 
-> Este repositorio es privado mientras no haya permiso expreso de los autores de
-> War of Brothers y del SCW TEAM para redistribuir su contenido.
+### Permisos
+
+- **SCW TEAM**: el 9-12-2026 SPANISH WARRIOR (SCW TEAM) dio el visto bueno a colaborar en este
+  mod y a compartir el repositorio con los compañeros que han trabajado en el proyecto
+  (entre ellos Nathaniel, que pasó la versión de MoWAS 2 a Gates of Hell, y Stukar, autor del
+  multijugador de la versión de MoWAS 2).
+- El repositorio sigue siendo **privado**: se comparte invitando a cada colaborador.

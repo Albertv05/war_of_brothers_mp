@@ -35,6 +35,10 @@ Mod complementario para **Call to Arms – Gates of Hell** que añade multijugad
     (`Documentos\war_of_brothers_mp_git`); en el mod solo queda un archivo `.git` de una línea,
     para que el subidor del Workshop no suba el historial.
 
+- **Subido a GitHub** como repositorio privado: `github.com/Albertv05/war_of_brothers_mp`.
+- **Permiso del SCW TEAM** (SPANISH WARRIOR, 9-12-2026) para colaborar y compartir el repositorio
+  con el equipo; anotado en los créditos del `README.md`.
+
 ### Sin probar
 - Nada de esta versión se ha probado aún en el juego.
 
