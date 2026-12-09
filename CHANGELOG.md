@@ -18,6 +18,11 @@ Mod complementario para **Call to Arms – Gates of Hell** que añade multijugad
   - Infantería 1, Infantería 2, Tanques, Vehículos, Doctrina/Oficial, Héroe y Emplazamientos.
   - Para `eng` (República, tricolor) y `ger` (Nacional, rojigualda), en tamaño grande y pequeño,
     con sus 4 estados (normal, encima, pulsado, desactivado).
+  - Añadido también `tanks(eng)` / `tanks(ger)`: es el nombre que usan las unidades del mod
+    (`b(tanks)`), y faltaba; sin él la columna de tanques seguía saliendo británica.
+  - **Ojo:** el juego tenía activada la **copia del Workshop (v0.11)** y no la carpeta local, así
+    que estos cambios no se veían. Hay que subir esta versión con el botón *Edit* del subidor
+    (o, para probar solo, activar la carpeta local y desactivar la del Workshop).
 - **Título de la doctrina sin traducir** (`latest_eng_doctrine` / `latest_ger_doctrine`): ahora
   pone *Ejército Popular de la República* y *Ejército Nacional*.
 - **Emblemas extranjeros en iconos de doctrina:**
