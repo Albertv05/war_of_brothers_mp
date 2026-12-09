@@ -32,6 +32,19 @@ Versión actual y cambios: ver [CHANGELOG.md](CHANGELOG.md).
   Nunca usar "Edit mod.info".
 - Trabaja en una rama propia y abre un *pull request*; prueba en el juego antes de pedir la fusión.
 
+## Cómo contribuir
+
+1. Pulsa **Fork** arriba a la derecha para tener tu propia copia del repositorio.
+2. Clona tu copia dentro de `Call to Arms - Gates of Hell\mods\war_of_brothers_mp`
+   (así el juego la carga directamente y puedes probar).
+3. Haz los cambios, pruébalos en el juego y anótalos en `CHANGELOG.md`.
+4. Súbelos a tu copia y abre un **Pull request** hacia este repositorio.
+
+Si vas a colaborar a menudo, pide que te añadan como colaborador y podrás trabajar aquí
+directamente, en una rama propia.
+
+Los fallos y las ideas se apuntan en la pestaña **Issues**.
+
 ## Créditos
 
 - **Spain 1936-39 – War of Brothers**: su autor. Este mod usa y adapta contenido suyo
@@ -45,4 +58,4 @@ Versión actual y cambios: ver [CHANGELOG.md](CHANGELOG.md).
   mod y a compartir el repositorio con los compañeros que han trabajado en el proyecto
   (entre ellos Nathaniel, que pasó la versión de MoWAS 2 a Gates of Hell, y Stukar, autor del
   multijugador de la versión de MoWAS 2).
-- El repositorio sigue siendo **privado**: se comparte invitando a cada colaborador.
+- El repositorio es **público** desde el 9-12-2026 para que el equipo pueda colaborar.
