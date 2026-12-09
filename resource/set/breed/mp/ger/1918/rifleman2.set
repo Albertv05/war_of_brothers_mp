@@ -1,0 +1,69 @@
+{breed
+	{behaviour soldier}
+	{skin "ranker_zamora1"}
+	{portrait nat_rifle}
+	{icon rifle}
+	{icon_priority 1}
+	{tags "soldier"}
+	{nationality spa}
+	{armors
+		{head isabellina_tassel_green}
+	}
+	{perks
+		{"rocketlauncher" lvl_1
+		}
+		{"rifle" lvl_2
+		}
+		{"pistol" lvl_2
+		}
+		{"smg" lvl_1
+		}
+		{"mgun" lvl_1
+		}
+		{"melee" lvl_3
+		}
+		{"health" "100%"
+		}
+		{"health_regeneration" "10%"
+		}
+		{"stamina" "140%"
+		}
+		{"stamina_regeneration" "100%"
+		}
+		{"vision" human
+		}
+		{"mechanic"}
+		{"tank_gun" lvl_1
+		}
+	}
+	{veterancy
+		{"lvl_1" 10
+		}
+		{"lvl_2" 20
+		}
+		{"lvl_3" 30
+		}
+		{"lvl_4" 40
+		}
+		{"lvl_5" 40
+		}
+		{"lvl_6" 40
+		}
+		{"lvl_7" 60
+		}
+		{"lvl_8" 80
+		}
+	}
+	{inventory
+		{item "rifle_rus clip ammo" 100}
+		{item "spain_gear"}
+		{item "ru_shoulderpack1_mg_brown"}
+		{item "m24_splinter grenade" 2}
+		{item "spain_accesories1"}
+		{item "bandage_ger" 3}
+		{item "sovet-ammo_green"}
+		{item "spain_mauser_m1893_b" filled}
+		{item "shovel_ger"}
+		{in_hands 7}
+	}
+}

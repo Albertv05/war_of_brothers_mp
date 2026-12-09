@@ -1,0 +1,376 @@
+msgctxt "desc/squad/inf_crate_ger"
+msgid "Ammunition crate"
+msgstr ""
+
+msgctxt "desc/squad/single_lmg(ger)"
+msgid "Machine gun team"
+msgstr ""
+
+msgctxt "desc/squad/single_officer(ger)"
+msgid "Officer"
+msgstr ""
+
+msgctxt "desc/entity/155mm_howitzershort"
+msgid "155 mm howitzer"
+msgstr ""
+
+msgctxt "desc/entity/150mm_h40_long"
+msgid "150 mm heavy howitzer"
+msgstr ""
+
+msgctxt "desc/entity/hotchkiss_mle1914"
+msgid "Hotchkiss Mle 1914"
+msgstr ""
+
+msgctxt "desc/entity/50mm_stokes"
+msgid "50 mm Valero mortar"
+msgstr ""
+
+msgctxt "desc/entity/80mm_stokes"
+msgid "81 mm Valero mortar"
+msgstr ""
+
+msgctxt "desc/entity/37mm_pak36_scw"
+msgid "3.7 cm Pak 36"
+msgstr ""
+
+msgctxt "desc/entity/84mm_fieldgun"
+msgid "Field gun"
+msgstr ""
+
+msgctxt "desc/entity/105mm_k13med"
+msgid "105 mm howitzer"
+msgstr ""
+
+msgctxt "desc/entity/opel_blitz"
+msgid "Opel Blitz"
+msgstr ""
+
+msgctxt "desc/entity/blitz3_art_ammo"
+msgid "Opel Blitz ammunition truck"
+msgstr ""
+
+msgctxt "desc/entity/blindado_tipo_bilbao_capturado"
+msgid "Bilbao armored car (captured)"
+msgstr ""
+
+msgctxt "desc/entity/panzer1b_nat"
+msgid "Panzer I"
+msgstr ""
+
+msgctxt "desc/entity/ba6_nat"
+msgid "BA-6 (captured)"
+msgstr ""
+
+msgctxt "desc/entity/bt5_nat"
+msgid "BT-5 (captured)"
+msgstr ""
+
+msgctxt "desc/entity/ft17_nat"
+msgid "Renault FT-17 (captured)"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/artilleryman"
+msgid "Artilleryman [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/leg_mg"
+msgid "Machine gunner [Legion]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/leg_nco"
+msgid "Squad leader [Legion]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/leg_rifle"
+msgid "Rifleman [Legion]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/leg_rifle2"
+msgid "Rifleman [Legion]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/leg_smg"
+msgid "SMG gunner [Legion]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/machinegun_crew"
+msgid "Machine gun crew [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/medic"
+msgid "Medic [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/mg"
+msgid "Machine gunner [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/milfe_mg"
+msgid "Machine gunner [Falange militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/milfe_nco"
+msgid "Squad leader [Falange militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/milfe_rifle"
+msgid "Rifleman [Falange militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/milfe_rifle2"
+msgid "Rifleman [Falange militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/milfe_smg"
+msgid "SMG gunner [Falange militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/nco"
+msgid "Squad leader [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/officer"
+msgid "Officer [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/pilot"
+msgid "Pilot [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/reg_mg"
+msgid "Machine gunner [Regulares]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/reg_nco"
+msgid "Squad leader [Regulares]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/reg_rifle"
+msgid "Rifleman [Regulares]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/reg_rifle2"
+msgid "Rifleman [Regulares]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/reg_smg"
+msgid "SMG gunner [Regulares]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/req_mg"
+msgid "Machine gunner [Requeté]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/req_nco"
+msgid "Squad leader [Requeté]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/req_rifle"
+msgid "Rifleman [Requeté]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/req_rifle2"
+msgid "Rifleman [Requeté]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/req_smg"
+msgid "SMG gunner [Requeté]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/rifleman"
+msgid "Rifleman [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/rifleman2"
+msgid "Rifleman [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/smg"
+msgid "SMG gunner [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/sniper"
+msgid "Sniper [Nationalist]"
+msgstr ""
+
+msgctxt "desc/human/mp/ger/1918/tank_crew"
+msgid "Tank crew [Nationalist]"
+msgstr ""
+
+msgctxt "desc/squad/inf_crate_eng"
+msgid "Ammunition crate"
+msgstr ""
+
+msgctxt "desc/squad/single_auxiliary(eng)"
+msgid "Filler riflemen"
+msgstr ""
+
+msgctxt "desc/squad/single_lmg(eng)"
+msgid "Machine gun team"
+msgstr ""
+
+msgctxt "desc/entity/120mm_k78_long"
+msgid "120 mm gun"
+msgstr ""
+
+msgctxt "desc/entity/schwarzlose_8mm"
+msgid "Schwarzlose machine gun"
+msgstr ""
+
+msgctxt "desc/entity/82mm_stokes"
+msgid "82 mm mortar"
+msgstr ""
+
+msgctxt "desc/entity/76mm_fieldgun"
+msgid "76 mm field gun"
+msgstr ""
+
+msgctxt "desc/entity/76mm_howitzer"
+msgid "76 mm howitzer"
+msgstr ""
+
+msgctxt "desc/entity/zis5_scw"
+msgid "ZiS-5 truck"
+msgstr ""
+
+msgctxt "desc/entity/fordb3000"
+msgid "Ford truck"
+msgstr ""
+
+msgctxt "desc/entity/blindado_tipo_bilbao"
+msgid "Bilbao armored car"
+msgstr ""
+
+msgctxt "desc/entity/ft17_mg"
+msgid "Renault FT-17 (MG)"
+msgstr ""
+
+msgctxt "desc/entity/ft17"
+msgid "Renault FT-17"
+msgstr ""
+
+msgctxt "desc/entity/t26_31_rep"
+msgid "T-26 twin turret"
+msgstr ""
+
+msgctxt "desc/entity/t26_33_rep"
+msgid "T-26"
+msgstr ""
+
+msgctxt "desc/entity/bt5_rep"
+msgid "BT-5"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/artilleryman"
+msgid "Artilleryman [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/car_mg"
+msgid "Machine gunner [Carabinero]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/car_nco"
+msgid "Squad leader [Carabinero]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/car_rifle"
+msgid "Rifleman [Carabinero]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/car_rifle2"
+msgid "Rifleman [Carabinero]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/car_smg"
+msgid "SMG gunner [Carabinero]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/cnt_mg"
+msgid "Machine gunner [CNT-FAI militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/cnt_nco"
+msgid "Squad leader [CNT-FAI militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/cnt_rifle"
+msgid "Rifleman [CNT-FAI militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/cnt_rifle2"
+msgid "Rifleman [CNT-FAI militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/cnt_smg"
+msgid "SMG gunner [CNT-FAI militia]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/commissar"
+msgid "Political commissar [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/ib_mg"
+msgid "Machine gunner [International Brigades]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/ib_nco"
+msgid "Squad leader [International Brigades]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/ib_rifle"
+msgid "Rifleman [International Brigades]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/ib_rifle2"
+msgid "Rifleman [International Brigades]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/ib_smg"
+msgid "SMG gunner [International Brigades]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/machinegun_crew"
+msgid "Machine gun crew [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/medic"
+msgid "Medic [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/mg"
+msgid "Machine gunner [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/nco"
+msgid "Squad leader [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/officer"
+msgid "Officer [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/pilot"
+msgid "Pilot [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/rifleman"
+msgid "Rifleman [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/rifleman2"
+msgid "Rifleman [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/smg"
+msgid "SMG gunner [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/sniper"
+msgid "Sniper [Republic]"
+msgstr ""
+
+msgctxt "desc/human/mp/eng/1918/tank_crew"
+msgid "Tank crew [Republic]"
+msgstr ""
+

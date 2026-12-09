@@ -1,0 +1,88 @@
+;SDL
+;// Spain 1936-39 - War of Brothers MP: Bando Nacional infantry
+(define "spa_ger_officer"
+	{tags "1918 %side infantry man officer"}
+	{cp -25}
+	{basic}
+	{breed}
+	{cw 20}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.4)}
+)
+(define "spa_ger_crew"
+	{tags "1918 %side infantry man"}
+	{cp 1}
+	{basic}
+	{breed}
+	{cw 0.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+(define "spa_ger_elite"
+	{tags "1918 %side infantry man"}
+	{cp 3}
+	{basic}
+	{breed}
+	{cw 2.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+(define "spa_ger_regular"
+	{tags "1918 %side infantry man"}
+	{cp 2}
+	{basic}
+	{breed}
+	{cw 1.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+(define "spa_ger_medic"
+	{tags "1918 %side infantry man"}
+	{cp 3}
+	{basic}
+	{breed}
+	{cw 0.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost -0.2)}
+)
+(define "spa_ger_militia"
+	{tags "1918 %side infantry man"}
+	{cp 1}
+	{basic}
+	{breed}
+	{cw 1}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+{"mp/ger/1918/milfe_nco"		("spa_ger_militia" side(ger) cost(6.0))}
+{"mp/ger/1918/milfe_rifle"		("spa_ger_militia" side(ger) cost(6.0))}
+{"mp/ger/1918/milfe_rifle2"		("spa_ger_militia" side(ger) cost(6.0))}
+{"mp/ger/1918/milfe_smg"		("spa_ger_militia" side(ger) cost(12.0))}
+{"mp/ger/1918/milfe_mg"		("spa_ger_militia" side(ger) cost(25.0))}
+{"mp/ger/1918/req_nco"		("spa_ger_militia" side(ger) cost(7.0))}
+{"mp/ger/1918/req_rifle"		("spa_ger_militia" side(ger) cost(7.0))}
+{"mp/ger/1918/req_rifle2"		("spa_ger_militia" side(ger) cost(7.0))}
+{"mp/ger/1918/req_smg"		("spa_ger_militia" side(ger) cost(13.0))}
+{"mp/ger/1918/req_mg"		("spa_ger_militia" side(ger) cost(28.0))}
+{"mp/ger/1918/nco"		("spa_ger_regular" side(ger) cost(8.0))}
+{"mp/ger/1918/rifleman"		("spa_ger_regular" side(ger) cost(8.0))}
+{"mp/ger/1918/rifleman2"		("spa_ger_regular" side(ger) cost(8.0))}
+{"mp/ger/1918/smg"		("spa_ger_regular" side(ger) cost(15.0))}
+{"mp/ger/1918/mg"		("spa_ger_regular" side(ger) cost(32.0))}
+{"mp/ger/1918/machinegun_crew"		("spa_ger_regular" side(ger) cost(8.0))}
+{"mp/ger/1918/leg_nco"		("spa_ger_elite" side(ger) cost(11.0))}
+{"mp/ger/1918/leg_rifle"		("spa_ger_elite" side(ger) cost(11.0))}
+{"mp/ger/1918/leg_rifle2"		("spa_ger_elite" side(ger) cost(11.0))}
+{"mp/ger/1918/leg_smg"		("spa_ger_elite" side(ger) cost(20.0))}
+{"mp/ger/1918/leg_mg"		("spa_ger_elite" side(ger) cost(45.0))}
+{"mp/ger/1918/reg_nco"		("spa_ger_elite" side(ger) cost(10.0))}
+{"mp/ger/1918/reg_rifle"		("spa_ger_elite" side(ger) cost(10.0))}
+{"mp/ger/1918/reg_rifle2"		("spa_ger_elite" side(ger) cost(10.0))}
+{"mp/ger/1918/reg_smg"		("spa_ger_elite" side(ger) cost(18.0))}
+{"mp/ger/1918/reg_mg"		("spa_ger_elite" side(ger) cost(40.0))}
+{"mp/ger/1918/artilleryman"		("spa_ger_crew" side(ger) cost(5.0))}
+{"mp/ger/1918/tank_crew"		("spa_ger_crew" side(ger) cost(4.0))}
+{"mp/ger/1918/medic"		("spa_ger_medic" side(ger) cost(40.0))}
+{"mp/ger/1918/officer"		("spa_ger_officer" side(ger) cost(125.0))}
+{"mp/ger/1918/sniper"		("spa_ger_elite" side(ger) cost(60.0))}
+{"mp/ger/1918/pilot"		("spa_ger_crew" side(ger) cost(10.0))}

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgctxt "mission/multi/3v3_esp_teruel_town/name"
+msgid "Teruel - Town"
+msgstr ""
+
+msgctxt "mission/multi/3v3_esp_teruel_town/weather_options_choices"
+msgid "Select the weather conditions for the battle:"
+msgstr ""
+
+msgctxt "mission/multi/3v3_esp_teruel_town/any_weather"
+msgid "Any weather conditions"
+msgstr ""

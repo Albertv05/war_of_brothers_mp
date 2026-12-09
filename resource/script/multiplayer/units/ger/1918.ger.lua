@@ -1,0 +1,35 @@
+Purchases["1918.ger"] = {
+	{Repeat = 0,  --infinite
+		Units = {
+			{priority = 1.0, type = {"Class3", "Infantry", "Squad",}, unit = "squad_falange(ger)"},
+			{priority = 1.0, type = {"Class3", "Infantry", "Squad",}, unit = "squad_requetes(ger)"},
+			{priority = 1.0, type = {"Class2", "Infantry", "Squad",}, unit = "squad_infanteria(ger)"},
+			{priority = 1.0, type = {"Class1", "Infantry", "Squad",}, unit = "squad_regulares(ger)"},
+			{priority = 1.0, type = {"Class1", "Infantry", "Squad",}, unit = "squad_legion(ger)"},
+			{priority = 1.0, type = {"Class3", "Infantry", "Team", "Aux",}, unit = "single_auxiliary(ger)"},
+			{priority = 1.0, type = {"Class1", "Infantry", "Team",}, unit = "single_lmg(ger)"},
+			{priority = 1.0, type = {"Class3", "Infantry", "Team", "Aux",}, unit = "single_smg(ger)"},
+			{priority = 1.0, type = {"Class2", "Cannon", "MG",}, unit = "hotchkiss_mle1914"},
+			{priority = 1.0, type = {"Class2", "Cannon", "Mortar",}, unit = "50mm_stokes"},
+			{priority = 1.0, type = {"Class1", "Cannon", "Mortar",}, unit = "80mm_stokes"},
+			{priority = 1.0, type = {"Class2", "Cannon", "AT",}, unit = "37mm_pak36_scw"},
+			{priority = 1.0, type = {"Class1", "Cannon", "Support",}, unit = "84mm_fieldgun"},
+			{priority = 1.0, type = {"Class3", "Cannon", "Artillery",}, unit = "105mm_k13med"},
+			{priority = 1.0, type = {"Class3", "Vehicle", "Unarmed", "Supply", "Ammo",}, unit = "blitz3_art_ammo"},
+			{priority = 1.0, type = {"Class2", "Armored", "MG",}, unit = "blindado_tipo_bilbao_capturado"},
+			{priority = 1.0, type = {"Class3", "Tank", "Light",}, unit = "panzer1b_nat"},
+			{priority = 1.0, type = {"Class1", "Tank", "Medium",}, unit = "t26_33"},
+			{priority = 1.0, type = {"Class1", "Doctrine", "Tier1", "Infantry", "Squad",}, unit = "doctrine_squad_tercio_1918(ger)"},
+			{priority = 1.0, type = {"Class2", "Doctrine", "Tier1", "Cannon", "Artillery",}, unit = "doctrine_155mm_nacional_1918"},
+			{priority = 1.0, type = {"Class3", "Doctrine", "Tier1", "Cannon", "Artillery",}, unit = "doctrine_150mm_nacional_1918"},
+			{priority = 1.0, type = {"Class2", "Cannon", "AA",}, unit = "20mm_flak30"},
+			{priority = 1.0, type = {"Class2", "Cannon", "Support",}, unit = "75mm_leig18"},
+			{priority = 1.0, type = {"Class3", "Cannon", "AT",}, unit = "88mm_flak18"},
+			{priority = 1.0, type = {"Class3", "Vehicle", "AA",}, unit = "blitz3_6_flak30"},
+			{priority = 1.0, type = {"Class2", "Armored", "MG",}, unit = "ba6_nat"},
+			{priority = 1.0, type = {"Class1", "Tank", "Medium",}, unit = "bt5_nat"},
+			{priority = 1.0, type = {"Class3", "Tank", "Light",}, unit = "ft17_nat"},
+			{priority = 1.0, type = {"Class1", "Infantry", "Team", "Sniper",}, unit = "single_sniper(ger)"},
+		}
+	}
+}

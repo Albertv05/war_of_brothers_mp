@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+
+msgctxt "mission/multi/2v2_esp_jarama/name"
+msgid "Jarama - Suicide Hill"
+msgstr "Jarama - La Colina del Suicidio"
+
+msgctxt "mission/multi/2v2_esp_jarama/weather_options_choices"
+msgid "Select the weather conditions for the battle:"
+msgstr "Escoja las condiciones de hora y meteorología para la batalla:"
+
+msgctxt "mission/multi/2v2_esp_jarama/any_weather"
+msgid "Any weather conditions"
+msgstr "Cualquier hora"

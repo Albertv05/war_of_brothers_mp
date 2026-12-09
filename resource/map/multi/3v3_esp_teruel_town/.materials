@@ -1,0 +1,94 @@
+{materials
+	{"mtl0"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_1a"}
+			{bump "/texture/land/goh_winter/snow_1a_nm"}
+			{specular "/texture/land/goh_winter/snow_1a_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_1a"}
+			{bump "/texture/land/goh_winter/snow_1a_nm"}
+			{specular "/texture/land/goh_winter/snow_1a_sp"}
+		}
+	}
+	{"mtl1"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+	}
+	{"mtl2"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_field1"}
+			{bump "/texture/land/goh_winter/snow_field1_nm"}
+			{specular "/texture/land/goh_winter/snow_field1_sp"}
+			{height "/texture/land/goh_winter/snow_field1_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+	}
+	{"mtl3"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_rocky"}
+			{bump "/texture/land/goh_winter/snow_rocky_nm"}
+			{specular "/texture/land/goh_winter/snow_rocky_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+	}
+	{"mtl4"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_windswept"}
+			{bump "/texture/land/goh_winter/snow_windswept_nm"}
+			{specular "/texture/land/goh_winter/snow_windswept_sp"}
+			{height "/texture/land/goh_winter/snow_windswept_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+	}
+	{"mtl5"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_rocky2"}
+			{bump "/texture/land/goh_winter/snow_rocky2_nm"}
+			{specular "/texture/land/goh_winter/snow_rocky2_sp"}
+			{height "/texture/land/goh_winter/snow_rocky2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+	}
+	{"mtl6"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/west/euro_snowrough"}
+			{bump "/texture/land/goh_winter/west/euro_snowrough_nm"}
+			{specular "/texture/land/goh_winter/west/euro_snowrough_sp"}
+			{height "/texture/land/goh_winter/west/euro_snowrough_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_dry_grass_a"}
+			{bump "/texture/land/goh_winter/snow_dry_grass_a_nm"}
+			{specular "/texture/land/goh_winter/snow_dry_grass_a_sp"}
+		}
+	}
+}

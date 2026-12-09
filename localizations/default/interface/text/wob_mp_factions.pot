@@ -1,0 +1,301 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+msgctxt "mp/army/spa_nacional"
+msgid "Nationalist Spain"
+msgstr ""
+
+msgctxt "mp/army/spa_republica"
+msgid "Spanish Republic"
+msgstr ""
+
+msgctxt "mp/alliance/spa_nacional"
+msgid "Nationalist Spain"
+msgstr ""
+
+msgctxt "mp/alliance/spa_republica"
+msgid "Spanish Republic"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_squad_tercio_1918(ger)"
+msgid "Legion shock company"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_155mm_nacional_1918"
+msgid "155mm howitzer"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_150mm_nacional_1918"
+msgid "150mm heavy howitzer"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_squad_choque_1918(eng)"
+msgid "International shock company"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_120mm_republica_1918"
+msgid "120mm gun"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_84mm_republica_1918"
+msgid "Field gun (late)"
+msgstr ""
+
+msgctxt "desc/squad/squad_falange(ger)"
+msgid "Falange Militia"
+msgstr ""
+
+msgctxt "desc/squad/squad_requetes(ger)"
+msgid "Requetes"
+msgstr ""
+
+msgctxt "desc/squad/squad_infanteria(ger)"
+msgid "Infantry"
+msgstr ""
+
+msgctxt "desc/squad/squad_regulares(ger)"
+msgid "Regulares"
+msgstr ""
+
+msgctxt "desc/squad/squad_legion(ger)"
+msgid "Spanish Legion"
+msgstr ""
+
+msgctxt "desc/squad/squad_milicia_cnt(eng)"
+msgid "CNT-FAI Militia"
+msgstr ""
+
+msgctxt "desc/squad/squad_ejercito_popular(eng)"
+msgid "Popular Army"
+msgstr ""
+
+msgctxt "desc/squad/squad_carabineros(eng)"
+msgid "Carabineros"
+msgstr ""
+
+msgctxt "desc/squad/squad_brigadas_internacionales(eng)"
+msgid "International Brigades"
+msgstr ""
+
+msgctxt "desc/squad/single_commissar(eng)"
+msgid "Political Commissar"
+msgstr ""
+
+msgctxt "desc/squad/single_smg(ger)"
+msgid "SMG Detachment"
+msgstr ""
+
+msgctxt "desc/squad/single_smg(eng)"
+msgid "SMG Detachment"
+msgstr ""
+
+msgctxt "desc/squad/hotchkiss_mle1914"
+msgid "Hotchkiss Mle 1914"
+msgstr ""
+
+msgctxt "desc/squad/schwarzlose_8mm"
+msgid "Schwarzlose 8mm"
+msgstr ""
+
+msgctxt "desc/squad/50mm_stokes"
+msgid "50mm Valero mortar"
+msgstr ""
+
+msgctxt "desc/squad/80mm_stokes"
+msgid "81mm mortar"
+msgstr ""
+
+msgctxt "desc/squad/82mm_stokes"
+msgid "82mm mortar"
+msgstr ""
+
+msgctxt "desc/squad/37mm_pak36_scw"
+msgid "3.7cm Pak 36"
+msgstr ""
+
+msgctxt "desc/squad/37mm_pak36"
+msgid "3.7cm Pak 36 (captured)"
+msgstr ""
+
+msgctxt "desc/squad/84mm_fieldgun"
+msgid "75mm field gun"
+msgstr ""
+
+msgctxt "desc/squad/105mm_k13med"
+msgid "105mm howitzer"
+msgstr ""
+
+msgctxt "desc/squad/76mm_fieldgun"
+msgid "76mm field gun"
+msgstr ""
+
+msgctxt "desc/squad/76mm_howitzer"
+msgid "76mm howitzer"
+msgstr ""
+
+msgctxt "desc/squad/107mm_k10"
+msgid "107mm gun"
+msgstr ""
+
+msgctxt "desc/squad/opel_blitz"
+msgid "Opel Blitz"
+msgstr ""
+
+msgctxt "desc/squad/blitz3_art_ammo"
+msgid "Opel Blitz (ammo)"
+msgstr ""
+
+msgctxt "desc/squad/zis5_scw"
+msgid "ZiS-5"
+msgstr ""
+
+msgctxt "desc/squad/fordb3000"
+msgid "Ford truck"
+msgstr ""
+
+msgctxt "desc/squad/blindado_tipo_bilbao"
+msgid "Bilbao armoured car"
+msgstr ""
+
+msgctxt "desc/squad/blindado_tipo_bilbao_capturado"
+msgid "Bilbao armoured car (captured)"
+msgstr ""
+
+msgctxt "desc/squad/panzer1b_nat"
+msgid "Panzer I"
+msgstr ""
+
+msgctxt "desc/squad/t26_33"
+msgid "T-26 (captured)"
+msgstr ""
+
+msgctxt "desc/squad/t26_33_rep"
+msgid "T-26"
+msgstr ""
+
+msgctxt "desc/squad/t26_31_rep"
+msgid "T-26 twin turret"
+msgstr ""
+
+msgctxt "desc/squad/bt5_rep"
+msgid "BT-5"
+msgstr ""
+
+msgctxt "desc/squad/ft17"
+msgid "Renault FT-17"
+msgstr ""
+
+msgctxt "desc/squad/ft17_mg"
+msgid "Renault FT-17 (MG)"
+msgstr ""
+
+msgctxt "desc/squad/20mm_flak30"
+msgid "2 cm Flak 30 (Condor Legion)"
+msgstr ""
+
+msgctxt "desc/squad/75mm_leig18"
+msgid "7.5 cm leIG 18"
+msgstr ""
+
+msgctxt "desc/squad/88mm_flak18"
+msgid "8.8 cm Flak 18 (Condor Legion)"
+msgstr ""
+
+msgctxt "desc/squad/blitz3_6_flak30"
+msgid "Opel Blitz with Flak 30"
+msgstr ""
+
+msgctxt "desc/squad/ba6_nat"
+msgid "BA-6 (captured)"
+msgstr ""
+
+msgctxt "desc/squad/bt5_nat"
+msgid "BT-5 (captured)"
+msgstr ""
+
+msgctxt "desc/squad/ft17_nat"
+msgid "Renault FT-17 (captured)"
+msgstr ""
+
+msgctxt "desc/squad/maxim"
+msgid "Maxim machine gun"
+msgstr ""
+
+msgctxt "desc/squad/45mm_m37"
+msgid "45 mm anti-tank gun"
+msgstr ""
+
+msgctxt "desc/squad/gaz_aaa"
+msgid "GAZ-AA truck"
+msgstr ""
+
+msgctxt "desc/squad/gaz_aaa_maximx4"
+msgid "GAZ-AA with quad Maxim"
+msgstr ""
+
+msgctxt "desc/squad/fai_m"
+msgid "FAI armored car"
+msgstr ""
+
+msgctxt "desc/squad/ba6"
+msgid "BA-6 armored car"
+msgstr ""
+
+msgctxt "mp/alliance/entente"
+msgid "Republic"
+msgstr ""
+
+msgctxt "mp/alliance/Entente"
+msgid "Republic"
+msgstr ""
+
+msgctxt "mp/alliance/centralpowers"
+msgid "Nationalist Side"
+msgstr ""
+
+msgctxt "mp/alliance/CentralPowers"
+msgid "Nationalist Side"
+msgstr ""
+
+msgctxt "desc/squad/single_sniper(ger)"
+msgid "Sniper team"
+msgstr ""
+
+msgctxt "desc/squad/single_sniper(eng)"
+msgid "Sniper team"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_bombardeo_condor_1918"
+msgid "Condor Legion air strike"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_reconocimiento_nacional_1918"
+msgid "Air reconnaissance"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_ataque_mosca_1918"
+msgid "Soviet fighter attack"
+msgstr ""
+
+msgctxt "desc/squad/doctrine_reconocimiento_republica_1918"
+msgid "Air reconnaissance"
+msgstr ""
+
+msgctxt "mp/lobby/doctrine/latest_eng_doctrine"
+msgid "Republican Army"
+msgstr ""
+
+msgctxt "mp/lobby/doctrine/latest_eng_doctrine#hint"
+msgid "Units and support of the Spanish Republic."
+msgstr ""
+
+msgctxt "mp/lobby/doctrine/latest_ger_doctrine"
+msgid "Nationalist Army"
+msgstr ""
+
+msgctxt "mp/lobby/doctrine/latest_ger_doctrine#hint"
+msgid "Units and support of the Nationalist side."
+msgstr ""

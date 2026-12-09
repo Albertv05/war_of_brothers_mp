@@ -1,0 +1,79 @@
+;// War of Brothers MP: version corregida de la Hotchkiss Mle 1914 del mod original (tapa a la suya).
+;// El original usaba {type "mgun_main"}, {LinkBone ""} y le faltaban {basic} y ("abm_mgun"),
+;// asi que la tripulacion la manejaba pero no disparaba. Se mantiene su modelo, municion y blindaje;
+;// el arma y las animaciones siguen a la Vickers del juego base.
+{game_entity
+	(include "/properties/cannon_mgun.ext")
+	{collider "cannon_small"}
+	{props "cannon_small" "round_sandbag2" "vision_cannon_minimum" "sq_mg"}
+	{Extension "hotchkiss_mle1914.mdl"}
+
+	{boarder
+		{anm "gunner"
+			{forward {end "pose_maxim_gunner" 10}}
+		}
+		{anm "commander"
+			{forward {end "pose_maxim_commander" 10}}
+		}
+		{anm "driver1"
+			{forward {end "cannon_maxim_move" 10}}
+		}
+		{anm "driver2"
+			{forward {end "walk_1hand" 10}}
+		}
+	}
+
+	{sensor
+		{visor "main"
+			{vision "cannon_main"}
+			{bone "turret"}
+		}
+	}
+
+	{extender "cannon"
+		{animation
+		;// "gunner" "commander"
+			{move "mgun_browning_driver_r" "mortar_driver_l"}
+			{fire "" "mg_maxim_commander_fire"}
+			{aim "mg_maxim_gunner_aim" "mg_maxim_commander_aim"}
+			{reload "mg_maxim_gunner_reload" "mg_maxim_commander_reload"}
+		}
+		{move {obstacle "close"}}
+		{attack {obstacle "open"}}
+	}
+
+	{extender "inventory"
+		{box
+			{clear}
+			{item "mgun_rus" 3000}
+			{item "plant" 5}
+		}
+	}
+
+	{Weaponry
+		{place "mgun"
+			{type "main"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{weapon "hotchkiss_m1909" filling "mgun_rus" 63}
+			("abm_mgun")
+			{Rotate}
+			{basic}
+		}
+	}
+
+	{Volume "body"
+		{tags "body"}
+		{able {obstacle 0}}
+		{thickness 1}
+		{component "body"}
+	}
+
+	{bone "gun_rot"
+		{limits -15 20}
+		{speed2 60}
+	}
+	{bone "turret"
+		{speed2 40}
+	}
+}

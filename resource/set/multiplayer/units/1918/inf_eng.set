@@ -1,0 +1,84 @@
+;SDL
+;// Spain 1936-39 - War of Brothers MP: Republica infantry
+(define "spa_eng_officer"
+	{tags "1918 %side infantry man officer"}
+	{cp -25}
+	{basic}
+	{breed}
+	{cw 20}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.4)}
+)
+(define "spa_eng_crew"
+	{tags "1918 %side infantry man"}
+	{cp 1}
+	{basic}
+	{breed}
+	{cw 0.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+(define "spa_eng_elite"
+	{tags "1918 %side infantry man"}
+	{cp 3}
+	{basic}
+	{breed}
+	{cw 2.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+(define "spa_eng_regular"
+	{tags "1918 %side infantry man"}
+	{cp 2}
+	{basic}
+	{breed}
+	{cw 1.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+(define "spa_eng_medic"
+	{tags "1918 %side infantry man"}
+	{cp 3}
+	{basic}
+	{breed}
+	{cw 0.5}
+	{cost (* %cost 0.8)}
+	{score (* %cost -0.2)}
+)
+(define "spa_eng_militia"
+	{tags "1918 %side infantry man"}
+	{cp 1}
+	{basic}
+	{breed}
+	{cw 1}
+	{cost (* %cost 0.8)}
+	{score (* %cost 0.05)}
+)
+{"mp/eng/1918/cnt_nco"		("spa_eng_militia" side(eng) cost(6.0))}
+{"mp/eng/1918/cnt_rifle"		("spa_eng_militia" side(eng) cost(6.0))}
+{"mp/eng/1918/cnt_rifle2"		("spa_eng_militia" side(eng) cost(6.0))}
+{"mp/eng/1918/cnt_smg"		("spa_eng_militia" side(eng) cost(12.0))}
+{"mp/eng/1918/cnt_mg"		("spa_eng_militia" side(eng) cost(25.0))}
+{"mp/eng/1918/nco"		("spa_eng_regular" side(eng) cost(8.0))}
+{"mp/eng/1918/rifleman"		("spa_eng_regular" side(eng) cost(8.0))}
+{"mp/eng/1918/rifleman2"		("spa_eng_regular" side(eng) cost(8.0))}
+{"mp/eng/1918/smg"		("spa_eng_regular" side(eng) cost(15.0))}
+{"mp/eng/1918/mg"		("spa_eng_regular" side(eng) cost(32.0))}
+{"mp/eng/1918/machinegun_crew"		("spa_eng_regular" side(eng) cost(8.0))}
+{"mp/eng/1918/car_nco"		("spa_eng_regular" side(eng) cost(9.0))}
+{"mp/eng/1918/car_rifle"		("spa_eng_regular" side(eng) cost(9.0))}
+{"mp/eng/1918/car_rifle2"		("spa_eng_regular" side(eng) cost(9.0))}
+{"mp/eng/1918/car_smg"		("spa_eng_regular" side(eng) cost(16.0))}
+{"mp/eng/1918/car_mg"		("spa_eng_regular" side(eng) cost(34.0))}
+{"mp/eng/1918/ib_nco"		("spa_eng_elite" side(eng) cost(11.0))}
+{"mp/eng/1918/ib_rifle"		("spa_eng_elite" side(eng) cost(11.0))}
+{"mp/eng/1918/ib_rifle2"		("spa_eng_elite" side(eng) cost(11.0))}
+{"mp/eng/1918/ib_smg"		("spa_eng_elite" side(eng) cost(20.0))}
+{"mp/eng/1918/ib_mg"		("spa_eng_elite" side(eng) cost(45.0))}
+{"mp/eng/1918/artilleryman"		("spa_eng_crew" side(eng) cost(5.0))}
+{"mp/eng/1918/tank_crew"		("spa_eng_crew" side(eng) cost(4.0))}
+{"mp/eng/1918/medic"		("spa_eng_medic" side(eng) cost(40.0))}
+{"mp/eng/1918/commissar"		("spa_eng_officer" side(eng) cost(60.0))}
+{"mp/eng/1918/officer"		("spa_eng_officer" side(eng) cost(125.0))}
+{"mp/eng/1918/sniper"		("spa_eng_elite" side(eng) cost(60.0))}
+{"mp/eng/1918/pilot"		("spa_eng_crew" side(eng) cost(10.0))}

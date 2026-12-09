@@ -1,0 +1,127 @@
+;SDL
+;// Republica (slot eng)
+;// ---- doctrinas
+{"doctrine_squad_choque_1918(eng)"
+	("squad_with5types_doctrine" side(eng) period(1918) c1(ib_nco:1) c2(ib_mg:2) c3(ib_smg:3) c4(ib_rifle2:2) c5(ib_rifle:2))
+	("doctrine_t1" cool(240) d(latest_eng_doctrine) cost(10))
+}
+{"doctrine_120mm_republica_1918"
+	("squad_vehicle_doctrine" side(eng) period(1918) vehicle(120mm_k78_long) crew(artilleryman:5) cw(1) cp(20))
+	("doctrine_t1" cool(360) d(latest_eng_doctrine) cost(30))
+}
+{"doctrine_84mm_republica_1918"
+	("squad_vehicle_doctrine" side(eng) period(1918) vehicle(84mm_k18_late) crew(artilleryman:4) cw(1) cp(20))
+	("doctrine_t1" cool(360) d(latest_eng_doctrine) cost(25))
+}
+{"doctrine_ataque_mosca_1918"
+	("squad_vehicle_doctrine" side(eng) period(1918) vehicle(yak1_ser69) crew(pilot:1) cw(0) cp(0))
+	("doctrine_t1" cool(360) d(latest_eng_doctrine) cost(30))
+	{action "airstrike:fab_50"}
+}
+{"doctrine_reconocimiento_republica_1918"
+	("squad_vehicle_doctrine" side(eng) period(1918) vehicle(po2) crew(pilot:1) cw(0) cp(0))
+	("doctrine_t1" cool(240) d(latest_eng_doctrine) cost(10))
+	{action "airstrike:reconnaissance_50"}
+}
+;// ---- infanteria
+("squad_with5types" side(eng) name(squad_milicia_cnt) period(1918) cd(0) ci(30) g(squad_1) c1(cnt_nco:1) c2(cnt_mg:1) c3(cnt_smg:1) c4(cnt_rifle2:3) c5(cnt_rifle:4) b(inf1) t())
+("squad_with5types" side(eng) name(squad_ejercito_popular) period(1918) cd(0) ci(0) g(squad_2) c1(nco:1) c2(mg:1) c3(smg:1) c4(rifleman2:3) c5(rifleman:4) b(inf1) t())
+("squad_with5types" side(eng) name(squad_carabineros) period(1918) cd(0) ci(30) g(squad_2) c1(car_nco:1) c2(car_mg:1) c3(car_smg:2) c4(car_rifle2:3) c5(car_rifle:3) b(inf1) t())
+("squad_with5types" side(eng) name(squad_brigadas_internacionales) period(1918) cd(120) ci(60) g(squad_3) c1(ib_nco:1) c2(ib_mg:2) c3(ib_smg:2) c4(ib_rifle2:2) c5(ib_rifle:3) b(inf1) t())
+;// ---- destacamentos
+("squad_with1types" side(eng) name(single_auxiliary) period(1918) cd(0) ci(5) g(single_rifle) c1(rifleman:2) b(inf2) t())
+("squad_with2types" side(eng) name(single_lmg) period(1918) cd(0) ci(60) g(single_mg) c1(mg:1) c2(machinegun_crew:1) b(inf2) t())
+("squad_with1types" side(eng) name(single_smg) period(1918) cd(0) ci(30) g(single_smg) c1(smg:2) b(inf2) t())
+("squad_with1types" side(eng) name(single_commissar) period(1918) cd(0) ci(90) g(single_commissar) c1(commissar:1) b(inf2) t())
+("squad_with1types" side(eng) name(single_officer) period(1918) cd(0) ci(60) g(single_officer) c1(officer:1) b(inf2) t())
+("squad_with2types" side(eng) name(single_sniper) period(1918) cd(120) ci(90) g(single_sniper) c1(sniper:1) c2(rifleman:1) b(inf2) t())
+("squad_with1types" side(eng) name(single_medic) period(1918) cd(0) ci(0) g(single_medic) c1(medic:2) b(inf2) t())
+("squad_with1types" side(eng) name(single_tankman) period(1918) cd(150) ci(150) g(single_crew) c1(tank_crew:3) b(inf2) t())
+;// ---- suministro y emplazamientos
+{"inf_crate_eng"
+	("vehicle" period(1918) cd(0) ci(30) t(supply cannon) side(eng) crew(artilleryman:2) g(supplybox) b(inf2) cw(1) cp(0)
+	cost(50))
+}
+{"schwarzlose_8mm"
+	("vehicle" period(1918) cd(0) ci(30) t(cannon) side(eng) crew(machinegun_crew:2) g(empl1) b(empl) cw(2) cp(6)
+	cost(100))
+}
+{"82mm_stokes"
+	("vehicle" period(1918) cd(120) ci(100) t(cannon) side(eng) crew(artilleryman:3) g(empl6) b(empl) cw(1) cp(10)
+	cost(300))
+}
+{"37mm_pak36"
+	("vehicle" period(1918) cd(60) ci(60) t(cannon) side(eng) crew(artilleryman:3) g(empl3) b(empl) cw(1) cp(8)
+	cost(250))
+}
+{"76mm_fieldgun"
+	("vehicle" period(1918) cd(120) ci(100) t(cannon) side(eng) crew(artilleryman:4) g(empl4) b(empl) cw(1) cp(11)
+	cost(340))
+}
+{"76mm_howitzer"
+	("vehicle" period(1918) cd(120) ci(100) t(cannon) side(eng) crew(artilleryman:4) g(empl5) b(empl) cw(1) cp(11)
+	cost(360))
+}
+{"107mm_k10"
+	("vehicle" period(1918) cd(300) ci(120) t(cannon) side(eng) crew(artilleryman:5) g(empl7) b(empl) cw(1) cp(12)
+	cost(500))
+}
+;// ---- vehiculos
+{"zis5_scw"
+	("vehicle" period(1918) cd(30) ci(30) t(vehicle) side(eng) crew(artilleryman:1) g(wheel1) b(vehicles) cw(1) cp(4)
+	cost(30))
+}
+{"fordb3000"
+	("vehicle" period(1918) cd(30) ci(30) t(vehicle) side(eng) crew(artilleryman:1) g(wheel2) b(vehicles) cw(1) cp(4)
+	cost(30))
+}
+{"blindado_tipo_bilbao"
+	("vehicle" period(1918) cd(120) ci(90) t(vehicle light) side(eng) crew(tank_crew:4) g(btr1) b(vehicles) cw(2) cp(12)
+	cost(220))
+}
+;// ---- carros
+{"ft17_mg"
+	("vehicle" period(1918) cd(120) ci(90) t(light) side(eng) crew(tank_crew:2) g(light1) b(tanks) cw(2) cp(15)
+	cost(180))
+}
+{"ft17"
+	("vehicle" period(1918) cd(150) ci(90) t(light) side(eng) crew(tank_crew:2) g(light2) b(tanks) cw(2) cp(15)
+	cost(200))
+}
+{"t26_31_rep"
+	("vehicle" period(1918) cd(240) ci(150) t(light) side(eng) crew(tank_crew:3) g(light3) b(tanks) cw(3) cp(22)
+	cost(340))
+}
+{"t26_33_rep"
+	("vehicle" period(1918) cd(360) ci(240) t(medium) side(eng) crew(tank_crew:3) g(medium1) b(tanks) cw(4) cp(30)
+	cost(480))
+}
+{"bt5_rep"
+	("vehicle" period(1918) cd(420) ci(240) t(medium) side(eng) crew(tank_crew:3) g(medium2) b(tanks) cw(4) cp(30)
+	cost(520))
+}
+;// ---- material del juego base (ayuda sovietica)
+{"maxim"
+	("vehicle" period(1918) cd(0) ci(30) t(cannon) side(eng) crew(machinegun_crew:2) g(empl2) b(empl) cw(2) cp(6)
+	cost(100))
+}
+{"45mm_m37"
+	("vehicle" period(1918) cd(60) ci(60) t(cannon) side(eng) crew(artilleryman:4) g(empl8) b(empl) cw(1) cp(7)
+	cost(230))
+}
+{"gaz_aaa"
+	("vehicle" period(1918) cd(30) ci(30) t(vehicle) side(eng) crew(artilleryman:1) g(wheel2) b(vehicles) cw(1) cp(3)
+	cost(30))
+}
+{"gaz_aaa_maximx4"
+	("vehicle" period(1918) cd(120) ci(90) t(vehicle) side(eng) crew(artilleryman:3) g(aa_truck) b(vehicles) cw(2) cp(4)
+	cost(150))
+}
+{"fai_m"
+	("vehicle" period(1918) cd(90) ci(90) t(vehicle light) side(eng) crew(tank_crew:3) g(btr3) b(vehicles) cw(2) cp(6)
+	cost(140))
+}
+{"ba6"
+	("vehicle" period(1918) cd(180) ci(120) t(vehicle light) side(eng) crew(tank_crew:4) g(btr2) b(vehicles) cw(2) cp(10)
+	cost(270))
+}

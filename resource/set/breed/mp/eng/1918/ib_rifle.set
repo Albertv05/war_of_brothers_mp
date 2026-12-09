@@ -1,0 +1,67 @@
+{breed
+	{behaviour soldier}
+	{skin "dabrowski_ranker1"}
+	{portrait dab_brig_rifle}
+	{icon rifle}
+	{icon_priority 1}
+	{tags "soldier"}
+	{nationality pol}
+	{armors
+		{head casco_adrian_verde_star}
+	}
+	{perks
+		{"rocketlauncher" lvl_1
+		}
+		{"rifle" lvl_2
+		}
+		{"pistol" lvl_2
+		}
+		{"smg" lvl_1
+		}
+		{"mgun" lvl_1
+		}
+		{"melee" lvl_3
+		}
+		{"health" "100%"
+		}
+		{"health_regeneration" "15%"
+		}
+		{"stamina" "120%"
+		}
+		{"stamina_regeneration" "120%"
+		}
+		{"vision" human
+		}
+		{"mechanic"}
+		{"tank_gun" lvl_1
+		}
+	}
+	{veterancy
+		{"lvl_1" 10
+		}
+		{"lvl_2" 20
+		}
+		{"lvl_3" 30
+		}
+		{"lvl_4" 40
+		}
+		{"lvl_5" 40
+		}
+		{"lvl_6" 40
+		}
+		{"lvl_7" 60
+		}
+		{"lvl_8" 80
+		}
+	}
+	{inventory
+		{item "rifle_rus clip ammo" 100}
+		{item "spain_accesories1"}
+		{item "bandage_ger" 3}
+		{item "f1 grenade" 2}
+		{item "mosin_m27" filled}
+		{item "brigadist_equipment1"}
+		{item "shovel_rus"}
+		{in_hands 4}
+	}
+}

@@ -1,0 +1,68 @@
+{breed
+	{behaviour soldier}
+	{skin "ranker_legion1"}
+	{portrait nat_smg}
+	{icon smg}
+	{icon_priority 1}
+	{tags "soldier"}
+	{nationality spa}
+	{armors
+		{head isabellina_tassel_1_legion}
+	}
+	{perks
+		{"rocketlauncher" lvl_1
+		}
+		{"rifle" lvl_1
+		}
+		{"pistol" lvl_2
+		}
+		{"smg" lvl_3
+		}
+		{"mgun" lvl_1
+		}
+		{"melee" lvl_3
+		}
+		{"health" "100%"
+		}
+		{"health_regeneration" "15%"
+		}
+		{"stamina" "130%"
+		}
+		{"stamina_regeneration" "125%"
+		}
+		{"vision" human
+		}
+		{"mechanic"}
+		{"tank_gun" lvl_1
+		}
+	}
+	{veterancy
+		{"lvl_1" 10
+		}
+		{"lvl_2" 20
+		}
+		{"lvl_3" 30
+		}
+		{"lvl_4" 40
+		}
+		{"lvl_5" 40
+		}
+		{"lvl_6" 40
+		}
+		{"lvl_7" 60
+		}
+		{"lvl_8" 80
+		}
+	}
+	{inventory
+		{item "spain_gear"}
+		{item "m24_splinter grenade" 2}
+		{item "spain_accesories1"}
+		{item "bandage_ger" 3}
+		{item "mp40 ammo" 240}
+		{item "ru_shoulderpack1_mg_brown"}
+		{item "erma_mp35" filled}
+		{item "shovel_ger"}
+		{in_hands 6}
+	}
+}

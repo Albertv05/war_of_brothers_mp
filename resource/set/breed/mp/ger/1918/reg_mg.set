@@ -1,0 +1,67 @@
+{breed
+	{behaviour soldier}
+	{skin "regulares_ranker1"}
+	{portrait nat_mg}
+	{icon mgun}
+	{icon_priority 1}
+	{tags "soldier"}
+	{nationality spa}
+	{armors
+		{head cap_melilla_ranker}
+	}
+	{perks
+		{"rocketlauncher" lvl_1
+		}
+		{"rifle" lvl_1
+		}
+		{"pistol" lvl_2
+		}
+		{"smg" lvl_1
+		}
+		{"mgun" lvl_2
+		}
+		{"melee" lvl_3
+		}
+		{"health" "100%"
+		}
+		{"health_regeneration" "10%"
+		}
+		{"stamina" "140%"
+		}
+		{"stamina_regeneration" "100%"
+		}
+		{"vision" human
+		}
+		{"mechanic"}
+		{"tank_gun" lvl_1
+		}
+	}
+	{veterancy
+		{"lvl_1" 10
+		}
+		{"lvl_2" 20
+		}
+		{"lvl_3" 30
+		}
+		{"lvl_4" 40
+		}
+		{"lvl_5" 40
+		}
+		{"lvl_6" 40
+		}
+		{"lvl_7" 60
+		}
+		{"lvl_8" 80
+		}
+	}
+	{inventory
+		{item "spain_gear"}
+		{item "m24_splinter grenade" 1}
+		{item "bandage_ger" 3}
+		{item "hotchkiss_m1909" filled}
+		{item "mgun_rus belt ammo" 700}
+		{item "armor_german_mg"}
+		{item "shovel_ger"}
+		{in_hands 3}
+	}
+}

@@ -1,0 +1,68 @@
+{breed
+	{behaviour soldier}
+	{skin "ranker_fe_jons2"}
+	{portrait fal_rifle}
+	{icon rifle}
+	{icon_priority 1}
+	{tags "soldier"}
+	{nationality spa}
+	{armors
+		{head isabellina_tassel_1_falange}
+	}
+	{perks
+		{"rocketlauncher" lvl_1
+		}
+		{"rifle" lvl_1
+		}
+		{"pistol" lvl_1
+		}
+		{"smg" lvl_1
+		}
+		{"mgun" lvl_1
+		}
+		{"melee" lvl_3
+		}
+		{"health" "100%"
+		}
+		{"health_regeneration" "5%"
+		}
+		{"stamina" "100%"
+		}
+		{"stamina_regeneration" "100%"
+		}
+		{"vision" human
+		}
+		{"mechanic"}
+		{"tank_gun" lvl_1
+		}
+	}
+	{veterancy
+		{"lvl_1" 10
+		}
+		{"lvl_2" 20
+		}
+		{"lvl_3" 30
+		}
+		{"lvl_4" 40
+		}
+		{"lvl_5" 40
+		}
+		{"lvl_6" 40
+		}
+		{"lvl_7" 60
+		}
+		{"lvl_8" 80
+		}
+	}
+	{inventory
+		{item "spain_mauser_m1893" filled}
+		{item "rifle_rus clip ammo" 70}
+		{item "ru_shoulderpack1_mg_brown"}
+		{item "m24_splinter grenade"}
+		{item "spain_accesories1"}
+		{item "bandage_ger" 2}
+		{item "spain_gear"}
+		{item "shovel_ger"}
+		{in_hands 0}
+	}
+}

@@ -1,0 +1,3 @@
+# Los archivos del juego se guardan tal cual, sin convertir finales de linea.
+# (El juego espera los .set, .po y .def exactamente como estan.)
+* -text

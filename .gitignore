@@ -1,0 +1,10 @@
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Copias y temporales
+*.bak
+*.tmp
+*.log
+*~

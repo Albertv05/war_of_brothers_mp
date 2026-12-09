@@ -1,0 +1,8583 @@
+{map
+	{Land
+		{Position 0 0}
+	}
+	{Clips
+		{"[auto]"
+			{world -8000 -8000 8000 8000}
+			{camera -8000 -8000 8000 8000}
+			{pather -8000 -8000 8000 8000}
+			{distance 0 0}
+			{viewAngle 0 0}
+		}
+	}
+	{Haze
+		{boundary
+			{on}
+		}
+		{altitude
+			{on 0}
+			{start 0}
+			{end 1}
+		}
+	}
+	{Ocean
+		{ww_environment_mode sea}
+		{active 0}
+		{zlevel 0}
+		{state calm}
+		{waveamount 8}
+		{wavedir 50}
+		{ww_ocean_base_color 0xff1c2b8e}
+		{ww_pollution_color 0xffffffff}
+		{ww_pollution_factor 0}
+	}
+	{GlobalTexture
+		{Diffuse "/texture/land/goh_winter/snow_1a"}
+	}
+	{Entity "euro_ruins_04" 0x1b
+		{Position 2240.61 353.7 0.04}
+		{xform zl -90.17}
+		{TexMod "win"}
+	}
+	{Entity "euro_ruins_06" 0x22
+		{Position 331.72 -1002.08 -3.01}
+		{xform zl 37.18}
+		{TexMod "win"}
+	}
+	{Entity "euro_ruins_07" 0x28
+		{Position 2553.94 -1151.39 0.01}
+		{xform zl -136.22}
+		{TexMod "win"}
+	}
+	{Entity "euro_ruins_09" 0x2d
+		{Position 464.86 -1455.86 0.01}
+		{xform zl 112.41}
+		{TexMod "win"}
+	}
+	{Entity "euro_roma_statue" 0x33
+		{Position 1722.01 1219.06 38}
+		{xform zl -79.42}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_ruin_1" 0x34
+		{Position -217.27 -1128.67}
+		{xform zl -48.97}
+	}
+	{Entity "stalingrad_ruin_2" 0x3b
+		{Position -476.16 -640.62}
+		{xform zl 136.16}
+	}
+	{Entity "stalingrad_ruin_3" 0x49
+		{Position 2320.83 -156.99}
+		{xform zl -90.54}
+	}
+	{Entity "outhouse" 0x4f
+		{Position 4035.05 -335.34}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x50
+		{Position 4027.51 -336.34 16.2}
+	}
+	{Entity "russian_house_ruin1" 0x51
+		{Position 2683.96 -1501.53}
+		{xform zl 40.21}
+	}
+	{Entity "russian_house_ruin2" 0x5a
+		{Position 2752.22 -2354.83}
+		{xform zl 135.64}
+	}
+	{Entity "russian_shed1" 0x65
+		{Position 4223.94 -587.88}
+		{xform zl -50.53}
+		{TexMod "win"}
+	}
+	{Entity "russian_wooden_house" 0x87
+		{Position 4446.89 -848.71 0}
+		{xform zl 125.81}
+		{TexMod "win"}
+	}
+	{Entity "shelter_wood_small" 0x9c
+		{Position 4595.6 -711.12}
+		{xform zl 39.68}
+		{TexMod "win"}
+	}
+	{Entity "soviet_barn" 0x9d
+		{Position 1068.65 -3695.16 80.01}
+		{TexMod "win"}
+	}
+	{Entity "soviet_rural_house1" 0xa7
+		{Position -2668 522.87 0.01}
+		{xform zl 131.89}
+		{TexMod "win"}
+	}
+	{Entity "warehouse" 0xd4
+		{Position 152.98 755.15}
+		{xform zl 136.75}
+	}
+	{Entity "well_rural" 0xe7
+		{Position -2334.62 -3701.92}
+		{xform zl 54.29}
+		{Volume "body_vol1"
+			{able {float 1}}
+		}
+		{Volume "body_vol2"
+			{able {float 1}}
+		}
+		{Volume "body_vol3"
+			{able {float 1}}
+		}
+		{Volume "body_vol4"
+			{able {float 1}}
+		}
+		{Volume "body_vol5"
+			{able {float 1}}
+		}
+		{Volume "body_vol6"
+			{able {float 1}}
+		}
+		{Volume "body_vol7"
+			{able {float 1}}
+		}
+	}
+	{Entity "chicken_house1" 0xe8
+		{Position -2632.96 -3915.14}
+		{xform zl -124.02}
+	}
+	{Entity "chicken_house2" 0xec
+		{Position 4177.58 -684.55}
+		{xform zl 40.18}
+	}
+	{Entity "eastern-europe_barns1" 0xf0
+		{Position -2311.45 -3403.25}
+		{xform zl -35.36}
+		{TexMod "win"}
+	}
+	{Entity "eastern-europe_farm" 0xfa
+		{Position 413.98 3870.91}
+		{xform zl 32.45}
+		{TexMod "win"}
+	}
+	{Entity "eastern-europe_house1" 0x113
+		{Position 3480.04 2019.89 -2.5}
+		{xform zl 20.12}
+	}
+	{Entity "bridge_001" 0x119
+		{Position -693.14 3271.69 -103.45}
+		{xform zl 85.48}
+		{TexMod "win"}
+	}
+	{Entity "dutch_bridge01" 0x11a
+		{Position -1931.03 -527.92 -75.28}
+		{xform zl 5.99 scale 1.116}
+		{TexMod "win"}
+	}
+	{Entity "factory_barracks" 0x11b
+		{Position -3290.22 -1864.98}
+		{xform zl 33.49}
+		{TexMod "win"}
+	}
+	{Entity "brick_shed" 0x12d
+		{Position -3566.34 -2872.53}
+		{xform zl 33.52}
+	}
+	{Entity "industrial_awning" 0x144
+		{Position -3639.05 -2756.63}
+		{xform zl 34.99}
+	}
+	{Entity "debris_barricade_02" 0x14c
+		{Position -210.76 -1325.89}
+	}
+	{Entity "debris_barricade_01" 0x14d
+		{Position -332.3 -1310.99}
+		{xform zl -59.74}
+	}
+	{Entity "stalingrad_debris_1" 0x151
+		{Position -259.41 -1299.43}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_2" 0x152
+		{Position 336.4 -1701.26}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_3" 0x153
+		{Position 247.73 -1610.23}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_4" 0x154
+		{Position 260 -1685.02}
+		{xform zl -112.69}
+	}
+	{Entity "trash3" 0x157
+		{Position 176.78 -1545.52}
+		{TexMod "win"}
+	}
+	{Entity "bricks_pile_01" 0x158
+		{Position 2765.62 -1521.29}
+	}
+	{Entity "debris_barricade_01" 0x159
+		{Position 2839.95 -1314.52}
+		{xform zl 13.72}
+	}
+	{Entity "bricks_pile_01" 0x15d
+		{Position 2935.65 -1238.29}
+	}
+	{Entity "armia_krajowa_barricade1" 0x15e
+		{Position -2647.45 -2329.12}
+		{xform zl 25.4}
+	}
+	{Entity "debris_b_01_1" 0x15f
+		{Position -2674 -2363.27}
+		{TexMod "win"}
+	}
+	{Entity "debris_b_01_2" 0x160
+		{Position -2708.29 -2409.55}
+		{TexMod "win"}
+	}
+	{Entity "debris_b_01_3" 0x161
+		{Position -629.64 -894.42}
+		{xform zl -76.87}
+		{TexMod "win"}
+	}
+	{Entity "zobolotny_house" 0x162
+		{Position -409.23 92.51}
+		{xform zl 48.2}
+		{TexMod "win"}
+	}
+	{Entity "watch_tower" 0x163
+		{Position -3443.45 4495 196.98}
+		{TexMod "win"}
+	}
+	{Entity "field_shower" 0x165
+		{Position -4199.46 4807.59}
+	}
+	{Entity "fly_small" 0xb6
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "debris_stone" 0x397
+		{Position -1710.35 -7241.43 368.5}
+		{xform zl 172.56 scale 1.1}
+		{TexMod "win"}
+		{DecalOrder 5}
+		{Color 0xffc2c2c2}
+		{Opacity 0.694118}
+	}
+	{Entity "dirt_lump_straight" 0x44f8
+		{Position -4084.49 -2446.94 -2.44}
+		{xform zl 29.28 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6000
+		{Position -4226.06 -2528.61 -2.44}
+		{xform zl 29.28 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6001
+		{Position -4349.06 -2603.12 -2.44}
+		{xform zl 29.28 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6002
+		{Position -4489.41 -2685.2 -2.44}
+		{xform zl 29.28 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6003
+		{Position -4615.02 -2765.52 -2.44}
+		{xform zl 29.28 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6004
+		{Position -4820.37 -2879.36 -2.44}
+		{xform zl 29.28 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6005
+		{Position -3750.24 1373.36 -2.44}
+		{xform zl 146.84 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6006
+		{Position -4414.4 1711.43 -2.44}
+		{xform zl 146.84 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6007
+		{Position -4119.98 1208.68 -2.44}
+		{xform zl 146.84 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6008
+		{Position -4858.77 1644.13 -2.44}
+		{xform zl 146.84 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6009
+		{Position -3854.37 1056.06 -2.44}
+		{xform zl 146.84 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tall-grass_01a" 0x6047
+		{Position -1674.91 -4277.25 124.53}
+		{xform zl 127.47}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x6048
+		{Position 1735.24 3083.19 5.63}
+		{xform zl -116.66 y 5.71 zw 116.82}
+		{TexMod "win"}
+	}
+	{Entity "pleten_wood" 0x168
+		{Position 411.05 -1615.76 48.75}
+		{xform zl -48.14 scale 1.5}
+		{DecalOrder 5}
+	}
+	{Entity "debris_stone" 0x16a
+		{Position 471.41 -1628.79 43.99}
+		{xform zl 168.68 scale 1.1}
+		{TexMod "win"}
+		{DecalOrder 5}
+		{Color 0xffc2c2c2}
+		{Opacity 0.694118}
+	}
+	{Entity "rubble_pile" 0x16b
+		{Position 736.29 -1546.93 44.1}
+		{xform zl 33.7}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x16c
+		{Position 419.64 -1717.81 55.72}
+		{xform zl 150.5}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x16d
+		{Position 470.66 -1691.97 104.36}
+		{xform zl -121.65}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x16e
+		{Position 652.4 -1612.79 109.23}
+		{xform zl -78.99}
+		{TexMod "winter"}
+	}
+	{Entity "sandbag_heap_straight" 0x3000
+		{Position 256.1 944.25 16.17}
+		{xform zl 142.08}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x3001
+		{Position 209.96 892.66 16.87}
+		{xform zl 139.58}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x3002
+		{Position 207.12 891.38 12.33}
+		{xform zl -132.17}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x3003
+		{Position 257.6 948.61 11.83}
+		{xform zl -132.17}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "watch_tower" 0x3004
+		{Position -826.76 -307.28 0}
+		{xform zl 139.27}
+		{TexMod "win"}
+	}
+	{Entity "45mm_pillbox" 0x3006
+		{Position -1489.69 -1065.22 0}
+		{xform zl 104.14}
+		{TexMod "win"}
+	}
+	{Entity "casemate" 0x3007
+		{Position -138.66 -1335.7}
+	}
+	{Entity "observe_regelbau" 0x300c
+		{Position -2795.83 3066.45}
+		{xform zl 54.05}
+		{TexMod "win"}
+	}
+	{Entity "barbed_wire_poles" 0x3011
+		{Position -236.95 -1384.48}
+		{xform zl 91.34}
+		{TexMod "win"}
+	}
+	{Entity "barbed_wire_poles" 0x3012
+		{Position -172.31 -1379.99}
+		{xform zl 53.16}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_czech" 0x3013
+		{Position -117.71 -1400.1}
+		{TexMod "win"}
+		{Extender "detail"
+			{random}
+		}
+	}
+	{Entity "hedgehog_wood" 0x3014
+		{Position -2926.17 3008.04}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_wood" 0x3015
+		{Position -3056.55 2991.07}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_wood" 0x3016
+		{Position -3223.26 2973.67}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_wood" 0x3017
+		{Position -3339.18 2884.86}
+		{xform zl -29.13}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_wood" 0x3018
+		{Position -3741.95 2529.44}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_wood" 0x3019
+		{Position -4060.7 2344.84}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_czech" 0x301a
+		{Position -3825.72 2322.87}
+		{TexMod "win"}
+		{Extender "detail"
+			{random}
+		}
+	}
+	{Entity "hedgehog_czech" 0x301b
+		{Position -3466.45 2627.9}
+		{xform zl -29.13}
+		{TexMod "win"}
+		{Extender "detail"
+			{random}
+		}
+	}
+	{Entity "hedgehog_czech" 0x301c
+		{Position -3070.1 2517.07}
+		{xform zl -29.13}
+		{TexMod "win"}
+		{Extender "detail"
+			{random}
+		}
+	}
+	{Entity "hedgehog_czech" 0x301d
+		{Position -4547.67 2777.04}
+		{TexMod "win"}
+		{Extender "detail"
+			{random}
+		}
+	}
+	{Entity "sj4_fort_poppius" 0x7000
+		{Position -4332.56 3964.82 199.97}
+		{xform zl 35.68}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0xb7
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "sandbag_watchtower" 0x167
+		{TexMod "win"}
+	}
+	{Entity "sandbag_watchtower" 0x169
+		{TexMod "win"}
+	}
+	{Entity "buildingruins_02" 0x178
+		{Position 1082.75 -1603.53}
+		{TexMod "win"}
+	}
+	{Entity "buildingruins_03" 0x179
+		{Position 977.29 -1573.83}
+		{xform zl 97.37}
+		{TexMod "win"}
+	}
+	{Entity "generic_ruin_02" 0x4004
+		{Position -1162.36 -783.47 0}
+		{xform zl -131.19}
+	}
+	{Entity "generic_ruin_03" 0x4007
+		{Position 393.2 1168.14 0}
+		{xform zl 69.04}
+	}
+	{Entity "generic_ruin_04" 0x400a
+		{Position 1773.47 -1939.89 0}
+		{xform zl -177.73}
+	}
+	{Entity "generic_ruin_05" 0x400d
+		{Position 2329.85 -1976.49 0}
+		{xform zl 137.8}
+	}
+	{Entity "barricades_gr02" 0x2015
+		{Position 160.39 1091.3}
+		{xform zl 166.77}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr03" 0x2016
+		{Position 271.73 1400.18}
+		{xform zl 142.7}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr05" 0x2017
+		{Position 170.26 -1622.81}
+		{xform zl 33.91}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr08" 0x2018
+		{Position 305.78 -1818.13}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr09" 0x2019
+		{Position 551.4 -1239.06}
+		{xform zl 89.92}
+		{TexMod "win"}
+	}
+	{Entity "arctic_post1" 0x201a
+		{Position -4030.17 -2380.57 25.8}
+		{TexMod "win"}
+	}
+	{Entity "arctic_post3" 0x201b
+		{Position -4640.92 -2764.39 37.75}
+		{TexMod "win"}
+	}
+	{Entity "barn002" 0x201c
+		{Position 2873.65 -1701.7 0}
+		{xform zl -47.82}
+		{TexMod "win"}
+	}
+	{Entity "dutch_water_tower" 0x605d
+		{Position 291.78 840.94}
+		{xform zl 46.17}
+		{TexMod "win"}
+	}
+	{Entity "electric_build_01" 0x605e
+		{Position -1185.93 -1032.04 0}
+		{xform zl 51.47}
+		{TexMod "win"}
+	}
+	{Entity "euro_barn_shed" 0x606f
+		{Position 3826.74 -1485.54 -0.05}
+		{xform zl -48.31}
+	}
+	{Entity "euro_chicken_hut01" 0x6078
+		{Position 4099.13 1547.26 0}
+		{xform zl -106.73}
+		{TexMod "win"}
+	}
+	{Entity "euro_grain_silo" 0x607d
+		{Position -2085.83 -3705.07}
+		{TexMod "win"}
+	}
+	{Entity "euro_grain_silo" 0x607e
+		{Position 4035.91 -1218.51}
+		{xform zl -69.74}
+		{TexMod "win"}
+	}
+	{Entity "french_farm_h01" 0x1015
+		{Position 3043.37 -1882.04 0.01}
+		{xform zl 130.81}
+		{TexMod "win"}
+	}
+	{Entity "french_farm_h02" 0x1021
+		{Position 3248.65 -1451.09 0}
+		{xform zl 135.92}
+		{TexMod "win"}
+	}
+	{Entity "french_shop" 0x104a
+		{Position 1291.01 878.1}
+		{xform zl -17.56}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates01" 0x10b1
+		{Position 3247.73 -1699.31}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates12" 0x10b2
+		{Position 3660.85 -875.99}
+		{xform zl 131.92}
+		{TexMod "win"}
+	}
+	{Entity "euro_cratesl02" 0x10b3
+		{Position 3463.35 -813.45}
+		{xform zl 131.92}
+		{TexMod "win"}
+	}
+	{Entity "euro_advert_column02" 0x10b4
+		{Position -829.55 -768.49}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3metal" 0x5000
+		{Position -1257.66 -1050.14}
+		{TexMod "win"}
+	}
+	{Entity "euro_bench01" 0x5001
+		{Position -1065.16 -428.59}
+		{xform zl -133.27}
+		{TexMod "win"}
+	}
+	{Entity "euro_cable_reel05" 0x5002
+		{Position -3184.51 -2365.44}
+		{TexMod "win"}
+	}
+	{Entity "euro_clothesline02" 0x5003
+		{Position 3054.03 -1526.19}
+	}
+	{Entity "euro_dog_house01" 0x5004
+		{Position 3281.41 -1560.61}
+		{xform zl -158.75}
+		{TexMod "win"}
+	}
+	{Entity "euro_farm_sluice01" 0x5005
+		{Position 3276.68 -1490.12}
+		{xform zl 41.7}
+		{TexMod "win"}
+	}
+	{Entity "euro_fountain01" 0x5006
+		{Position 1720.57 1218.01}
+		{TexMod "win"}
+	}
+	{Entity "euro_fountain02" 0x5007
+		{Position 1363.85 -315.57}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_bale" 0x5008
+		{Position 3720.13 -1650.68 0}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_bale" 0x5009
+		{Position 3838.64 -1423.79}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_bale" 0x500a
+		{Position 3811.49 -1424.2}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_bale" 0x500b
+		{Position 3814.13 -1451.87}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_box" 0x500c
+		{Position 4139.52 -501.78}
+		{xform zl 39.25}
+		{TexMod "win"}
+	}
+	{Entity "euro_milk_can01" 0x500d
+		{Position 3115.51 -1663.37}
+		{TexMod "win"}
+	}
+	{Entity "euro_milk_can02" 0x500e
+		{Position 4082.38 -367.37}
+		{TexMod "win"}
+	}
+	{Entity "euro_piano" 0x500f
+		{Position 1232.93 824.14}
+		{xform zl -19.28}
+	}
+	{Entity "sacks01" 0x3005
+		{Position 3964.64 -1245.68}
+		{TexMod "win"}
+	}
+	{Entity "step_ladder_01" 0x3008
+		{Position 3200.49 -1411.65}
+		{xform zl -42.67}
+	}
+	{Entity "water_pump01" 0x3009
+		{Position 3131.89 -1653.68}
+		{TexMod "win"}
+	}
+	{Entity "wood_pile1" 0x300a
+		{Position 3318.06 -1472.68}
+		{xform zl -55.97}
+		{TexMod "win"}
+	}
+	{Entity "wood_stack" 0x300b
+		{Position 3288.31 -1410.76}
+		{xform zl -42.69}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall1_curve1_r" 0x300d
+		{Position 1655.18 -143.92}
+		{xform zl 56.75}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x300e
+		{Position 1680.36 -58.23}
+		{xform zl 80.79}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3010
+		{Position 3189.15 -1901.87}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x301e
+		{Position 3245.08 -1845.41}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l2" 0x301f
+		{Position 3307.16 -1790.75}
+		{xform zl -48.87}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3020
+		{Position 3361.53 -1740.31}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3021
+		{Position 3417.46 -1683.85}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l2" 0x3022
+		{Position 3479.54 -1629.19}
+		{xform zl -48.87}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3023
+		{Position 3527.42 -1523.89}
+		{xform zl 45.52}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3024
+		{Position 3470.28 -1468.66}
+		{xform zl 45.52}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l2" 0x3025
+		{Position 3414.86 -1407.26}
+		{xform zl 41.83}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l2" 0x3026
+		{Position 3530.84 -1582.78}
+		{xform zl -48.87}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3027
+		{Position 3366.28 -1353.53}
+		{xform zl 45.52}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x3028
+		{Position 3312.6 -1296.85}
+		{xform zl 45.52}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_pole01" 0x3029
+		{Position 3078.46 -2017.68}
+		{xform zl -151.2}
+		{TexMod "win"}
+	}
+	{Entity "casemate" 0x302e
+		{Position 1608.51 437.79}
+		{xform zl 114.3}
+	}
+	{Entity "urban_fence_2" 0x202e
+		{Position -180.69 671.16}
+		{xform zl 47.25}
+		{TexMod "win"}
+	}
+	{Entity "urban_fence_2" 0x202f
+		{Position -133.5 725.34}
+		{xform zl -129.14}
+		{TexMod "win"}
+	}
+	{Entity "urban_fence_2" 0x2030
+		{Position -281.31 555.14}
+		{xform zl 47.25}
+		{TexMod "win"}
+	}
+	{Entity "urban_fence_2" 0x2031
+		{Position -234.12 609.32}
+		{xform zl -129.14}
+		{TexMod "win"}
+	}
+	{Entity "generic_ruin_08" 0x204d
+		{Position 763.41 -1229.89}
+		{xform zl 43.24}
+	}
+	{Entity "french_shop" 0x2079
+		{Position 131.33 -39.06}
+		{xform zl -135.82}
+		{TexMod "win"}
+	}
+	{Entity "buildingruins_02" 0x20b5
+		{Position 2633.27 -2255.12}
+		{xform zl -47.32}
+		{TexMod "win"}
+	}
+	{Entity "buildingruins_03" 0x20b6
+		{Position 2583.62 -2157.47}
+		{xform zl 50.04}
+		{TexMod "win"}
+	}
+	{Entity "landscape_rock_06" 0x20b7
+		{Position 3824.86 1893.38}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x20b8
+		{Position 3828.72 1883.67}
+		{xform zl -138.57}
+		{TexMod "win"}
+	}
+	{Entity "poplar_adult_02" 0x6049
+		{Position 3818.27 1870.59}
+		{TexMod "win"}
+	}
+	{Entity "fir" 0x604b
+		{Position 1421.15 423.6}
+		{TexMod "win"}
+	}
+	{Entity "pine3" 0x177
+		{Position 3677.03 993.05}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro1" 0x17a
+		{Position 4142.62 1590.38}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro1" 0x17b
+		{Position -2364.5 -3868.51}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro6" 0x17c
+		{Position -2195.37 -3472.99}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x17d
+		{Position 952.83 -3554.97}
+		{TexMod "win"}
+	}
+	{Entity "tree_european_02" 0x17e
+		{Position 768.57 -992.93}
+		{xform zl -81.75}
+		{TexMod "win"}
+	}
+	{Entity "grave_orthodox" 0x17f
+		{Position 1304.18 330.98 0}
+		{xform zl 100.74}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_straight" 0x180
+		{Position 1484.57 156.13}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_straight" 0x181
+		{Position 1540 60.95}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_straight" 0x182
+		{Position 1541.54 21.99}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_straight" 0x183
+		{Position 1487.11 -58.82}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_spread" 0x184
+		{Position 1543.87 -28.27}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_straight_heap" 0x185
+		{Position 1669.41 42.7}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_straight_heap" 0x186
+		{Position 1673.76 121.25}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_straight_heap" 0x187
+		{Position 1559.33 502.52}
+		{xform zl 38.95}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_straight_heap" 0x188
+		{Position 1641.65 378.22}
+		{xform zl 38.95}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "euro_stonewall1_curve1_r" 0x189
+		{Position 1038.84 -73.79}
+		{xform zl -82.94}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x18a
+		{Position 1050.43 25.42}
+		{xform zl 80.79}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_straight_heap" 0x18b
+		{Position 1080.67 522.14}
+		{xform zl -35.93}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_straight_heap" 0x18c
+		{Position 1037.75 187.62}
+		{xform zl -4.1}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "45mm_pillbox" 0x4010
+		{Position 1988.17 1674.02 0}
+		{xform zl 74.08}
+		{TexMod "win"}
+	}
+	{Entity "generic_ruin_04" 0x18f
+		{Position 151.99 -752.59 -5}
+		{xform zl 42.5}
+	}
+	{Entity "stalingrad_ruin_1" 0x1be
+		{Position 1102.49 -1861.18}
+		{xform zl 11.66}
+	}
+	{Entity "panzer_turm" 0x1bf
+		{Position -908.27 -1125.85 -4.98}
+		{xform zl 140.17}
+		{TexMod "win"}
+	}
+	{Entity "debris_barricade_01" 0x1c3
+		{Position -984.32 -1251.87}
+		{xform zl -59.74}
+	}
+	{Entity "sandbag_spread" 0x1c4
+		{Position -851.41 -1261.8}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_curved" 0x1c5
+		{Position -851.29 -1301.93}
+		{xform zl -73.08}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_cannon_shallow" 0x1c6
+		{Position -1217.35 -625.26}
+		{xform zl 141.5}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_structured_straight" 0x7001
+		{Position -779.62 -1263.31}
+		{xform zl -39.78}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_structured_straight" 0x7002
+		{Position -1432.75 -987.78}
+		{xform zl -39.78}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_structured_straight" 0x7003
+		{Position -1590.25 -1042.79}
+		{xform zl -77.25}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_three_bis" 0x7004
+		{Position -1407.84 -949.93}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_curved_heap" 0x7005
+		{Position -1111.65 -1005.38}
+		{xform zl -68.49}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_spread" 0x7006
+		{Position 545.43 210.81}
+		{TexMod "win"}
+	}
+	{Entity "45mm_pillbox" 0x7007
+		{Position 1143.72 472.57 0}
+		{xform zl 149.13}
+		{TexMod "win"}
+	}
+	{Entity "euro_piano" 0x7031
+		{Position 2031.2 158.95}
+		{xform zl 85.19}
+	}
+	{Entity "euro_grain_silo" 0x7033
+		{Position 1379.28 -3688.18}
+		{xform zl -69.74}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x7034
+		{Position 2763.2 -1131.47 32.83}
+		{xform zl 131.88}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x7035
+		{Position 2814.91 -1187.56 32.33}
+		{xform zl 131.88}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x7036
+		{Position 2762.93 -1136.86 37.38}
+		{xform zl 43.64}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x7037
+		{Position 2809.48 -1188.06 36.66}
+		{xform zl 46.15}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x7038
+		{Position 2802.04 -1245.46 32.33}
+		{xform zl 44.15}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x7039
+		{Position 2801.31 -1240.06 36.66}
+		{xform zl -41.57}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x703a
+		{Position 2680.95 -1342.73 32.83}
+		{xform zl 43.46}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x703b
+		{Position 2626.3 -1395.97 32.33}
+		{xform zl 43.46}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x703c
+		{Position 2675.55 -1342.61 37.38}
+		{xform zl -44.77}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x703d
+		{Position 2625.64 -1390.56 36.66}
+		{xform zl -42.26}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x703e
+		{Position 2568.08 -1384.71 32.33}
+		{xform zl -44.26}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x703f
+		{Position 2573.45 -1383.83 36.66}
+		{xform zl -129.98}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x7040
+		{Position 2880.42 -2277.76 26.33}
+		{xform zl 131.88}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x7041
+		{Position 2932.13 -2333.86 25.83}
+		{xform zl 131.88}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x7042
+		{Position 2880.15 -2283.12 30.88}
+		{xform zl 43.64}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x7043
+		{Position 2926.7 -2334.37 30.16}
+		{xform zl 46.15}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x7044
+		{Position 2919.26 -2391.75 25.83}
+		{xform zl 44.15}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x7045
+		{Position 2918.53 -2386.35 30.16}
+		{xform zl -41.57}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "urban_fence_2" 0x2800
+		{Position -333.28 498.5}
+		{xform zl 47.25}
+		{TexMod "win"}
+	}
+	{Entity "urban_fence_2" 0x2801
+		{Position -386.71 436.66}
+		{xform zl -129.14}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr08" 0x5010
+		{Position 610.52 -592.71}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr08" 0x5011
+		{Position 995.81 -2057.55}
+		{TexMod "win"}
+	}
+	{Entity "trash3" 0x5012
+		{Position 1815.74 -926.71 -7.78}
+		{xform zl -83.15}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr05" 0x5013
+		{Position 1738.22 -929.44}
+		{xform zl -49.24}
+		{TexMod "win"}
+	}
+	{Entity "generic_ruin_05" 0x5016
+		{Position 483.3 1589.21 0}
+		{xform zl -20.19}
+	}
+	{Entity "rubble_pile" 0x5017
+		{Position 963.72 -1765.47 44.1}
+		{xform zl -63.84}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x5018
+		{Position 949.3 -1673.26 20.07}
+		{xform zl 78.01}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x5019
+		{Position 2731.36 -1058.93 44.1}
+		{xform zl 33.7}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x501a
+		{Position 2669.66 -1027.18 22.97}
+		{xform zl 104.16}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x501b
+		{Position 2600.6 -956.67 41.1}
+		{xform zl 114.68}
+		{TexMod "winter"}
+	}
+	{Entity "rubble_pile" 0x501c
+		{Position 2359.49 -1196.21 44.1}
+		{xform zl 118.81}
+		{TexMod "winter"}
+	}
+	{Entity "trench_pillbox" 0x501e
+		{Position -2698 3252.45 200}
+		{xform zl 157.75}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_straight" 0x4011
+		{Position -3718.84 3762.71 200}
+		{xform zl -26.03}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_end" 0x4012
+		{Position -3682.49 3838.42 199.75}
+		{xform zl -26.54}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_straight2" 0x4013
+		{Position -3750.33 3688.95 200}
+		{xform zl -22.54}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_turn" 0x4014
+		{Position -3796.25 3628.42 200}
+		{xform zl -30.36}
+		{TexMod "win"}
+	}
+	{Entity "trench_dirt_mortar_engineer" 0x4015
+		{Position -4569.06 4547.54 199.99}
+		{xform zl 131.13}
+		{TexMod "win"}
+	}
+	{Entity "trench_dirt_mortar_engineer" 0x4017
+		{Position 1187.62 -292.21 0}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_end" 0x109d
+		{Position -3864.77 3592.73 199.99}
+		{xform zl 114.25}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_depot2" 0x604a
+		{Position -4124.63 3425.18 199.99}
+		{xform zl 33.53}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x604c
+		{Position -4248.2 3358.62 199.99}
+		{xform zl 20.73}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x604d
+		{Position -4043.61 3479.32 200}
+		{xform zl -139.87}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x604e
+		{Position -4334.87 3338.17 200}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_straight2" 0x604f
+		{Position -4466.21 3337.73 199.99}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_turn4" 0x6050
+		{Position -4604.2 3327.4 199.99}
+		{xform zl -161.92}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x6051
+		{Position -4667.98 3300.79 200}
+		{xform zl 29.03}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_straight" 0x6052
+		{Position -518.69 -1437.52 0}
+		{xform zl -113.75}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_end" 0x6053
+		{Position -441.6 -1470.83 0}
+		{xform zl -114.26}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_straight2" 0x6054
+		{Position -593.65 -1408.98 0}
+		{xform zl -110.26}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_turn" 0x6055
+		{Position -655.95 -1365.51 0}
+		{xform zl -118.07}
+		{TexMod "win"}
+	}
+	{Entity "trench_logs_end" 0x6056
+		{Position -694.34 -1298.46 0}
+		{xform zl 26.52}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_pile" 0x6057
+		{Position 831.69 -172.61}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_structured_curved_big" 0x6058
+		{Position -3780.37 3876.01}
+		{xform zl -34.74}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x6059
+		{Position -4057.41 3765.94 199}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x605a
+		{Position -4098.19 3721.68 199}
+		{xform zl -82.67}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x605b
+		{Position -4222.49 3520.54}
+		{xform zl -26.12}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x501f
+		{Position -3836.68 3819.36}
+		{xform zl -43.11}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x800
+		{Position -3895.44 3760.11}
+		{xform zl -43.11}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x801
+		{Position -4329.34 3490.99}
+		{xform zl 60.17}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x802
+		{Position -4508.27 3418.76}
+		{xform zl -78.87}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_cannon_standard" 0x803
+		{Position -4152.95 3599.16}
+		{xform zl -66.66}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "casemate" 0x9a
+		{Position -3911.74 3454.84 199.98}
+		{xform zl 42.24}
+	}
+	{Entity "sandbag_structured_curved_big" 0xa1
+		{Position -3894.86 3446.01}
+		{xform zl -34.74}
+		{TexMod "win"}
+	}
+	{Entity "45mm_pillbox" 0xa2
+		{Position -4787.04 3154.75 200.01}
+		{xform zl -26.22}
+		{TexMod "win"}
+	}
+	{Entity "trench_engineer" 0xa3
+		{Position -3789.99 3302.11 199.98}
+		{xform zl -57.46}
+		{TexMod "win"}
+	}
+	{Entity "trench_engineer" 0x7800
+		{Position -4627.09 3053.61 200}
+		{xform zl -3.91}
+		{TexMod "win"}
+	}
+	{Entity "trench_engineer" 0x20b9
+		{Position 1493.24 -396.97 0.02}
+		{xform zl -59.86}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x20ba
+		{Position 2305.01 1705.93 0}
+		{xform zl 158.17}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x20bb
+		{Position 2257.99 1724.25 0.21}
+		{xform zl 158.17}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x20bc
+		{Position 2212.27 1744.06 0.44}
+		{xform zl 158.17}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular_ramp" 0x20bd
+		{Position 2165.1 1762.89 0.89}
+		{xform zl 158.17}
+		{TexMod "win"}
+	}
+	{Entity "sand-shuttering-box_1" 0x20be
+		{Position 2005.99 1738.65 0}
+		{xform zl -18.04}
+		{TexMod "win"}
+	}
+	{Entity "trench_engineer" 0x20bf
+		{Position 2017.74 1853.92 0}
+		{xform zl 84.78}
+		{TexMod "win"}
+	}
+	{Entity "debris_barricade_01" 0x20c3
+		{Position 2367.62 1438.92}
+		{xform zl 44.44}
+	}
+	{Entity "sandbag_spread" 0x20c4
+		{Position 1736.12 1733.95}
+		{xform zl 104.18}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_curved" 0x20c5
+		{Position 2383.59 1580.16}
+		{xform zl 31.09}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_structured_straight" 0x20c6
+		{Position 2328.58 1640.18}
+		{xform zl 64.4}
+		{TexMod "win"}
+	}
+	{Entity "debris_barricade_01" 0x20ca
+		{Position 2642.91 -851.06}
+		{xform zl 112.5}
+	}
+	{Entity "sandbag_spread" 0x20cb
+		{Position 2512.56 -823.29}
+		{xform zl 172.24}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_curved" 0x20cc
+		{Position 2517.85 -783.5}
+		{xform zl 99.15}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_structured_straight" 0x20cd
+		{Position 2441.62 -812.1}
+		{xform zl 132.46}
+		{TexMod "win"}
+	}
+	{Entity "debris_barricade_01" 0x20d1
+		{Position -396.12 -1057.59}
+		{xform zl 13.72}
+	}
+	{Entity "bricks_pile_01" 0x20d2
+		{Position -300.42 -981.36}
+	}
+	{Entity "debris_barricade_01" 0x20d6
+		{Position 2300.93 -925.65}
+		{xform zl 13.72}
+	}
+	{Entity "bricks_pile_01" 0x20d7
+		{Position 2396.62 -849.42}
+	}
+	{Entity "trash3" 0x20d8
+		{Position 2325.35 -289.12 -7.78}
+		{xform zl -34.41}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr05" 0x20d9
+		{Position 2276.25 -349.17}
+		{xform zl -0.52}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates12" 0x20da
+		{Position 2270.06 -462.83}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr02" 0x20db
+		{Position 620.81 760.02}
+		{xform zl 115.76}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr02" 0x20dc
+		{Position -167.08 -585.74}
+		{xform zl -35.83}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr02" 0x20dd
+		{Position 268.89 -550.23}
+		{xform zl 89.77}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_depot2" 0x20de
+		{Position 1136.76 2215.33 0}
+		{xform zl -170.83}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x20df
+		{Position 1276.8 2224.97 0}
+		{xform zl 176.37}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x20e0
+		{Position 1040.64 2199.45 0}
+		{xform zl 15.76}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x20e1
+		{Position 1364.19 2207.84 0}
+		{xform zl 155.63}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_straight2" 0x20e2
+		{Position 1484.01 2154.05 0}
+		{xform zl 155.63}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_turn4" 0x20e3
+		{Position 1613.97 2106.52 0}
+		{xform zl -6.29}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x20e4
+		{Position 1683.05 2104.44 0}
+		{xform zl -175.33}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x20e5
+		{Position 1174.54 2099.12}
+		{xform zl 129.5}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x20e6
+		{Position 1241.97 2109.04}
+		{xform zl -103.75}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x20e7
+		{Position 1316.92 2093.56}
+		{xform zl 76.76}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_cannon_shallow" 0x20e8
+		{Position 688.23 1678.15}
+		{xform zl -23.03 y 3.16 zw 117.53}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_cannon_shallow" 0x20e9
+		{Position 1094.13 1422.29}
+		{xform zl -22.99 y 3.16 zw -23.7}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "stalingrad_debris_2" 0x20ec
+		{Position 2361.19 569.7}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_3" 0x20ed
+		{Position 2420.05 457.08}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_4" 0x20ee
+		{Position 2429.73 532.24}
+		{xform zl 50.65}
+	}
+	{Entity "trash3" 0x20ef
+		{Position 2469.48 374.75}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr05" 0x20f0
+		{Position 2497.87 446.92}
+		{xform zl -162.74}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr08" 0x20f1
+		{Position 2424.03 672.89}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_4" 0x20f4
+		{Position 2473.12 37.09}
+		{xform zl 50.65}
+	}
+	{Entity "stalingrad_debris_2" 0x20f5
+		{Position 2404.6 74.56}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_3" 0x20f6
+		{Position 2463.46 -38.05}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "trash3" 0x20f7
+		{Position 2512.87 -120.38}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr05" 0x20f8
+		{Position 2541.29 -48.21}
+		{xform zl -162.74}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr08" 0x20f9
+		{Position 2467.44 177.75}
+		{xform zl 163.34}
+		{TexMod "win"}
+	}
+	{Entity "debris_barricade_01" 0x20fd
+		{Position 2326.52 -2233.34}
+		{xform zl -18.09}
+	}
+	{Entity "bricks_pile_01" 0x20fe
+		{Position 2448.03 -2219.02}
+		{xform zl -31.8}
+	}
+	{Entity "debris_barricade_01" 0x2102
+		{Position 1965.84 -2139.67}
+		{xform zl 13.72}
+	}
+	{Entity "bricks_pile_01" 0x2103
+		{Position 2061.54 -2063.44}
+	}
+	{Entity "dirt_lump_straight" 0x2104
+		{Position 1946.84 -3145.32 -5.44}
+		{xform zl 102.7 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x2105
+		{Position 1219.81 -1785.92 -15.94}
+		{xform zl 96.85 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x2106
+		{Position 1241.78 -1928.05 -15.94}
+		{xform zl 96.85 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x2107
+		{Position 2059.71 -3601.38 -5.44}
+		{xform zl 102.7 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x2108
+		{Position 2100.87 -3744.68 -5.44}
+		{xform zl 102.7 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "arctic_post1" 0x2109
+		{Position 1898.72 -3074.32 19.95}
+		{xform zl 73.42}
+		{TexMod "win"}
+	}
+	{Entity "arctic_post3" 0x210a
+		{Position 2092.37 -3769.18 32.06}
+		{xform zl 73.42}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x210b
+		{Position 4273.25 -1095.68 -15.94}
+		{xform zl 39.18 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x210c
+		{Position 4164.94 -1190.3 -15.94}
+		{xform zl 39.18 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x210d
+		{Position -4790.97 2105.75 -2.43}
+		{xform zl -46.12 scale 1.533}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "dirt_lump_straight" 0x210e
+		{Position -4894.1 2205.99 -2.43}
+		{xform zl -46.12 scale 1.533}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x29b
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "logs_03" 0x3d2
+		{Position 3911.75 -894.38 -0.5}
+		{xform zl 175.58 y 1.66 zw 45.54}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "logs_03" 0x3d3
+		{Position 1222.61 -3532.03 75.5}
+		{xform zl 175.58 y 1.67 zw 45.55}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x3d4
+		{Position 1204.6 -3647.18 24.15}
+		{xform zl -132.28 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x2001
+		{Position 3597.69 -1814.36 1.5}
+		{xform zl -48.18}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x2002
+		{Position 3686.14 -1734.62 6.5}
+		{xform zl 134.89}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x2003
+		{Position 3684.79 -1724.32 24.48}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x2004
+		{Position 3608.86 -1798.39 2.47}
+		{xform zl 4.56 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x2005
+		{Position 3424.99 -1975.08 -6.5}
+		{xform zl -44.32}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x2008
+		{Position 3431.87 -1964.57 15.98}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x200a
+		{Position 3437.64 -1969.84 -6.13}
+		{xform zl 94.03 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x200b
+		{Position 3510.89 -1893.43 -2.5}
+		{xform zl 134.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x200c
+		{Position 3541.86 -1860.02 25}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x200d
+		{Position 3620.87 -1788.29 29.89}
+		{xform zl -46.27}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x200e
+		{Position 3522.29 -1894.58 -2.33}
+		{xform zl 123.49 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x605c
+		{Position 749.57 3563.23 1.5}
+		{xform zl -48.18}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x605f
+		{Position 838.02 3642.97 6.5}
+		{xform zl 134.89}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6060
+		{Position 836.67 3653.27 24.48}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x6061
+		{Position 760.74 3579.2 2.47}
+		{xform zl 4.56 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6062
+		{Position 576.87 3402.51 -6.5}
+		{xform zl -44.32}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6063
+		{Position 583.75 3413.02 15.98}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x6064
+		{Position 589.52 3407.75 -6.13}
+		{xform zl 94.02 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6065
+		{Position 662.77 3484.16 -2.5}
+		{xform zl 134.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6066
+		{Position 693.74 3517.57 25}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x6067
+		{Position 772.75 3589.3 29.89}
+		{xform zl -46.27}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x6068
+		{Position 674.17 3483.01 -2.33}
+		{xform zl 123.49 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6069
+		{Position 116.43 3609.96 1.5}
+		{xform zl -144.13}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x606a
+		{Position 186.57 3513.71 6.5}
+		{xform zl 38.93}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x606b
+		{Position 196.95 3513.99 24.48}
+		{xform zl -142.96}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x606c
+		{Position 131.16 3597.19 2.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x606d
+		{Position -25.49 3798.4 -6.5}
+		{xform zl -140.27}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x606e
+		{Position -15.75 3790.46 15.98}
+		{xform zl -142.96}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x6070
+		{Position -21.59 3785.27 -6.13}
+		{xform zl -1.92 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6071
+		{Position 46.79 3704.49 -2.5}
+		{xform zl 38.66}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6072
+		{Position 76.81 3670.22 25}
+		{xform zl -142.96}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x6073
+		{Position 139.96 3584.2 29.89}
+		{xform zl -142.22}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x6074
+		{Position 44.47 3693.27 -2.33}
+		{xform zl 27.53 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6075
+		{Position 247.52 4366.65 1.5}
+		{xform zl -48.18}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6076
+		{Position 335.97 4446.39 6.5}
+		{xform zl 134.89}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6077
+		{Position 334.62 4456.69 24.48}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x607a
+		{Position 258.69 4382.62 2.47}
+		{xform zl 4.56 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x607b
+		{Position 74.82 4205.93 -6.5}
+		{xform zl -44.32}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6086
+		{Position 81.69 4216.44 15.98}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x6087
+		{Position 87.47 4211.17 -6.13}
+		{xform zl 94.02 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x6088
+		{Position 160.72 4287.58 -2.5}
+		{xform zl 134.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x6089
+		{Position 191.69 4320.99 25}
+		{xform zl -47.01}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x608a
+		{Position 270.7 4392.72 29.89}
+		{xform zl -46.27}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x608b
+		{Position 172.12 4286.43 -2.33}
+		{xform zl 123.49 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3b" 0x608d
+		{Position 3263.23 2244.5 49}
+		{xform zl 150.42}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3b" 0x608e
+		{Position 3366.4 2350.36 56.52}
+		{xform zl 123.48}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x608f
+		{Position 3223.55 2083.11 38.97}
+		{xform zl 2.76}
+		{Constrain none}
+	}
+	{Entity "euro_conifer3" 0x6090
+		{Position 3179.4 1569.85 -7.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x6091
+		{Position 3175.63 2165.48 -11}
+		{xform zl 120.13}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x6092
+		{Position 3105.75 2065.12 -14.25}
+		{xform zl 124.4}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x6093
+		{Position 3240.83 2103.62 -1.5}
+		{xform zl -146.5 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x6094
+		{Position 3264.47 2212.26 7.45}
+		{xform zl -172.06 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x6095
+		{Position 3294.45 2301.84 10.48}
+		{xform zl 140.57 scale 0.907}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x6096
+		{Position 3245.35 2151.47 4.86}
+		{xform zl 52.4 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x6097
+		{Position 3124.5 -2028.51 -3}
+		{xform zl 144.77 y 0.39 zw 179.99}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x6098
+		{Position 4220.4 -897.57 -3}
+		{xform zl 144.78 y 0.4 zw 179.97}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x6099
+		{Position 1606.57 643.28 -3}
+		{xform zl 144.78 y 0.4 zw 179.97}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x609a
+		{Position 1878.32 501.38 -3}
+		{xform zl 144.78 y 0.4 zw 179.97}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates04" 0x609b
+		{Position 1190.66 -3810.4 77}
+		{xform zl -90.11}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates04" 0x609c
+		{Position 1179.5 -1576.38}
+		{xform zl 123.98}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates04" 0x609d
+		{Position 428.09 3634.35 -0.5}
+		{xform zl -55.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_clothesline02" 0x609e
+		{Position 4098.99 -993.48 -3}
+		{xform zl 91.34}
+		{Constrain none}
+	}
+	{Entity "euro_farm_awning01" 0x609f
+		{Position 3646.4 -1674.5 -0.5}
+		{xform zl 129.47}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_farm_awning01" 0x60a0
+		{Position 3573.53 2057.34 -0.5}
+		{xform zl 18.9}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01" 0x60a1
+		{Position -2777.56 565.62 -1.5}
+		{xform zl 25.93}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01" 0x60a2
+		{Position -2192.29 -3549.47 -1.5}
+		{xform zl 25.93}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates14" 0x60a3
+		{Position 4167.45 1533.34 -1}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates14" 0x60a4
+		{Position 3125.86 -1404.33 -1}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x60a5
+		{Position 2882.16 -1518.38}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x60a6
+		{Position 2938.09 -1461.92}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l2" 0x60a7
+		{Position 3000.17 -1407.26}
+		{xform zl -48.87}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x60a8
+		{Position 3054.54 -1356.82}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l3" 0x60a9
+		{Position 3110.47 -1300.36 -7}
+		{xform zl -45.18}
+		{TexMod "win"}
+	}
+	{Entity "fencewood_06_l2" 0x60aa
+		{Position 3172.55 -1245.68}
+		{xform zl -48.87}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60ab
+		{Position 3727.4 974.96 134.63}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60ac
+		{Position -1390.23 -834.15 -5.86}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60ad
+		{Position -2608.62 -3332.75 -0.36}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60ae
+		{Position -396.73 518.4 -0.36}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60af
+		{Position -765.08 -13.68 -0.36}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60b0
+		{Position 251.82 1531.03 -0.36}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x60b2
+		{Position 114.71 1122.56 -0.36}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_3" 0x1003
+		{Position 1261.05 -1396.01}
+		{xform zl 157}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr05" 0x1004
+		{Position 2088.42 -277.18}
+		{xform zl -169.06}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_4" 0x1005
+		{Position 2011.75 -17.09}
+		{xform zl 44.32}
+	}
+	{Entity "euro_barbed_fence01" 0x1006
+		{Position -2571.87 -153.06 7.5}
+		{xform zl -50.9}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x1007
+		{Position -2477.35 -81.74 9.5}
+		{xform zl 128.17}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x1008
+		{Position -2466.05 -74.55 40}
+		{xform zl -56.9}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x1009
+		{Position -2563.87 -142.09 38}
+		{xform zl -53.35}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x100a
+		{Position -2561.52 -92.39 9.5}
+		{xform zl 133.91}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x100b
+		{Position -2536.19 -113.11 8.5}
+		{xform zl 105.25 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x100c
+		{Position -2758.22 -277.12 7.5}
+		{xform zl -50.9}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x100d
+		{Position -2663.66 -205.8 9.5}
+		{xform zl 128.17}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x100e
+		{Position -2652.36 -198.61 40}
+		{xform zl -56.9}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x100f
+		{Position -2750.22 -266.15 38}
+		{xform zl -53.35}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x1010
+		{Position -2747.83 -216.45 9.5}
+		{xform zl 133.91}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x1011
+		{Position -2722.5 -237.17 8.5}
+		{xform zl 105.25 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x1012
+		{Position -2953.49 -414.81 7.5}
+		{xform zl -50.9}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x1013
+		{Position -2858.93 -343.49 9.5}
+		{xform zl 128.17}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x1014
+		{Position -2847.63 -336.3 40}
+		{xform zl -56.9}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x1017
+		{Position -2945.49 -403.84 38}
+		{xform zl -53.35}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x1018
+		{Position -2943.1 -354.14 9.5}
+		{xform zl 133.91}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x1019
+		{Position -2917.77 -374.86 8.5}
+		{xform zl 105.25 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x101a
+		{Position -3196.76 -480.14 7.5}
+		{xform zl -76.08}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x101d
+		{Position -3080.84 -455.87 9.5}
+		{xform zl 102.97}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x101e
+		{Position -3067.55 -454.17 40}
+		{xform zl -82.09}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x101f
+		{Position -3184.85 -473.62 38}
+		{xform zl -78.54}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x1020
+		{Position -3161.53 -429.67 9.5}
+		{xform zl 108.71}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x1022
+		{Position -3147.43 -459.2 8.5}
+		{xform zl 80.05 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc01" 0x1023
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc02" 0x1025
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc03" 0x1026
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc04" 0x1027
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc05" 0x1028
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc06" 0x1029
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc07" 0x102a
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc08" 0x102b
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc09" 0x102c
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc10" 0x102d
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc11" 0x102e
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc12" 0x102f
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc13" 0x1030
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc15" 0x1031
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc16" 0x1032
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc17" 0x1033
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc18" 0x1034
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc19" 0x1035
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc20" 0x1036
+		{TexMod "win"}
+	}
+	{Entity "gbn7_pc14" 0x1038
+		{TexMod "win"}
+	}
+	{Entity "ger_brbarn_07" 0x1039
+		{Position 3610.21 -1096.81 1}
+		{xform zl -138.2}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5014
+		{Position -3978.87 1460.97 7.5}
+		{xform zl -112.64}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5015
+		{Position -3871.28 1411.44 9.5}
+		{xform zl 66.42}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x501d
+		{Position -3859.6 1404.89 40}
+		{xform zl -118.64}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x5020
+		{Position -3965.42 1459.12 38}
+		{xform zl -115.09}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x5021
+		{Position -3920.51 1480.54 9.5}
+		{xform zl 72.16}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5022
+		{Position -3926.77 1448.42 8.5}
+		{xform zl 43.5 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5023
+		{Position -4176.34 1566.36 7.5}
+		{xform zl -112.64}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5024
+		{Position -4068.76 1516.82 9.5}
+		{xform zl 66.42}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x5025
+		{Position -4057.07 1510.27 40}
+		{xform zl -118.64}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x5026
+		{Position -4162.89 1564.5 38}
+		{xform zl -115.09}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x5027
+		{Position -4117.98 1585.92 9.5}
+		{xform zl 72.16}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5028
+		{Position -4124.24 1553.8 8.5}
+		{xform zl 43.5 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5029
+		{Position -4390.06 1673.18 7.5}
+		{xform zl -112.64}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x502a
+		{Position -4282.48 1623.65 9.5}
+		{xform zl 66.42}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x502b
+		{Position -4270.79 1617.1 40}
+		{xform zl -118.64}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x502c
+		{Position -4376.61 1671.33 38}
+		{xform zl -115.09}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x502d
+		{Position -4331.7 1692.75 9.5}
+		{xform zl 72.16}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x502e
+		{Position -4337.97 1660.63 8.5}
+		{xform zl 43.5 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x502f
+		{Position -3541.75 865.01 1.5}
+		{xform zl -124.92}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5030
+		{Position -3523.64 857.79 2.47}
+		{xform zl -72.18 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5031
+		{Position -3737.76 996.29 -6.5}
+		{xform zl -121.06}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x5032
+		{Position -3725.95 992 15.98}
+		{xform zl -123.75}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x5033
+		{Position -3729.76 985.18 -6.13}
+		{xform zl 17.26 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x5034
+		{Position -3638.6 931.38 -2.5}
+		{xform zl 57.86}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x5035
+		{Position -3598.98 908.89 25}
+		{xform zl -123.75}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x5036
+		{Position -3511.06 848.42 29.89}
+		{xform zl -123.02}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x5037
+		{Position -3637.11 920.02 -2.33}
+		{xform zl 46.73 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x5038
+		{Position 533.65 3380.63 -7.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x5039
+		{Position 666.49 4581.7 175.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3b" 0x503a
+		{Position 3389.98 1833.12 49}
+		{xform zl -114.5}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3b" 0x503b
+		{Position 3275.41 1926.52 56.52}
+		{xform zl -141.44}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x503c
+		{Position 3565.49 1817.54 38.97}
+		{xform zl 97.83}
+		{Constrain none}
+	}
+	{Entity "euro_conifer1" 0x503d
+		{Position 3476.44 1752.86 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x503e
+		{Position 3582.56 1692.13 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x503f
+		{Position 3604.25 1827.72 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5040
+		{Position 3421.98 1837.21 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5041
+		{Position 3330.1 1859.15 10.48}
+		{xform zl -124.35 scale 0.907}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x5042
+		{Position 3484.23 1823.54 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_grain_silo" 0x5043
+		{Position 3639 2246.12 2.5}
+		{xform zl 17.72}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5044
+		{Position 3711.44 2205.24 2.52}
+		{xform zl 110.64 scale 0.804}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5045
+		{Position 3724.42 2133.86 1.5}
+		{xform zl 142.92 scale 1.148}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5046
+		{Position 3716.8 2120.74 1.51}
+		{xform zl 49.73 scale 0.844}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5047
+		{Position 3867.9 2195.17 -1.48}
+		{xform zl -76.06 scale 0.858}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5048
+		{Position 3885.71 2255.73 -0.55}
+		{xform zl 50.71 scale 1.088}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x5049
+		{Position 3948.83 2323.28 2.5}
+		{xform zl 144.78 y 0.41 zw 179.98}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_dog_house01" 0x504a
+		{Position 3936.57 2213.79}
+		{xform zl -2.14}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x504b
+		{Position 701.59 4121.74 -1.48}
+		{xform zl 145.24 scale 0.858}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x504c
+		{Position 728.18 4064.49 -0.55}
+		{xform zl -87.98 scale 1.088}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x504d
+		{Position 725.36 3972.08 2.5}
+		{xform zl 144.77 y 0.39 zw 41.27}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_dog_house01" 0x504e
+		{Position 662.29 4062.42}
+		{xform zl -140.83}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc18" 0x504f
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc01" 0x5050
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc02" 0x5051
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc03" 0x5052
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc04" 0x5053
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc05" 0x5054
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc06" 0x5055
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc07" 0x5056
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc08" 0x5057
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc09" 0x5058
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc10" 0x5059
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc11" 0x505a
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc12" 0x505b
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc13" 0x505c
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc14" 0x505d
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc15" 0x505e
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc16" 0x505f
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc17" 0x5060
+		{TexMod "win"}
+	}
+	{Entity "e_farm002" 0x5061
+		{Position 3843.87 -561.09 3.61}
+		{xform zl 38.43}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc18" 0x5062
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc01" 0x5063
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc02" 0x5064
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc03" 0x5065
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc04" 0x5066
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc05" 0x5067
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc06" 0x5068
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc07" 0x5069
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc08" 0x506a
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc09" 0x506b
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc10" 0x506c
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc11" 0x506d
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc12" 0x506e
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc13" 0x506f
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc14" 0x5070
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc15" 0x5071
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc16" 0x5072
+		{TexMod "win"}
+	}
+	{Entity "fm2_pc17" 0x5073
+		{TexMod "win"}
+	}
+	{Entity "e_farm002" 0x5074
+		{Position 3881.12 2550.29 3.61}
+		{xform zl -0.44}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates07" 0x5075
+		{Position 4032.16 -692.85 -0.73}
+		{xform zl -59.73 y 1.99 zw 7.09}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates07" 0x5076
+		{Position 3580.03 -627.61 0.76}
+		{xform zl 90.68 y 8.52 zw -143.25}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sacks05" 0x103a
+		{Position 3512.63 -1322.31 -5}
+		{xform zl -133.88 y 5.79 zw -151.91}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sacks05" 0x103b
+		{Position 1150.91 -3442.8 76.5}
+		{xform zl -133.88 y 5.79 zw -151.92}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "logs_03" 0x103c
+		{Position -2453.47 -3652.47 -0.5}
+		{xform zl 175.58 y 1.66 zw 45.53}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "stones_snow_01" 0x103d
+		{Position 3443.28 2401.08 6.15}
+	}
+	{Entity "set_edge_win" 0x103e
+		{Position 3531.33 2399.01}
+	}
+	{Entity "set_edge_win" 0x103f
+		{Position 3738.8 1841.01}
+	}
+	{Entity "plough_lines_win_1" 0x1040
+		{Position 4197.17 2366.57}
+	}
+	{Entity "plough_lines_win_1" 0x1041
+		{Position 4201.59 2274.32}
+	}
+	{Entity "plough_lines_win_1" 0x1042
+		{Position 4195.08 2205.27}
+	}
+	{Entity "plough_lines_win_1" 0x1043
+		{Position 4198.77 2118.62}
+	}
+	{Entity "plough_lines_win_1" 0x1044
+		{Position 4206.73 2036.83}
+	}
+	{Entity "plough_lines_win_1" 0x1045
+		{Position 4205.37 1953}
+	}
+	{Entity "plough_lines_win_1" 0x5077
+		{Position 4483.64 2352.21}
+	}
+	{Entity "plough_lines_win_1" 0x5078
+		{Position 4488.06 2259.96}
+	}
+	{Entity "plough_lines_win_1" 0x5079
+		{Position 4481.54 2190.87}
+	}
+	{Entity "plough_lines_win_1" 0x507a
+		{Position 4485.25 2104.28}
+	}
+	{Entity "plough_lines_win_1" 0x507b
+		{Position 4493.2 2022.47}
+	}
+	{Entity "plough_lines_win_1" 0x507c
+		{Position 4491.84 1938.64}
+	}
+	{Entity "plough_lines_win_1" 0x507d
+		{Position 4767.89 2350.62}
+	}
+	{Entity "plough_lines_win_1" 0x507e
+		{Position 4772.31 2258.37}
+	}
+	{Entity "plough_lines_win_1" 0x507f
+		{Position 4765.79 2189.32}
+	}
+	{Entity "plough_lines_win_1" 0x5080
+		{Position 4769.5 2102.69}
+	}
+	{Entity "plough_lines_win_1" 0x5081
+		{Position 4777.45 2020.88}
+	}
+	{Entity "plough_lines_win_1" 0x5082
+		{Position 4776.09 1937.05}
+	}
+	{Entity "plough_lines_win_1" 0x5083
+		{Position 3881.05 -217.84}
+		{xform zl -55.36}
+	}
+	{Entity "plough_lines_win_1" 0x5084
+		{Position 3807.66 -273.91}
+		{xform zl -55.36}
+	}
+	{Entity "plough_lines_win_1" 0x5085
+		{Position 3747.15 -307.79}
+		{xform zl -55.36}
+	}
+	{Entity "plough_lines_win_1" 0x5086
+		{Position 3677.97 -360.08}
+		{xform zl -55.36}
+	}
+	{Entity "plough_lines_win_1" 0x5087
+		{Position 3615.18 -413.12}
+		{xform zl -55.36}
+	}
+	{Entity "plough_lines_win_1" 0x5088
+		{Position 3545.44 -459.65}
+		{xform zl -55.36}
+	}
+	{Entity "plough_lines_win_1" 0x5089
+		{Position 3711.92 13.84}
+		{xform zl -54.54}
+	}
+	{Entity "plough_lines_win_1" 0x508a
+		{Position 3639.33 -43.25}
+		{xform zl -54.54}
+	}
+	{Entity "plough_lines_win_1" 0x508b
+		{Position 3579.31 -78}
+		{xform zl -54.54}
+	}
+	{Entity "plough_lines_win_1" 0x508c
+		{Position 3510.88 -131.25}
+		{xform zl -54.54}
+	}
+	{Entity "plough_lines_win_1" 0x508d
+		{Position 3448.85 -185.19}
+		{xform zl -54.54}
+	}
+	{Entity "plough_lines_win_1" 0x508e
+		{Position 3379.78 -232.7}
+		{xform zl -54.54}
+	}
+	{Entity "euro_barbed_fence01" 0x300f
+		{Position 3429.49 -432.09 1.5}
+		{xform zl -144.13}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x302a
+		{Position 3499.63 -528.34 6.5}
+		{xform zl 38.93}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x302b
+		{Position 3510.01 -528.06 24.48}
+		{xform zl -142.96}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x302c
+		{Position 3444.22 -444.86 2.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x302d
+		{Position 3287.57 -243.65 -6.5}
+		{xform zl -140.27}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x302f
+		{Position 3297.31 -251.59 15.98}
+		{xform zl -142.96}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x3030
+		{Position 3291.47 -256.78 -6.13}
+		{xform zl -1.92 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x3031
+		{Position 3359.85 -337.56 -2.5}
+		{xform zl 38.66}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x3032
+		{Position 3389.87 -371.83 25}
+		{xform zl -142.96}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x3033
+		{Position 3453.02 -457.85 29.89}
+		{xform zl -142.22}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x3034
+		{Position 3357.53 -348.78 -2.33}
+		{xform zl 27.53 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x3035
+		{Position 3484.27 -12.1 1.5}
+		{xform zl -55.63}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x3036
+		{Position 3582.32 55.48 6.5}
+		{xform zl 127.43}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x3037
+		{Position 3582.32 65.86 24.48}
+		{xform zl -54.46}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x3038
+		{Position 3497.42 2.28 2.47}
+		{xform zl -2.88 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x3039
+		{Position 3292.16 -149.02 -6.5}
+		{xform zl -51.77}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x303a
+		{Position 3300.36 -139.49 15.98}
+		{xform zl -54.46}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x303b
+		{Position 3305.39 -145.47 -6.13}
+		{xform zl 86.57 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x303c
+		{Position 3387.94 -79.23 -2.5}
+		{xform zl 127.14}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x303d
+		{Position 3422.99 -50.12 25}
+		{xform zl -54.46}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x303e
+		{Position 3510.63 10.74 29.89}
+		{xform zl -53.72}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x303f
+		{Position 3399.09 -81.85 -2.33}
+		{xform zl 116.02 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x3040
+		{Position 3273.59 -189.2 -7.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x3041
+		{Position 3658.13 106.86 -7.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x3042
+		{Position 3588.57 -886.08 -7.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x3043
+		{Position 3628.4 -1765.99 -7.5}
+		{xform zl -54.04 scale 0.843}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3044
+		{Position 3537.52 -575.34 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3045
+		{Position 4043.31 -273.65 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3046
+		{Position 4330.44 -583.15 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3047
+		{Position 4331.69 -1050.26 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3048
+		{Position 4167.6 -1201.39 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3049
+		{Position 3462.64 -667.54 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x304a
+		{Position 3186.67 -203.06 -1.5}
+		{xform zl -51.42 scale 1.199}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x304b
+		{Position 3201.64 -103.83 -9}
+		{xform zl -123.55}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7008
+		{Position 3657.17 2713.45 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x7009
+		{Position 3719.42 2699.78 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x700a
+		{Position 3484.47 -490.63 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x700b
+		{Position 3546.72 -504.3 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x700c
+		{Position 3686.08 144.17 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x700d
+		{Position 3748.33 130.5 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x700e
+		{Position 846.78 3718.7 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x700f
+		{Position 909.03 3705.03 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7010
+		{Position -19.81 3883.07 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x7011
+		{Position 42.43 3869.4 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7012
+		{Position -2002.01 -3708.01 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x7013
+		{Position -1939.76 -3721.69 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7014
+		{Position -4286.85 -2502.52 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x7015
+		{Position -4224.6 -2516.19 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7016
+		{Position -2443.87 2.6 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x7017
+		{Position -2381.62 -11.06 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7018
+		{Position -3372.54 -490.52 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x7019
+		{Position -3310.29 -504.19 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x701a
+		{Position 3308.64 -2007.6 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x701b
+		{Position 3370.89 -2021.27 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x701c
+		{Position 4133.5 -1441.09 7.45}
+		{xform zl 136.46 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x701d
+		{Position 4074.02 -1463.99 4.86}
+		{xform zl 0.91 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x701e
+		{Position 4708.71 1855.71 1.5}
+		{xform zl -92.26}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x701f
+		{Position 4827.72 1851.46 6.5}
+		{xform zl 90.8}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7020
+		{Position 4833.91 1859.79 24.48}
+		{xform zl -91.09}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7021
+		{Position 4727.84 1859.41 2.47}
+		{xform zl -39.52 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7022
+		{Position 4472.84 1860.4 -6.5}
+		{xform zl -88.4}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7023
+		{Position 4485.09 1863.16 15.98}
+		{xform zl -91.09}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7024
+		{Position 4485.56 1855.36 -6.13}
+		{xform zl 49.93 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7025
+		{Position 4591.34 1859.29 -2.5}
+		{xform zl 90.53}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7026
+		{Position 4636.84 1861.75 25}
+		{xform zl -91.09}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x7027
+		{Position 4743.49 1858.31 29.89}
+		{xform zl -90.35}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7028
+		{Position 4598.73 1850.53 -2.33}
+		{xform zl 79.4 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7029
+		{Position 4351.21 1857.21 1.5}
+		{xform zl -94.04}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x702a
+		{Position 4470.02 1849.25 6.5}
+		{xform zl 89.02}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x702b
+		{Position 4476.48 1857.39 24.48}
+		{xform zl -92.87}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x702c
+		{Position 4370.45 1860.31 2.47}
+		{xform zl -41.3 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x702d
+		{Position 4115.6 1869.25 -6.5}
+		{xform zl -90.18}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x702e
+		{Position 4127.93 1871.63 15.98}
+		{xform zl -92.87}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x702f
+		{Position 4128.17 1863.82 -6.13}
+		{xform zl 48.15 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x704b
+		{Position 4234.02 1864.45 -2.5}
+		{xform zl 88.75}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x704c
+		{Position 4279.56 1865.49 25}
+		{xform zl -92.87}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x704f
+		{Position 4386.06 1858.73 29.89}
+		{xform zl -92.13}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7050
+		{Position 4241.13 1855.47 -2.33}
+		{xform zl 77.62 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7051
+		{Position 4438.06 2438.94 1.5}
+		{xform zl -90.23}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7052
+		{Position 4557.14 2438.87 6.5}
+		{xform zl 92.83}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7053
+		{Position 4563.04 2447.44 24.48}
+		{xform zl -89.06}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7054
+		{Position 4457.04 2443.31 2.47}
+		{xform zl -37.49 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7055
+		{Position 4202.17 2435.29 -6.5}
+		{xform zl -86.37}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7056
+		{Position 4214.31 2438.49 15.98}
+		{xform zl -89.06}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7057
+		{Position 4215.06 2430.71 -6.13}
+		{xform zl 51.96 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7058
+		{Position 4320.64 2438.37 -2.5}
+		{xform zl 92.56}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7059
+		{Position 4366.02 2442.43 25}
+		{xform zl -89.06}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x705a
+		{Position 4472.73 2442.76 29.89}
+		{xform zl -88.32}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x705b
+		{Position 4328.34 2429.87 -2.33}
+		{xform zl 81.43 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x705c
+		{Position 4742.43 2438.59 1.5}
+		{xform zl -92.97}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x705d
+		{Position 4861.38 2432.86 6.5}
+		{xform zl 90.09}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x705e
+		{Position 4867.68 2441.12 24.48}
+		{xform zl -91.8}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x705f
+		{Position 4761.61 2442.06 2.47}
+		{xform zl -40.23 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7060
+		{Position 4506.64 2446.21 -6.5}
+		{xform zl -89.11}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7061
+		{Position 4518.92 2448.82 15.98}
+		{xform zl -91.8}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7062
+		{Position 4519.29 2441.02 -6.13}
+		{xform zl 49.22 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7063
+		{Position 4625.12 2443.62 -2.5}
+		{xform zl 89.82}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7064
+		{Position 4670.64 2445.52 25}
+		{xform zl -91.8}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x7065
+		{Position 4777.25 2440.76 29.89}
+		{xform zl -91.06}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7066
+		{Position 4632.4 2434.79 -2.33}
+		{xform zl 78.69 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7067
+		{Position 4931.9 2239.61 1.5}
+		{xform zl -1.56}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7068
+		{Position 4934.7 2358.62 6.5}
+		{xform zl -178.49}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7069
+		{Position 4926.27 2364.76 24.48}
+		{xform zl -0.38}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x706a
+		{Position 4927.97 2258.7 2.47}
+		{xform zl 51.17 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x706b
+		{Position 4930.1 2003.7 -6.5}
+		{xform zl 2.29}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x706c
+		{Position 4927.18 2015.92 15.98}
+		{xform zl -0.38}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x706d
+		{Position 4934.97 2016.49 -6.13}
+		{xform zl 140.63 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x706e
+		{Position 4929.75 2122.21 -2.5}
+		{xform zl -178.76}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x706f
+		{Position 4926.74 2167.67 25}
+		{xform zl -0.38}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x7070
+		{Position 4928.87 2274.36 29.89}
+		{xform zl 0.34}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7071
+		{Position 4938.42 2129.71 -2.33}
+		{xform zl 170.1 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7072
+		{Position 4058.46 2070.58 1.5}
+		{xform zl 176.64}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7073
+		{Position 4051.93 1951.67 6.5}
+		{xform zl -0.28}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7074
+		{Position 4060.15 1945.31 24.48}
+		{xform zl 177.81}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7075
+		{Position 4061.79 2051.37 2.47}
+		{xform zl -130.61 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7076
+		{Position 4067.66 2306.31 -6.5}
+		{xform zl -179.49}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7077
+		{Position 4070.19 2294.01 15.98}
+		{xform zl 177.81}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x7078
+		{Position 4062.38 2293.68 -6.13}
+		{xform zl -41.15 scale 0.988}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x7079
+		{Position 4064.29 2187.85 -2.5}
+		{xform zl -0.55}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x707a
+		{Position 4065.87 2142.32 25}
+		{xform zl 177.81}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3d" 0x707b
+		{Position 4060.4 2035.74 29.89}
+		{xform zl 178.55}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x707c
+		{Position 4055.39 2180.62 -2.33}
+		{xform zl -11.68 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x804
+		{Position 4080.34 1873.14 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x805
+		{Position 4883.4 2443.54 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x806
+		{Position 4079.34 2364.97 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x807
+		{Position 4855.88 1856.84 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x808
+		{Position 4430.93 1815.63 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer3" 0x809
+		{Position 4396.88 1551.12 -14.25}
+		{xform zl -140.52}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x80a
+		{Position 4028.97 2070.49 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x80b
+		{Position 4144.61 2695.11 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x80c
+		{Position 57.77 4171.27 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x80d
+		{Position 638.73 3793.43 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x80e
+		{Position 932.58 3551.49 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x80f
+		{Position 4270.64 -1169.21 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x810
+		{Position 4341 -439.29 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x811
+		{Position 3327.8 -2129.36 -11}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01" 0x812
+		{Position 3685.25 -255.04 2}
+		{xform zl 25.93}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01" 0x508f
+		{Position 4376.74 2190.82 2}
+		{xform zl 94.23}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01" 0x5090
+		{Position 276.68 4145.91 2}
+		{xform zl 94.23}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01" 0x5091
+		{Position 3619.42 -1375.96 2}
+		{xform zl 94.23}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_town_wall" 0x5092
+		{Position -446.02 356.23 -43.87}
+		{xform zl 48.46}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_town_wall" 0x5093
+		{Position -594.4 187.65 -43.87}
+		{xform zl 48.46}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_town_wall" 0x5094
+		{Position -519.19 272.62 -43.9}
+		{xform zl 48.46}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_town_wall_pillar" 0x5095
+		{Position -637.51 153.53 -43.71}
+		{xform zl -132.39}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x5096
+		{Position -503.45 323.85 -26.5}
+		{xform zl -40.93 scale 0.9}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x5097
+		{Position -601.76 208.22 -25.86}
+		{xform zl -40.93 scale 0.893}
+		{Constrain none}
+	}
+	{Entity "bush_euro2" 0x5098
+		{Position -711.1 144.99 -25.59}
+		{xform zl 58.24 scale 1.5}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x5099
+		{Position -678.32 167.98 -23.36}
+		{xform zl 121.76 scale 1.036}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates01" 0x509a
+		{Position -430.09 348.73 2.5}
+		{xform zl 105.6}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_powder" 0x6800
+		{Position 446.36 3908.09 -0.03}
+		{xform zl 44.15 scale 1.08}
+	}
+	{Entity "ground_pattern_snow" 0x6801
+		{Position 3546.69 2099.62 -0.02}
+	}
+	{Entity "snow_wave" 0x6802
+		{Position 1809.23 -3378.42}
+	}
+	{Entity "debris_pile" 0x6803
+		{Position 2359.46 -180.52}
+		{TexMod "win"}
+	}
+	{Entity "destroy_winter1" 0x6804
+		{Position 2388.87 554.45}
+	}
+	{Entity "cobblestone_wrecks" 0x6805
+		{Position 377.57 585.9}
+		{xform zl 55}
+	}
+	{Entity "cobblestone_wrecks" 0x6806
+		{Position 553.82 950.48}
+		{xform zl 66.74}
+	}
+	{Entity "cobblestone_wrecks" 0x6807
+		{Position 695.05 1329.34}
+		{xform zl -112.07}
+	}
+	{Entity "cobblestone_wrecks" 0x6808
+		{Position 818.98 1665.56}
+		{xform zl 64.39}
+	}
+	{Entity "snow_ridge" 0x6809
+		{Position 404.76 1712.71 45.68}
+	}
+	{Entity "wreck_pavement_mud" 0x680a
+		{Position 923.63 2106.11}
+		{xform zl 177.05}
+	}
+	{Entity "crash_brick4" 0x680b
+		{Position -718.53 -711.31}
+	}
+	{Entity "crash_brick4" 0x680c
+		{Position -451.39 -706.11}
+	}
+	{Entity "crash_brick4" 0x680d
+		{Position -379.23 -745.39 20.96}
+	}
+	{Entity "crash_brick4" 0x680e
+		{Position -437.07 -831.99 1.51}
+	}
+	{Entity "crash_pav5" 0x680f
+		{Position 636.67 -534.28}
+	}
+	{Entity "snow_a2" 0x6810
+		{Position 3748.78 -3420.55}
+		{xform zl -60.62}
+	}
+	{Entity "snow_ridge" 0x6811
+		{Position 928.37 -2894.92}
+	}
+	{Entity "snow_ridge" 0x6812
+		{Position 3493.72 3242.01}
+		{xform zl -142.17}
+	}
+	{Entity "snow_dune" 0x6813
+		{Position 1586.85 -3014.4}
+	}
+	{Entity "rocks_pile" 0x608c
+		{Position 3982.83 1838.19}
+	}
+	{Entity "small_rocks" 0x60b5
+		{Position 3415.02 -1126.11}
+	}
+	{Entity "snow_trim_01" 0x60b6
+		{Position 1571.35 3537.51 181.88}
+	}
+	{Entity "cobblestone_wrecks" 0x60b8
+		{Position 182.48 315.16}
+		{xform zl -132.74}
+	}
+	{Entity "cobblestone_wrecks" 0x60b9
+		{Position -59.63 46.33}
+		{xform zl -132.74}
+	}
+	{Entity "cobblestone_wrecks" 0x60ba
+		{Position -306.99 -210.56}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x60bb
+		{Position -572.73 -430.76}
+		{xform zl -142.2}
+	}
+	{Entity "cobblestone_wrecks" 0x60bc
+		{Position -831.5 -666.4}
+		{xform zl -132.74}
+	}
+	{Entity "destroy_winter1" 0x60bd
+		{Position -1258.01 -1084.13}
+	}
+	{Entity "destroy_winter1" 0x60be
+		{Position -933.82 -585.46}
+	}
+	{Entity "destroy_winter1" 0x60bf
+		{Position -610.28 -944.51}
+	}
+	{Entity "destroy_winter1" 0x60c0
+		{Position -929.55 -1308.13}
+	}
+	{Entity "destroy_winter1" 0x60c1
+		{Position -359.58 -1127.93 0}
+	}
+	{Entity "stonechip1" 0x60c2
+		{Position 185.77 -1218.68 6.99}
+	}
+	{Entity "crash_brick3b" 0x60c3
+		{Position -1059.47 -1217.41}
+	}
+	{Entity "crash_brick3b" 0x60c4
+		{Position 967.81 -2026.52}
+	}
+	{Entity "crash_brick3b" 0x60c5
+		{Position 1198.05 -1579.11}
+	}
+	{Entity "crash_brick3b" 0x60c6
+		{Position 1015.33 -2085.07}
+	}
+	{Entity "trench_engineer" 0x60c7
+		{Position 2210.42 4000.59 198}
+		{xform zl -96.96}
+		{TexMod "win"}
+	}
+	{Entity "trench_engineer" 0x60c8
+		{Position 2701.52 3957.65 198.98}
+		{xform zl -90.41}
+		{TexMod "win"}
+	}
+	{Entity "trench_engineer" 0x60c9
+		{Position 1863.44 3756.6 191.98}
+		{xform zl -57.46}
+		{TexMod "win"}
+	}
+	{Entity "trench_pillbox" 0x60ca
+		{Position 3396.97 3347.34 199}
+		{xform zl 100.35}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x60cb
+		{Position 2163.62 4468.71 198}
+		{xform zl -48.1}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x60cc
+		{Position 2103.46 4469.52 198}
+		{xform zl -130.77}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_watchtower" 0x60cd
+		{TexMod "win"}
+	}
+	{Entity "watch_tower" 0x60ce
+		{Position 3627.81 3859.07 198.98}
+		{xform zl -95.35}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x60cf
+		{Position 2091.18 3913.04}
+		{xform zl -26.12}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x60d0
+		{Position 1984.33 3883.49}
+		{xform zl 60.17}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x60d1
+		{Position 2528.31 4046.36}
+		{xform zl -26.12}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x60d2
+		{Position 2421.46 4016.81}
+		{xform zl 60.17}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x60d3
+		{Position 2385.17 895.59}
+		{xform zl 64.92}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x60d4
+		{Position 2416.67 789.3}
+		{xform zl 151.21}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x60d5
+		{Position 2114.87 -1220.5 -1}
+		{xform zl -178.91}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x60d6
+		{Position 2154.83 -1175.49 -2.8}
+		{xform zl 98.41}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x60d7
+		{Position 578.24 -774.57 -1}
+		{xform zl 86.47}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_framed_curved" 0x60d8
+		{Position 619.9 -818.01 -1}
+		{xform zl 3.8}
+		{TexMod "win"}
+	}
+	{Entity "barricades_gr02" 0x4002
+		{Position 521.03 138}
+		{xform zl -40.66}
+		{TexMod "win"}
+	}
+	{Entity "debris_barricade_01" 0x4008
+		{Position 2246.11 49.74}
+		{xform zl 44.44}
+	}
+	{Entity "debris_barricade_01" 0x400e
+		{Position 2631.78 -1558.89}
+		{xform zl -92.19}
+	}
+	{Entity "debris_barricade_01" 0x4019
+		{Position 2679.08 -2146.7}
+		{xform zl 91.58}
+	}
+	{Entity "snow_ground" 0x401a
+		{Position 4163.98 -605.99}
+	}
+	{Entity "snow_groove2" 0x3d5
+		{Position 4003.59 -289.07}
+	}
+	{Entity "snow_ground" 0x3d6
+		{Position 4005.88 -1220.31}
+	}
+	{Entity "sand_snow" 0x3d7
+		{Position 4604.5 -692.75}
+		{xform zl 29.43}
+	}
+	{Entity "euro_snow_road1" 0x3d8
+		{Position -1992.23 4878.24}
+		{xform zl -43.33}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3d9
+		{Position -1857.6 4759.77}
+		{xform zl -43.33}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3da
+		{Position -2147.67 5017.42 0.03}
+		{xform zl -43.33}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3db
+		{Position -4757.94 1782.27 -15.67}
+		{xform zl -34.89}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3dc
+		{Position -4607.39 1684.85}
+		{xform zl -34.89}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3dd
+		{Position -4932.13 1897.13 -8.12}
+		{xform zl -34.89}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3de
+		{Position -4262.9 1472.74}
+		{xform zl -32.75}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3df
+		{Position -4108.81 1380.99}
+		{xform zl -32.75}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e0
+		{Position -4441.23 1581.04 -12.97}
+		{xform zl -32.75}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e1
+		{Position -3756.36 1173.06}
+		{xform zl -30.98}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e2
+		{Position -3599.52 1086.12}
+		{xform zl -30.98}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e3
+		{Position -3937.96 1275.8 -12.61}
+		{xform zl -30.98}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e7
+		{Position -4668.63 -3003.08}
+		{xform zl 31.8}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e8
+		{Position -4519.62 -2903.3}
+		{xform zl 31.8}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3e9
+		{Position -4843 -3117.66 0.03}
+		{xform zl 31.8}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3ea
+		{Position -4181.04 -2677.79}
+		{xform zl 32.16}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3eb
+		{Position -4032.63 -2577.12}
+		{xform zl 32.16}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3ec
+		{Position -4354.73 -2793.41 -17.7}
+		{xform zl 32.16}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3ed
+		{Position -3683.87 -2349.29}
+		{xform zl 31.8}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3ee
+		{Position -3534.86 -2249.51}
+		{xform zl 31.8}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3ef
+		{Position -3858.24 -2463.87 0.03}
+		{xform zl 31.8}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f0
+		{Position -3196.29 -2024}
+		{xform zl 32.16}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f1
+		{Position -3047.87 -1923.34}
+		{xform zl 32.16}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f2
+		{Position -3369.97 -2139.62 -17.7}
+		{xform zl 32.16}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f3
+		{Position 2356.02 -3969.89}
+		{xform zl 101.6}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f4
+		{Position 2313.86 -3795.59}
+		{xform zl 101.6}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f5
+		{Position 2403.32 -4173.11 0.03}
+		{xform zl 101.6}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f6
+		{Position 2219.18 -3399.96}
+		{xform zl 101.95}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f7
+		{Position 2175.98 -3225.91}
+		{xform zl 101.95}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f8
+		{Position 2267.69 -3602.89 -17.7}
+		{xform zl 101.95}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3f9
+		{Position 2535.55 -4812.27}
+		{xform zl 100.06}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3fa
+		{Position 2498.07 -4636.91}
+		{xform zl 100.06}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3fb
+		{Position 2577.37 -5016.69 10.03}
+		{xform zl 100.06}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3fc
+		{Position 2414.04 -4238.88}
+		{xform zl 100.41}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3fd
+		{Position 2375.52 -4063.73}
+		{xform zl 100.41}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3fe
+		{Position 2457.09 -4443.04 -17.7}
+		{xform zl 100.41}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x3ff
+		{Position -4785.41 -225.62}
+		{xform zl 12.29}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x400
+		{Position -4611.64 -181.31}
+		{xform zl 12.29}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x401
+		{Position -4988.02 -275.42 0.03}
+		{xform zl 12.29}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x402
+		{Position -4217.21 -81.75}
+		{xform zl 12.65}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x403
+		{Position -4043.7 -36.41}
+		{xform zl 12.65}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x404
+		{Position -4419.52 -132.75 -17.7}
+		{xform zl 12.65}
+		{TexMod "win"}
+	}
+	{Entity "delivery_plant" 0x401b
+		{Position -3010.28 -2345.19}
+		{xform zl 36.79}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_2" 0x4031
+		{Position -3338.54 -2340.17}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_2" 0x4032
+		{Position 73.05 -738.35}
+		{TexMod "win"}
+	}
+	{Entity "stalingrad_debris_2" 0x4033
+		{Position 316.42 -753.2}
+		{TexMod "win"}
+	}
+	{Entity "observe_regelbau" 0x4038
+		{Position 3026.66 3788.05}
+		{xform zl -0.7}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x2a9
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "euro_cafe_table02" 0x474
+		{Position 1244.86 1026.68}
+		{xform zl -60.03}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x475
+		{Position 1263.06 1018.9 -1.5}
+		{xform zl 49.58}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x476
+		{Position 1222.39 1037.88}
+		{xform zl -129.38}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x477
+		{Position 1253 1042}
+		{xform zl 136.39}
+		{TexMod "win"}
+	}
+	{Entity "rubble_pile" 0x47d
+		{Position -335.41 -1106.46}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "tree_euro_small2" 0x4964
+		{Position -2351.87 -4021.53 118.01}
+		{xform zl -106.31 scale 1.422}
+		{TexMod "win"}
+	}
+	{Entity "fencesmwood_01" 0x7882
+		{Position 3932.23 -104.58}
+		{xform zl -142.94}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro2" 0x788d
+		{Position 4036.17 -240.37}
+		{xform zl 41.03 scale 1.015}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small4" 0x788f
+		{Position 3959.25 -137.62}
+		{xform zl 113.85 scale 1.15}
+		{TexMod "win"}
+	}
+	{Entity "fencesmwood_01" 0x7890
+		{Position 4036.71 -239.39}
+		{xform zl 37.75}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small4" 0x7891
+		{Position 4047.13 -217.74}
+		{xform zl -131.67 scale 1.15}
+		{TexMod "win"}
+	}
+	{Entity "fencesmwood_01" 0x7892
+		{Position 2536.78 -2286.95}
+		{xform zl 153.25}
+		{TexMod "win"}
+	}
+	{Entity "fencesmwood_01" 0x7893
+		{Position 3986.06 -174.98}
+		{xform zl -142.94}
+		{TexMod "win"}
+	}
+	{Entity "puddles_4_7b_west" 0x51c6
+		{Position 2659.05 -2197.25}
+		{xform zl 18.58}
+		{DecalOrder 5}
+	}
+	{Entity "puddles_1_4_west" 0x51c3
+		{Position 2730.21 -2381.5}
+		{xform zl -67.55 scale 1.119}
+		{DecalOrder 5}
+	}
+	{Entity "chicken_coop" 0x144b
+		{Position 3120.47 -1797.45}
+		{xform zl 75.33}
+		{TexMod "win"}
+	}
+	{Entity "chicken_coop" 0x144c
+		{Position 3206.09 -1807.32}
+		{xform zl 82.1}
+		{TexMod "win"}
+	}
+	{Entity "puddles_2_3_west" 0x51c7
+		{Position 3146.74 -1774.52 -11.88}
+		{xform zl 149.61}
+		{DecalOrder 5}
+	}
+	{Entity "e_farm003" 0x2169
+		{Position -2648.93 -3515.8 126.71}
+		{xform zl -132.86}
+		{TexMod "win"}
+	}
+	{Entity "crypt_1" 0x482
+		{Position 1325.89 459.03}
+		{xform zl -86.68}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_street01" 0x484
+		{Position 1298.75 -85.18 -12.53}
+		{xform zl 85.14}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_street01" 0x485
+		{Position 495.97 159.7 -12.53}
+		{xform zl 85.14}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_street01" 0x486
+		{Position 992.56 -240.59 -12.53}
+		{xform zl 85.14}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_street01" 0x487
+		{Position 1301.63 -467.52 -12.53}
+		{xform zl 85.14}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_street01" 0x488
+		{Position 1443.23 -99.33 -12.53}
+		{xform zl 85.14}
+		{TexMod "win"}
+	}
+	{Entity "euro_light_street01" 0x489
+		{Position 2466.67 1679.83 -12.53}
+		{xform zl 85.14}
+		{TexMod "win"}
+	}
+	{Entity "rubble_pile" 0x48a
+		{Position 107.94 -1083.9}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x48b
+		{Position 566.36 -931.27}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x48c
+		{Position -20.58 -853.95}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x48d
+		{Position 1782.83 1661.6}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x48e
+		{Position 350.8 1526.44}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x48f
+		{Position 799.38 1127.31}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x490
+		{Position 734.53 948}
+		{xform zl 12.14 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x491
+		{Position 1400.8 777.28}
+		{xform zl -112.92 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x492
+		{Position -291.78 -561.01}
+		{xform zl -112.92 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "rubble_pile" 0x493
+		{Position -385.03 -399.09}
+		{xform zl -112.92 scale 1.05}
+		{Constrain zero}
+		{Extender "land_patch"
+			{AlignEnabled 0}
+		}
+	}
+	{Entity "tree_euro_small2" 0x494
+		{Position -4892.85 -2824.71 -11.99}
+		{xform zl -106.31 scale 1.422}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x495
+		{Position -2708.26 350.12 -17.14}
+		{xform zl -106.31 scale 1.422}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x496
+		{Position -1068.79 2774.6 -39.22}
+		{xform zl -106.31 scale 1.422}
+		{TexMod "win"}
+	}
+	{Entity "tombstone_pillar" 0x497
+		{Position 1122.65 213.31 -2.08}
+		{xform zl -1.82}
+		{TexMod "win"}
+	}
+	{Entity "tombstone_2" 0x498
+		{Position 1128.93 268.93 -1.38}
+		{xform zl -3.63}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x49a
+		{Position 3428.2 -243.9 -0.03}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_depot2" 0x4003
+		{Position 115.17 1703.73 0}
+		{xform zl -109.78}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x4005
+		{Position 174.5 1830.93 0}
+		{xform zl -122.58}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x4006
+		{Position 231.78 1899.11 0}
+		{xform zl -143.31}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x4009
+		{Position 84.31 1590.67 12.61}
+		{xform zl -101.17}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x400b
+		{Position 74.44 1500.96 10.9}
+		{xform zl -88.23}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x400c
+		{Position 282.92 1927.64 0}
+		{xform zl -156.84}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x400f
+		{Position 75.78 1454.44 10.67}
+		{xform zl 89.37}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_depot2" 0x4016
+		{Position 1517.66 4053.31 199}
+		{xform zl -90.11}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x4018
+		{Position 1530.72 4193.04 199}
+		{xform zl -102.91}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x401c
+		{Position 1561.72 4276.52 199}
+		{xform zl -123.64}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x401d
+		{Position 1526.64 3936.46 211.61}
+		{xform zl -81.5}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x401e
+		{Position 1547.54 3848.66 209.9}
+		{xform zl -68.56}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x401f
+		{Position 1600.27 4320.61 199}
+		{xform zl -137.17}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x4020
+		{Position 1564.45 3805.3 209.64}
+		{xform zl 109.03}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x2006
+		{Position 1612.16 4391.38 190.5}
+		{xform zl -144.78}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "citroen_7_civ" 0x2007
+		{Position 864.07 -1142.02 -1.38}
+		{xform zl -98.07 y 0.86 zw 65.19}
+		{TexMod "red"}
+		{Extender "enumerator"
+			{number 19}
+			{digit_folder "np_w"}
+		}
+		{Extender "detail"
+			{random}
+		}
+		{Player 0}
+		{MID 10001}
+		{Able "-ally_crew" "-repaired" "-talk" "-select" "-unmask" "-minimap" "neutral" "-ammo_out_indicator" "entity_manager_notouch" "-emit_on_attack" "-emit_passangers_on_enemy"}
+	}
+	{Entity "citroen_7_civ" 0x200f
+		{Position 2026.02 519.53 -1.38}
+		{xform zl -98.08 y 0.86 zw 65.19}
+		{TexMod "red"}
+		{Extender "enumerator"
+			{number 861}
+			{digit_folder "np_w"}
+		}
+		{Extender "detail"
+			{random}
+		}
+		{Player 0}
+		{MID 10002}
+		{Able "-ally_crew" "-repaired" "-talk" "-select" "-unmask" "-minimap" "neutral" "-ammo_out_indicator" "entity_manager_notouch" "-emit_on_attack" "-emit_passangers_on_enemy"}
+	}
+	{Entity "euro_hay_stack2" 0x2010
+		{Position 4670.84 2038.27 -0.03}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x2011
+		{Position 4222.19 2295.86 -0.03}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x2012
+		{Position 3814.29 -8.7 -0.03}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates12" 0x2013
+		{Position 3947.31 -221.44}
+		{xform zl 48.34}
+		{TexMod "win"}
+	}
+	{Entity "euro_crates07" 0x2014
+		{Position 3888.49 -117.04 0.26}
+		{xform zl -140.61 y 0.66 zw -10.45}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_three" 0x201d
+		{Position 1486.89 231.71 -2.5}
+		{xform zl 84.2}
+		{TexMod "win"}
+	}
+	{Entity "ammo_box_01" 0x201e
+		{Position 1503.07 217.23 -2.5}
+		{xform zl 130.12}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_three" 0x60d9
+		{Position 4113.24 -319.04}
+		{xform zl 84.2}
+		{TexMod "win"}
+	}
+	{Entity "ammo_box_01" 0x60da
+		{Position 4129.42 -333.52}
+		{xform zl 130.12}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01c" 0x509b
+		{Position 3356.65 2101.37}
+		{xform zl -135.67}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01c" 0x509c
+		{Position 2361.58 1321.03}
+		{xform zl -135.67}
+		{TexMod "win"}
+	}
+	{Entity "euro_cart01c" 0x509d
+		{Position 1904.65 1766.7}
+		{xform zl -99.12}
+		{TexMod "win"}
+	}
+	{Entity "euro_cafe_table02" 0x509e
+		{Position 265.57 -108.5}
+		{xform zl -155.53}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x509f
+		{Position 256.07 -125.89 -1.5}
+		{xform zl -45.92}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a0
+		{Position 278.87 -87.21}
+		{xform zl 135.11}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a1
+		{Position 280.04 -118.07}
+		{xform zl 40.89}
+		{TexMod "win"}
+	}
+	{Entity "euro_cafe_table02" 0x50a2
+		{Position 183.49 -213.97}
+		{xform zl 16.11}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a3
+		{Position 195.4 -198.14 -1.5}
+		{xform zl 125.72}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a4
+		{Position 167.23 -233.1}
+		{xform zl -53.23}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a5
+		{Position 170.56 -202.39}
+		{xform zl -147.45}
+		{TexMod "win"}
+	}
+	{Entity "euro_cafe_table02" 0x50a6
+		{Position 313.76 -31.43}
+		{xform zl 132}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a7
+		{Position 294.32 -27.62 -1.5}
+		{xform zl -118.37}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a8
+		{Position 338.08 -37.7}
+		{xform zl 62.65}
+		{TexMod "win"}
+	}
+	{Entity "euro_chair01" 0x50a9
+		{Position 309.01 -48.11}
+		{xform zl -31.56}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_depot2" 0x50aa
+		{Position 241.47 -1914.75 0}
+		{xform zl -19.32}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x50ab
+		{Position 113.81 -1856.42 0}
+		{xform zl -32.12}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x50ac
+		{Position 45.18 -1799.68 0}
+		{xform zl -52.85}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_bridge2" 0x50ad
+		{Position 354.77 -1944.71 12.61}
+		{xform zl -10.71}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_fire_position1" 0x50ae
+		{Position 444.56 -1953.88 10.9}
+		{xform zl 2.22}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x50af
+		{Position 16.25 -1748.76 0}
+		{xform zl -66.37}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x50b0
+		{Position 491.06 -1952.17 10.67}
+		{xform zl 179.82}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x50b1
+		{Position -3467.59 -533.06 7.5}
+		{xform zl -76.08}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x50b2
+		{Position -3351.67 -508.79 9.5}
+		{xform zl 102.97}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x50b3
+		{Position -3338.38 -507.09 40}
+		{xform zl -82.09}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x50b4
+		{Position -3455.68 -526.53 38}
+		{xform zl -78.54}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x50b5
+		{Position -3432.36 -482.59 9.5}
+		{xform zl 108.7}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x50b6
+		{Position -3418.26 -512.12 8.5}
+		{xform zl 80.05 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x50b7
+		{Position -3643.37 -543.44 7.45}
+		{xform zl -76.98 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x50b8
+		{Position -3581.12 -557.11 4.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x50b9
+		{Position -3721.49 -434.24 7.5}
+		{xform zl -119.23}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x50ba
+		{Position -3620.33 -495.82 9.5}
+		{xform zl 59.81}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x50bb
+		{Position -3609.47 -503.67 40}
+		{xform zl -125.24}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x50bc
+		{Position -3708.34 -437.63 38}
+		{xform zl -121.68}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x50bd
+		{Position -3661.27 -421.52 9.5}
+		{xform zl 65.55}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x50be
+		{Position -3671.18 -452.7 8.5}
+		{xform zl 36.89 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x201f
+		{Position -3981.78 -379.23 7.5}
+		{xform zl -89.79}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_barbed_fence01" 0x2020
+		{Position -3863.41 -383.14 9.5}
+		{xform zl 89.25}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x2021
+		{Position -3850.1 -384.63 40}
+		{xform zl -95.8}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x2022
+		{Position -3968.67 -375.72 38}
+		{xform zl -92.25}
+		{Constrain none}
+	}
+	{Entity "bush_euro_small3" 0x2023
+		{Position -3935.59 -338.55 9.5}
+		{xform zl 94.99}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x2024
+		{Position -3928.9 -370.58 8.5}
+		{xform zl 66.33 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x2026
+		{Position -4155 -347.65 7.45}
+		{xform zl -90.69 scale 1.096}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x2027
+		{Position -4097.77 -375.68 4.86}
+		{xform zl 133.75 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x2c9
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "windmill_eu03" 0x442
+		{Position 1704.58 -4079.15}
+		{TexMod "win"}
+	}
+	{Entity "axe_in_log_01" 0x443
+		{Position 1157.18 -3493.9}
+		{TexMod "win"}
+	}
+	{Entity "chicken_coop_eu01_wood" 0x444
+		{Position 3501.17 -1548.32}
+		{xform zl 78.43}
+		{TexMod "win"}
+	}
+	{Entity "scarecrow_01_035" 0x445
+		{Position 3622.31 -152.25}
+		{TexMod "win"}
+	}
+	{Entity "toilet_vil_01" 0x446
+		{Position 3234.77 -1230.84}
+		{xform zl 172.11}
+		{TexMod "win"}
+	}
+	{Entity "church_eu04_big" 0x447
+		{Position 1393.84 42.13}
+		{xform zl 89.13}
+		{TexMod "win"}
+	}
+	{Entity "silo_tower_eu01" 0x4021
+		{Position 425.41 4398.29}
+		{TexMod "win"}
+	}
+	{Entity "house_vill_eu04_121et_norm" 0x4022
+		{Position -113.8 -273.1}
+		{xform zl 47.17}
+		{TexMod "win"}
+	}
+	{Entity "field_hq_ger02_truck_sws" 0x4023
+		{Position 1281.68 184.6}
+		{xform zl -179.47}
+		{TexMod "win"}
+	}
+	{Entity "townhall_eu_04_4107" 0x4026
+		{Position 913.32 -613.17}
+		{xform zl -41.73}
+		{TexMod "win"}
+	}
+	{Entity "firetower_eu_03_5et_kirp" 0x4027
+		{Position 1151.56 -805.36}
+		{xform zl -132.41}
+		{TexMod "win"}
+	}
+	{Entity "monument_eu04_stella_norm" 0x402e
+		{Position 784.36 197}
+	}
+	{Entity "monument_eu07_angel" 0x402f
+		{Position 1404.04 318.18}
+	}
+	{Entity "house_eu09_3et_cornr" 0x4030
+		{Position 1598.05 750.09}
+		{xform zl 161.83}
+		{TexMod "win"}
+	}
+	{Entity "ruins_ru01_2et" 0x4034
+		{Position 1548.4 1572.15}
+		{xform zl 2.49}
+	}
+	{Entity "ruins_ru02_120_2et_angle" 0xe5
+		{Position 695.84 -237.63 0}
+		{xform zl 136.37}
+		{TexMod "win"}
+	}
+	{Entity "cellar_02_norm_stone" 0xe6
+		{Position -2546.31 350.2}
+		{TexMod "win"}
+	}
+	{Entity "ita_house_06_703_2et" 0xe9
+		{Position 1703.87 -741.73}
+		{xform zl -136.19}
+		{TexMod "3"}
+	}
+	{Entity "ita_house_12_7,2et_arc" 0x60db
+		{Position 1550.15 -941.54}
+		{xform zl -128.53}
+	}
+	{Entity "ita_house_10_5,2et_corner" 0x60dc
+		{Position 1975.61 -120.39}
+		{xform zl -177.26}
+	}
+	{Entity "church_eu01_009_capella" 0x50bf
+		{Position 1480.74 1205.34}
+		{xform zl -177.01}
+		{TexMod "win"}
+	}
+	{Entity "ita_house_12_7,2et_arc" 0x50c0
+		{Position 923.04 1216.02}
+		{xform zl -106.3}
+	}
+	{Entity "ita_house_03_2et_annex" 0x50c1
+		{Position 2217.87 856.05}
+		{xform zl -82.83}
+	}
+	{Entity "townhall_eu_01" 0x50c2
+		{Position 2127.83 1187.67}
+		{xform zl 91.21}
+		{TexMod "win"}
+	}
+	{Entity "house_ru05_2et" 0x50c3
+		{Position 894.85 1004.44}
+		{xform zl 73.03}
+		{TexMod "win"}
+	}
+	{Entity "ita_house_07_703_2et" 0x50c4
+		{Position 1891.47 810.69}
+	}
+	{Entity "ita_house_25_crash" 0x4000
+		{Position 1778.76 1546.07}
+		{TexMod "win"}
+	}
+	{Entity "ita_house2_09_2et_pristr" 0x304c
+		{Position 2129.82 1499}
+		{xform zl -179.67}
+	}
+	{Entity "ita_house2_05_1et" 0x304d
+		{Position 477.85 -276.32}
+		{xform zl 45}
+	}
+	{Entity "ita_house_01_3et" 0x304e
+		{Position 1401.15 -1119}
+		{xform zl -131.78}
+	}
+	{Entity "townhall_eu_01" 0x304f
+		{Position 1915.36 182.98}
+		{xform zl 91.21}
+		{TexMod "win"}
+	}
+	{Entity "ita_house_02_2et" 0x3050
+		{Position 2677.06 -565.23}
+		{xform zl 76.19}
+	}
+	{Entity "ita_house_03_2et_annex" 0x3051
+		{Position 2704.43 -366.51}
+		{xform zl 76.19}
+	}
+	{Entity "ita_house_25_crash" 0x3052
+		{Position 1089.97 -1429.89}
+		{xform zl 50.56}
+		{TexMod "win"}
+	}
+	{Entity "ita_house_26_wide" 0x3053
+		{Position 1541.59 -1552.05}
+		{xform zl 43.79}
+		{TexMod "win"}
+	}
+	{Entity "house_ru04_2et" 0x3054
+		{Position 309.64 145.74}
+		{xform zl 46.64}
+		{TexMod "win"}
+	}
+	{Entity "house_eu08_4,5et319_angle" 0x2009
+		{Position 1891.5 -581.4}
+		{xform zl -42.2}
+		{TexMod "win"}
+	}
+	{Entity "ita_factory_01_distillery" 0x2028
+		{Position -3346.48 -2656.17}
+		{xform zl 128.94}
+	}
+	{Entity "ita_house_06_703_2et" 0x607f
+		{Position 1835.85 -1298.84}
+		{xform zl 41.11}
+	}
+	{Entity "ita_house2_07_2et" 0x60dd
+		{Position 977.4 1415.51}
+		{xform zl -17.42}
+	}
+	{Entity "ita_house_03_2et_annex" 0x2032
+		{Position 812.09 864.19}
+		{xform zl 158.62}
+	}
+	{Entity "ita_town_admin_01" 0x2033
+		{Position 1203.98 1622.29}
+		{xform zl -5.15}
+	}
+	{Entity "ita_town_admin_01" 0x2034
+		{Position 1220.56 1830.68}
+		{xform zl 175.09}
+	}
+	{Entity "cobblestone_wrecks" 0x2035
+		{Position 877.78 1888.31}
+		{xform zl 82.87}
+	}
+	{Entity "firetower_eu_03_5et_kirp" 0x2036
+		{Position 1397.19 1843.58 33}
+		{xform zl 176.46}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_cannon_shallow" 0x2037
+		{Position 1050.24 408.73}
+		{xform zl -22.98 y 3.16 zw 171.12}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "sandbag_cannon_shallow" 0x2038
+		{Position 1160.96 576.57}
+		{xform zl -22.99 y 3.16 zw 167.56}
+		{TexMod "win"}
+		{Fogable always}
+	}
+	{Entity "euro_stonewall1_curve1_r" 0x2039
+		{Position 1224.96 533.44}
+		{xform zl -155.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x203a
+		{Position 1323.02 552.46}
+		{xform zl 8.43}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall1_curve1_r" 0x203b
+		{Position 1410.93 555.76}
+		{xform zl 169.51}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x203c
+		{Position 1502.03 514.8}
+		{xform zl -26.75}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x203e
+		{Position 1062.65 117.19}
+		{xform zl 80.79}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x50c5
+		{Position 1076.22 206.88}
+		{xform zl 80.79}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x50c6
+		{Position 1090.72 298.95}
+		{xform zl 80.79}
+		{TexMod "win"}
+	}
+	{Entity "euro_stonewall2_l" 0x50c7
+		{Position 1101.75 370.3}
+		{xform zl 80.79}
+		{TexMod "win"}
+	}
+	{Entity "house_ru08_2et_brick" 0x1000
+		{Position 525.68 407.3}
+		{xform zl -131.44}
+		{TexMod "win"}
+	}
+	{Entity "ita_house2_05_1et" 0x1001
+		{Position 682.37 628.36}
+		{xform zl 45}
+	}
+	{Entity "ita_house_03_2et_annex" 0x1002
+		{Position 1980.1 -1186.43}
+		{xform zl -52.4}
+	}
+	{Entity "house_vill_eu04_121et_norm" 0x1037
+		{Position 2268.37 -1393.11}
+		{xform zl -139.21}
+		{TexMod "win"}
+	}
+	{Entity "stone_bridge_end" 0x3055
+		{Position -2005.14 301.48 29.5}
+		{xform zl 5.18}
+	}
+	{Entity "stone_bridge_end" 0x3056
+		{Position -2020.98 510.13 -24.5}
+		{xform zl -100.9 y 10.2 zw 106.27}
+	}
+	{Entity "stone_bridge_end" 0x3057
+		{Position -2039.07 705.54 -98}
+		{xform zl -100.9 y 10.2 zw 106.27}
+	}
+	{Entity "stone_bridge_end" 0x3058
+		{Position -1850.21 -1369.69 29.5}
+		{xform zl -174.85}
+	}
+	{Entity "stone_bridge_end" 0x3059
+		{Position -1834.51 -1578.35 -24.5}
+		{xform zl -100.9 y 10.21 zw -73.76}
+	}
+	{Entity "stone_bridge_end" 0x305a
+		{Position -1816.55 -1773.77 -98}
+		{xform zl -100.9 y 10.21 zw -73.76}
+	}
+	{Entity "factory_02_602-2" 0x305b
+		{Position -3012.45 -2666.78}
+		{xform zl -140.17}
+		{TexMod ""}
+	}
+	{Entity "fuel_tank_02_pomp" 0x305c
+		{Position -3795 -2686.14 0}
+		{TexMod "win"}
+	}
+	{Entity "shed_industr_04_stone" 0x305d
+		{Position -3025.17 -2708.64}
+		{xform zl 135.16}
+		{TexMod "win"}
+	}
+	{Entity "field_kitchen_ger02_old" 0x203f
+		{Position -4338.75 4388.22}
+	}
+	{Entity "field_kitchen_ger02_old" 0x1046
+		{Position 1965.55 4443.06}
+	}
+	{Entity "shed_v_04_010_small_wood" 0x1047
+		{Position 1546.95 -4063.57}
+		{TexMod "win"}
+	}
+	{Entity "shed_v_eu03_small_stone" 0x1048
+		{Position -2854.8 314.76}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x224
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "assorted_stones_forest" 0x70a8
+		{Position 678.29 -185.63 460.96}
+		{xform zl -98.68}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x70a9
+		{Position 635.08 -245.75 467.45}
+		{xform zl -146.44}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x70aa
+		{Position 793.7 -279.48 466.68}
+		{xform zl -128.17}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x301
+		{Position 522.96 59.05 -185.25}
+		{xform zl -37.82 y 29.32 zw -33.45}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "cypress_3" 0x41e9
+		{Position 1185.49 355.23}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "ita_house_07_703_2et" 0x302
+		{Position 2903.6 -854.21 -11.75}
+		{xform zl 96.8}
+		{TexMod "3"}
+	}
+	{Entity "mossy_soil" 0x303
+		{Position -4509.27 4521.03 693.94}
+		{xform zl -134.47}
+		{TexMod "win"}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x304
+		{Position -4529.9 4497.32 720.48}
+		{xform zl -73.71}
+		{TexMod "win"}
+		{DecalOrder 11}
+	}
+	{Entity "newsstand_02_eu_papers" 0x305
+		{Position 2731.33 -186.17 1.8}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x306
+		{Position 1192.54 4086.95 -192.92}
+		{xform zl 135.85 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x307
+		{Position 619.84 4772.83 -194.42}
+		{xform zl 133.5 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x308
+		{Position 478.99 4630.48 -223.91}
+		{xform zl 176.49 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x309
+		{Position 1011.14 4479.88 -180.92}
+		{xform zl -145.61 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x30a
+		{Position 1244.54 4252.39 -190.92}
+		{xform zl -151 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "cypress_3" 0x30b
+		{Position 580.9 -428.7}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "cypress_3" 0x30c
+		{Position 1943.23 -768.41}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "cypress_3" 0x30d
+		{Position 883.45 -1557.85}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "cypress_3" 0x30e
+		{Position -11.33 -1330.28}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "cypress_3" 0x30f
+		{Position -778.12 -862.51}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "cypress_3" 0x310
+		{Position -45.31 577.37 -7}
+		{xform zl 138.42 scale 0.986}
+		{TexMod "_winter1"}
+		{ZClipVisibility 0}
+	}
+	{Entity "beach_cliff1" 0x311
+		{Position 909.5 4527.09 -180.92}
+		{xform zl -68.9 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x312
+		{Position 755.04 4439.75 -193.92}
+		{xform zl -93.78 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x313
+		{Position 1031.5 3820.53 -192.92}
+		{xform zl 159.8 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x314
+		{Position 1175.23 3479.91 -186.42}
+		{xform zl -136.42 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x315
+		{Position 1304.74 3373.4 -236.42}
+		{xform zl -147.17 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x316
+		{Position 1340.25 -24.82 460.96}
+		{xform zl 9.04}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x317
+		{Position 1410.67 -47.68 467.45}
+		{xform zl -38.71}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x318
+		{Position 1394.52 113.67 466.68}
+		{xform zl -20.45}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x319
+		{Position 1154.46 -247.24 -198.58}
+		{xform zl 57.57 y 69.26 zw -61.33}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x31a
+		{Position 1478.11 1203.42 460.96}
+		{xform zl -60.47}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x31b
+		{Position 1481.33 1129.43 467.45}
+		{xform zl -108.22}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x31c
+		{Position 1626.83 1201.04 466.68}
+		{xform zl -89.96}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x31d
+		{Position 1204.74 1299.63 -198.58}
+		{xform zl 57.57 y 69.26 zw -130.84}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x31e
+		{Position 1566 1180.11 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x31f
+		{Position 1540.68 1249.68 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x320
+		{Position 1423.45 1137.65 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x321
+		{Position 1855.65 1170.56 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.66}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x322
+		{Position 651.46 478.66 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x323
+		{Position 626.15 548.24 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x324
+		{Position 508.92 436.2 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x325
+		{Position 941.12 469.12 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.65}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x326
+		{Position 911.44 1164.6 450.35}
+		{xform zl 15.69}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x327
+		{Position 984.04 1150.04 467.45}
+		{xform zl -32.05}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x328
+		{Position 949.32 1308.43 466.68}
+		{xform zl -13.78}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x329
+		{Position 752.65 922.17 -186.33}
+		{xform zl 72.69 y 88.05 zw -23.57}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x32a
+		{Position 1259.56 1593.34 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x32b
+		{Position 1234.25 1662.92 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x32c
+		{Position 1117.02 1550.88 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x32d
+		{Position 1549.22 1583.8 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.65}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x32e
+		{Position 1560.24 -1577.06 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x32f
+		{Position 1534.92 -1507.48 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x330
+		{Position 1417.69 -1619.52 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x331
+		{Position 1849.89 -1586.6 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.65}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x332
+		{Position 1570.43 -961.09 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x333
+		{Position 1545.11 -891.51 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x334
+		{Position 1427.88 -1003.55 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x335
+		{Position 1860.08 -970.63 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.65}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x336
+		{Position 1148.12 -775.06 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x337
+		{Position 1122.8 -705.48 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x338
+		{Position 1005.57 -817.52 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x339
+		{Position 1437.77 -784.6 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.65}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x33a
+		{Position 806.02 -490.7 460.96}
+		{xform zl 137.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x33b
+		{Position 780.7 -421.12 467.45}
+		{xform zl 89.28}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x33c
+		{Position 663.47 -533.15 466.68}
+		{xform zl 107.54}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x33d
+		{Position 1095.67 -500.24 -198.58}
+		{xform zl 57.57 y 69.26 zw 66.65}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x33e
+		{Position 1758.72 -614.99 460.96}
+		{xform zl -20.37}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x33f
+		{Position 1808.83 -669.5 467.45}
+		{xform zl -68.12}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x340
+		{Position 1874.03 -521.03 466.68}
+		{xform zl -49.87}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x341
+		{Position 1487.63 -717.44 -198.58}
+		{xform zl 57.57 y 69.26 zw -90.76}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x342
+		{Position 1962.71 -103.7 460.96}
+		{xform zl 42.82}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x343
+		{Position 2033.96 -83.54 467.45}
+		{xform zl -4.92}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x344
+		{Position 1930.81 41.57 466.68}
+		{xform zl 13.33}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x345
+		{Position 1931.97 -391.87 -198.58}
+		{xform zl 57.56 y 69.26 zw -39.05}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x346
+		{Position 1964.75 313.53 460.96}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x347
+		{Position 2019.39 263.54 457.45}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x348
+		{Position 2071.49 417.12 466.68}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x349
+		{Position 1703.54 187.99 -198.58}
+		{xform zl 57.57 y 69.26 zw -82.17}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x34a
+		{Position 103.53 -822.31 460.11}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x34b
+		{Position 158.17 -872.29 448.77}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x34c
+		{Position 210.27 -718.72 477.75}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x34d
+		{Position -157.67 -947.85 -198.58}
+		{xform zl 57.04 y 69.32 zw -81.96}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x34e
+		{Position 624.99 -1220.64 470.4}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x34f
+		{Position 679.63 -1270.62 463.59}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x350
+		{Position 731.73 -1117.05 468.68}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x351
+		{Position 363.78 -1346.18 -196.58}
+		{xform zl 57.56 y 69.26 zw -82.84}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x352
+		{Position 2391.95 -1092.77 461.96}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x353
+		{Position 2446.59 -1142.75 457.45}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x354
+		{Position 2498.69 -989.18 469.68}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x355
+		{Position 2130.74 -1218.31 -198.58}
+		{xform zl 57.57 y 69.26 zw -82.17}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x356
+		{Position 2194.1 -1433.47 460.96}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x357
+		{Position 2248.74 -1483.45 457.45}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x358
+		{Position 2300.84 -1329.88 466.68}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x359
+		{Position 1932.89 -1559.01 -198.58}
+		{xform zl 57.57 y 69.26 zw -82.17}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x35a
+		{Position 2956.79 -808.89 460.96}
+		{xform zl -154.2}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x35b
+		{Position 2882.76 -807.28 457.45}
+		{xform zl 158.03}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x35c
+		{Position 2944.72 -957.14 466.68}
+		{xform zl 176.3}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x35d
+		{Position 3070.64 -542.38 -198.58}
+		{xform zl 57.57 y 69.26 zw 139.03}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x35e
+		{Position 2728.42 -423.01 460.96}
+		{xform zl -170.85}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x35f
+		{Position 2657.95 -400.25 457.45}
+		{xform zl 141.39}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x360
+		{Position 2674.37 -561.59 466.68}
+		{xform zl 159.64}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x361
+		{Position 2913.85 -200.29 -198.58}
+		{xform zl 57.56 y 69.26 zw 122.38}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x362
+		{Position 2201.86 1239.03 460.96}
+		{xform zl -164.81}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x405
+		{Position 2129.37 1254.25 457.45}
+		{xform zl 147.42}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x406
+		{Position 2162.71 1095.54 466.68}
+		{xform zl 165.69}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x407
+		{Position 2362.82 1480.04 -203.92}
+		{xform zl -4.13 y 87.15 zw -98.53}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x408
+		{Position 2056.53 799.67 460.96}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x409
+		{Position 2111.17 749.69 457.45}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x40a
+		{Position 2163.27 903.26 466.68}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x40b
+		{Position 1795.32 674.13 -198.58}
+		{xform zl 57.57 y 69.26 zw -82.17}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x40c
+		{Position 1211.02 1951.3 460.96}
+		{xform zl -81.56}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x40d
+		{Position 1187.4 1881.12 457.45}
+		{xform zl -129.31}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x40e
+		{Position 1348.92 1895.56 466.68}
+		{xform zl -111.05}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x40f
+		{Position 990.59 2139.45 -217.68}
+		{xform zl 68.78 y 138.75 zw -126.27}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x410
+		{Position 1502.79 1720.56 460.96}
+		{xform zl 84.12}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x411
+		{Position 1543.03 1782.73 457.45}
+		{xform zl 36.37}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x412
+		{Position 1382.95 1808.67 466.68}
+		{xform zl 54.63}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x413
+		{Position 1669.86 1483.76 -220.58}
+		{xform zl 57.57 y 69.26 zw 17.36}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x414
+		{Position 364.76 1580.66 538.95}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x415
+		{Position 419.4 1530.68 535.45}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x416
+		{Position 471.5 1684.25 544.68}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x417
+		{Position 103.55 1455.12 -197.81}
+		{xform zl 37.03 y 72 zw -73.22}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x418
+		{Position -184.07 -359.1 454.05}
+		{xform zl -15.41}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x419
+		{Position -129.42 -409.08 452.93}
+		{xform zl -63.16}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x41a
+		{Position -77.33 -255.51 457.09}
+		{xform zl -44.9}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x41b
+		{Position -445.28 -484.64 -198.58}
+		{xform zl 51.88 y 71.44 zw -117.26}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "assorted_stones_forest" 0x41c
+		{Position 265.72 14.53 460.96}
+		{xform zl 161.39}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x41d
+		{Position 213.96 67.48 457.45}
+		{xform zl 113.64}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "assorted_stones_forest" 0x41e
+		{Position 153.37 -82.94 466.68}
+		{xform zl 131.89}
+		{TexMod "mess"}
+		{DecalOrder 6}
+	}
+	{Entity "car_fra02_renault_juvaquatre" 0x41f
+		{Position 533.53 125.31 -205.46}
+		{xform zl 39.05 y 34.09 zw 109}
+		{Constrain surface}
+		{TexMod "win"}
+	}
+	{Entity "mossy_soil" 0x420
+		{Position 1160.93 -299.73 493.94}
+		{xform zl -134.47}
+		{TexMod "win"}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x421
+		{Position 1140.3 -323.44 520.48}
+		{xform zl -73.71}
+		{TexMod "win"}
+		{DecalOrder 11}
+	}
+	{Entity "cobblestone_wrecks" 0x422
+		{Position 595.25 116.72}
+		{xform zl 55}
+	}
+	{Entity "cobblestone_wrecks" 0x423
+		{Position 400.16 -154}
+		{xform zl -132.74}
+	}
+	{Entity "cobblestone_wrecks" 0x424
+		{Position 177.46 -394.14}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x425
+		{Position -54.44 -648.31}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x426
+		{Position -323.16 -885.35}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x427
+		{Position -487.64 -1032.25}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x428
+		{Position 357.27 -455.69}
+		{xform zl -43.66}
+	}
+	{Entity "cobblestone_wrecks" 0x429
+		{Position 606.69 -711.89}
+		{xform zl 137.05}
+	}
+	{Entity "cobblestone_wrecks" 0x42a
+		{Position 901.6 -980.07}
+		{xform zl -46.88}
+	}
+	{Entity "cobblestone_wrecks" 0x42b
+		{Position 1171.3 -1225.31}
+		{xform zl -39.93}
+	}
+	{Entity "cobblestone_wrecks" 0x42c
+		{Position 1474.08 -1288.24}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x42d
+		{Position 1736.78 -1052.79}
+		{xform zl -146.03}
+	}
+	{Entity "cobblestone_wrecks" 0x42e
+		{Position 1936.75 -919.39}
+		{xform zl -147.21}
+	}
+	{Entity "cobblestone_wrecks" 0x42f
+		{Position 2098.45 -839.63}
+		{xform zl -144.35}
+	}
+	{Entity "cobblestone_wrecks" 0x430
+		{Position 2376.07 -603.93}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x431
+		{Position 2499.71 -353.09}
+		{xform zl -120.99}
+	}
+	{Entity "cobblestone_wrecks" 0x432
+		{Position 2673.31 -77}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x433
+		{Position 1231.51 -1006.39}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x434
+		{Position 1427.42 -760.96}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x435
+		{Position 835.84 385.96}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x436
+		{Position 1029.28 715.93}
+		{xform zl -102.16}
+	}
+	{Entity "cobblestone_wrecks" 0x437
+		{Position 1160.68 1058.37}
+		{xform zl -134.28}
+	}
+	{Entity "cobblestone_wrecks" 0x438
+		{Position 1202.53 679.98}
+		{xform zl 168.66}
+	}
+	{Entity "cobblestone_wrecks" 0x439
+		{Position 1556.55 603.14}
+		{xform zl 172.97}
+	}
+	{Entity "cobblestone_wrecks" 0x43a
+		{Position 1932.16 599.65}
+		{xform zl -173.76}
+	}
+	{Entity "cobblestone_wrecks" 0x43b
+		{Position 2290.87 691.76}
+		{xform zl -151.64}
+	}
+	{Entity "cobblestone_wrecks" 0x43c
+		{Position 2109.97 -491.72}
+		{xform zl 125.38}
+	}
+	{Entity "cobblestone_wrecks" 0x43d
+		{Position 1806.42 -299.74}
+		{xform zl 170.15}
+	}
+	{Entity "cobblestone_wrecks" 0x43e
+		{Position 2578.23 681.92}
+		{xform zl 120.52}
+	}
+	{Entity "cobblestone_wrecks" 0x43f
+		{Position 2682.33 440.76}
+		{xform zl 103.35}
+	}
+	{Entity "cobblestone_wrecks" 0x440
+		{Position 2756.34 217.7}
+		{xform zl -72.48}
+	}
+	{Entity "cobblestone_wrecks" 0x441
+		{Position 2453.29 1032.37}
+		{xform zl -80.01}
+	}
+	{Entity "cobblestone_wrecks" 0x448
+		{Position 2436.7 1372.01}
+		{xform zl -86.25}
+	}
+	{Entity "cobblestone_wrecks" 0x449
+		{Position 1725.89 838.62}
+		{xform zl -87.72}
+	}
+	{Entity "fly_small" 0x225
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "beach_cliff1" 0x44b
+		{Position 2918.6 3439.84 -182.92}
+		{xform zl -153.6 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x44d
+		{Position 3498.62 3012.84 -179.92}
+		{xform zl -89.08 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x44e
+		{Position 3802.96 3206.17 -198.42}
+		{xform zl -24.7 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x44f
+		{Position 2742.86 3578.3 -236.42}
+		{xform zl -147.17 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x450
+		{Position 3889.95 3513.78 -202.42}
+		{xform zl -2.67 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "poplar_adult_02" 0x451
+		{Position 1145.96 3688.04}
+		{TexMod "win"}
+	}
+	{Entity "poplar_adult_02" 0x452
+		{Position 2913.63 3046.26 -0.38}
+		{TexMod "win"}
+	}
+	{Entity "ground_pattern_snow" 0x4a2
+		{Position 1666.42 2008.5 -0.02}
+	}
+	{Entity "ground_pattern_snow" 0x4001
+		{Position 280.32 3776.1 -0.02}
+		{xform zl -20.69}
+	}
+	{Entity "ground_pattern_snow" 0x4035
+		{Position 778.43 4080.7 -0.02}
+		{xform zl -97.28 scale 1.306}
+	}
+	{Entity "ground_pattern_snow" 0x4039
+		{Position 937.52 -1639.75 13.04}
+	}
+	{Entity "ground_pattern_snow" 0x4046
+		{Position 2259.87 -1924.24 -4.37}
+	}
+	{Entity "ground_pattern_snow" 0x4049
+		{Position 2881.94 -390.13 -0.02}
+	}
+	{Entity "ground_pattern_snow" 0x404a
+		{Position 3563.96 -1101.65 -4.06}
+	}
+	{Entity "ground_pattern_snow" 0x404b
+		{Position 3126.94 -1533.98 -0.02}
+		{xform scale 0.673}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x203d
+		{Position 3383.56 3427.52 200}
+		{xform zl -79.22}
+		{TexMod "win"}
+	}
+	{Entity "euro_log_trench_dirt_exit" 0x2040
+		{Position -2770.91 3282.85 200}
+		{xform zl -22.48}
+		{TexMod "win"}
+	}
+	{Entity "euro_barrel3rope" 0x2041
+		{Position 984.29 2012.03 -3}
+		{xform zl 144.78 y 0.4 zw -108.91}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x226
+		{Position 4027.5 -336.34 16.2}
+	}
+	{Entity "snow_embankment3b" 0x7346
+		{Position -2171.37 3417.83 193.11}
+		{xform zl -58.15}
+		{Constrain none}
+	}
+	{Entity "ground_pattern_snow" 0x6923
+		{Position -3584.01 2968.71 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0xcbe
+		{Position -4699.58 3923.58 203.63}
+		{xform zl -133.74 scale 1.656}
+		{Constrain none}
+		{Opacity 0.894118}
+	}
+	{Entity "autumn_grass2" 0x3c74
+		{Position -2206.63 3569.31 194.59}
+		{xform zl 58.52 scale 1.235}
+		{Constrain none}
+		{DecalOrder 2}
+		{Opacity 0.694118}
+	}
+	{Entity "crate_81mm04" 0x3571
+		{Position -2177.32 3486.44 208.16}
+		{xform zl 62.01 y 14.4 zw -59.58}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "logs_02" 0x3572
+		{Position -2340.86 3660.59 197.33}
+		{xform zl 55.77 y 7.29 zw 173.87}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "pleten_wood" 0x3573
+		{Position -2328.44 3656.81 210.88}
+		{xform zl -152.57 y 11.27 zw 137.99}
+		{Constrain none}
+		{DecalOrder 20}
+		{Opacity 0.6}
+	}
+	{Entity "sandbag_heap_straight" 0x3574
+		{Position -2337.05 3625.65 201.06}
+		{xform zl 171.26 y 18.66 zw 54.34}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x3575
+		{Position -2374.99 3681.2 195.81}
+		{xform zl -114.29 y 7.42 zw 157.17}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "crate_81mm01" 0x3576
+		{Position -2151.62 3616.99 203.67}
+		{xform zl -90.32 y 42.13 zw 84.87}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "crate_76mm01" 0x3577
+		{Position -2351.8 3615.6 198.5}
+		{xform zl -52.09 y 6.95 zw 143.36}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x4f1
+		{Position -2140.52 3589.23 200}
+		{xform zl 174.45}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x4f2
+		{Position -2191.92 3591.74 200}
+		{xform zl 174.45}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x4f3
+		{Position -2249.31 3597.09 200}
+		{xform zl 174.45}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x4f4
+		{Position -2114.85 3550.24 200}
+		{xform zl 86.88}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x4f5
+		{Position -2115.3 3518.31 200}
+		{xform zl 86.88}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x65d4
+		{Position -2258.36 3505.23 200}
+		{xform zl -5.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x66d5
+		{Position -2208.32 3502.49 200}
+		{xform zl -5.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x66d6
+		{Position -2157.37 3498.15 200}
+		{xform zl -5.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x66d8
+		{Position -2156.33 3590.31 211.31}
+		{xform zl -171.17 y 8.26 zw 79.53}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x66d9
+		{Position -2231.67 3604.49 209.81}
+		{xform zl -171.16 y 8.27 zw -104.62}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x66da
+		{Position -2258.39 3506.22 209.81}
+		{xform zl -171.16 y 8.29 zw -100.95}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "crate_76mm01" 0x66db
+		{Position -2100.63 3477.62 200.1}
+		{xform zl -174.44 y 24.72 zw -59.96}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_embankment3a" 0x7349
+		{Position -2255.57 3397.86 180}
+		{xform zl 96.46}
+		{Constrain none}
+	}
+	{Entity "bush_euro1" 0x734a
+		{Position -2222.27 3401.8 168.46}
+		{xform zl 136.64 scale 0.623}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "sandbag_heap_straight" 0x66d7
+		{Position -2127.47 3545.27 206.81}
+		{xform zl -171.15 y 8.28 zw 167.3}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "mg_foxhole" 0x404c
+		{Position 2379.87 2795.72 0}
+		{xform zl -103}
+		{TexMod "win"}
+	}
+	{Entity "soldier_foxhole" 0x404d
+		{Position 2244.77 2776.5 0}
+		{xform zl -102.61}
+		{TexMod "win"}
+	}
+	{Entity "soldier_foxhole" 0x404e
+		{Position 2488.13 2765.56 0}
+		{xform zl -97.35}
+		{TexMod "win"}
+	}
+	{Entity "soldier_foxhole" 0x404f
+		{Position 2647.19 2683.03 0}
+		{xform zl -95.96}
+		{TexMod "win"}
+	}
+	{Entity "soldier_foxhole_deep" 0x4051
+		{Position -2978.78 3265 199.99}
+		{xform zl -162.67}
+		{TexMod "win"}
+	}
+	{Entity "soldier_foxhole_deep" 0x4052
+		{Position -3027.33 3384.21 200}
+		{xform zl -162.67}
+		{TexMod "win"}
+	}
+	{Entity "soldier_foxhole_deep" 0x4055
+		{Position 2140.56 2767.23 0}
+		{xform zl -66.8}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4057
+		{Position -3561.18 4793.02 -186.42}
+		{xform zl 53.39 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4058
+		{Position -3788.65 4920.87 -188.42}
+		{xform zl 24.73 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x405b
+		{Position -3345.69 4724.56 -171.92}
+		{xform zl 177.1 y 4.71 zw -99.46 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x405d
+		{Position -3065.85 4574.11 -171.92}
+		{xform zl 177.1 y 4.71 zw -152.81 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x405e
+		{Position -3175.6 4305.7 -171.92}
+		{xform zl 177.1 y 4.69 zw 109.51 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4060
+		{Position -3510.63 4223.85 -171.92}
+		{xform zl 177.1 y 4.69 zw -178.39 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4062
+		{Position -3428.28 4260.56 -171.92}
+		{xform zl 177.1 y 4.69 zw 112.46 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "crater_big" 0x4064
+		{Position -32.12 968.47 0}
+		{xform zl 156.1}
+	}
+	{Entity "crater_big" 0x4065
+		{Position -696.51 485.85 0}
+		{xform zl 0.78}
+	}
+	{Entity "crater_big" 0x4066
+		{Position -484.56 1258.43 0}
+		{xform zl 15.5}
+	}
+	{Entity "crater_big" 0x4067
+		{Position 17.79 1351.68 0}
+		{xform zl 164.24}
+	}
+	{Entity "crater_small" 0x4068
+		{Position -219.74 1205.37 0}
+		{xform zl -151.91}
+	}
+	{Entity "crater_small" 0x4069
+		{Position -316.57 768.1 0}
+		{xform zl -58.85}
+	}
+	{Entity "crater_small" 0x4072
+		{Position 506.59 1982.99 0}
+		{xform zl 33.43}
+	}
+	{Entity "crater_small" 0x4073
+		{Position 74.4 2090.42 0}
+		{xform zl -94.29}
+	}
+	{Entity "crater_small" 0x4074
+		{Position -158.35 1741.62 0}
+		{xform zl 26.85}
+	}
+	{Entity "crater_small" 0x4075
+		{Position 2184.69 -430.47 0}
+		{xform zl 31.84}
+	}
+	{Entity "crater_small" 0x4076
+		{Position 2627 -778.19 -0.01}
+		{xform zl 141.6}
+	}
+	{Entity "crater_big" 0x4077
+		{Position 2562.54 329.9 0}
+		{xform zl -123.45}
+	}
+	{Entity "crater_big" 0x4078
+		{Position 2600.33 1080.93 -0.01}
+		{xform zl 93.8}
+	}
+	{Entity "crater_big" 0x4079
+		{Position 2470.98 1882.11 -0.01}
+		{xform zl 56.66}
+	}
+	{Entity "crater_big" 0x407a
+		{Position 2124.59 2119.49 0}
+		{xform zl -128.96}
+	}
+	{Entity "crater_big" 0x407b
+		{Position 1789.86 1882.6 0}
+		{xform zl -36.2}
+	}
+	{Entity "crater_big" 0x407c
+		{Position 1757.54 -2201.46 0}
+		{xform zl 94.07}
+	}
+	{Entity "crater_big" 0x407d
+		{Position 729.75 -2042.59 0}
+		{xform zl 73.86}
+	}
+	{Entity "crater_big" 0x407e
+		{Position 2334.57 -2479.87 0}
+		{xform zl 173.12}
+	}
+	{Entity "crater_big" 0x407f
+		{Position 2927.87 -2524.37 -0.01}
+		{xform zl 62.95}
+	}
+	{Entity "crater_big" 0x4080
+		{Position 1488.71 -2084.12 0}
+		{xform zl -118.65}
+	}
+	{Entity "crater_medium" 0x4081
+		{Position 1474.91 -2305.73 -0.01}
+		{xform zl 56.37}
+	}
+	{Entity "crater_medium" 0x4082
+		{Position 1962.7 -2514.87 0}
+		{xform zl 74.76}
+	}
+	{Entity "crater_medium" 0x4083
+		{Position 1216.52 -1173.76 0}
+		{xform zl -127.41}
+	}
+	{Entity "crater_medium" 0x4084
+		{Position 418.47 -686.71 0}
+		{xform zl -134.71}
+	}
+	{Entity "crater_medium" 0x4085
+		{Position -188.31 -917.08 0}
+		{xform zl -141.57}
+	}
+	{Entity "crater_medium" 0x4086
+		{Position -1166.13 -1150.21 0}
+		{xform zl 136.34}
+	}
+	{Entity "crater_medium" 0x4087
+		{Position 97.8 -1466.85 0}
+		{xform zl 133.28}
+	}
+	{Entity "crater_medium" 0x4088
+		{Position -878.53 -491.36 0}
+		{xform zl -155.8}
+	}
+	{Entity "crater_tiny" 0x4089
+		{Position -353.78 -1465.85 0}
+		{xform zl 104.91}
+	}
+	{Entity "crater_tiny" 0x408a
+		{Position 504.64 -2073.32 0.01}
+		{xform zl 65.33}
+	}
+	{Entity "crater_tiny" 0x408b
+		{Position 578.36 -1807.42 0}
+		{xform zl 6.47}
+	}
+	{Entity "crater_tiny" 0x408c
+		{Position 1187.67 -2073.23 0}
+		{xform zl 109.39}
+	}
+	{Entity "crater_tiny" 0x454
+		{Position 2362.99 -1613.09 0}
+		{xform zl -177.73}
+	}
+	{Entity "crater_tiny" 0x499
+		{Position 2091.63 -2353.5 0}
+		{xform zl -92.62}
+	}
+	{Entity "crater_tiny" 0x49b
+		{Position 626.83 2137.87 0.01}
+		{xform zl -20.94}
+	}
+	{Entity "crater_tiny" 0x49c
+		{Position 692.15 1826.07 0.01}
+		{xform zl -49.94}
+	}
+	{Entity "crater_tiny" 0x49d
+		{Position 264.17 1779.37 -0.01}
+		{xform zl -176.33}
+	}
+	{Entity "crater_tiny" 0x49e
+		{Position 188.4 1324.81 0}
+		{xform zl -136.62}
+	}
+	{Entity "crater_tiny" 0x49f
+		{Position -224.39 612.99 0.01}
+		{xform zl 109.63}
+	}
+	{Entity "crater_tiny" 0x4a0
+		{Position -678.33 280.73 0}
+		{xform zl -85.08}
+	}
+	{Entity "crater_tiny" 0x4a1
+		{Position 1529.42 2033.02 0}
+		{xform zl 91.9}
+	}
+	{Entity "crater_tiny" 0x4a3
+		{Position 1656.37 2266.36 0}
+		{xform zl 24.22}
+	}
+	{Entity "crater_tiny" 0x4a4
+		{Position 2189.74 1626.03 0}
+		{xform zl -174.88}
+	}
+	{Entity "crater_tiny" 0x4a5
+		{Position 2624.98 1295.68 0.02}
+		{xform zl -19.73}
+	}
+	{Entity "crater_tiny" 0x4a6
+		{Position 2577.39 1508.13 -0.03}
+		{xform zl -37.16}
+	}
+	{Entity "crater_tiny" 0x4a7
+		{Position 2560.86 497.85 -0.05}
+		{xform zl 30.57}
+	}
+	{Entity "crater_tiny" 0x4a8
+		{Position 2096.32 -712.93 -0.02}
+		{xform zl -64.35}
+	}
+	{Entity "crater_tiny" 0x4a9
+		{Position 2150.77 -1184.99 0.02}
+		{xform zl -54.84}
+	}
+	{Entity "crater_tiny" 0x4aa
+		{Position 2494.61 -709.88 -0.01}
+		{xform zl 79.1}
+	}
+	{Entity "crater_tiny" 0x4ab
+		{Position 2802.48 -140.99 0.05}
+		{xform zl 150.69}
+	}
+	{Entity "beach_cliff1" 0x408d
+		{Position -4873.06 2313.77 -83.92}
+		{xform zl -173.69 y 31.16 zw 59.51 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "fly_small" 0x227
+		{Position 4027.5 -336.34 16.21}
+	}
+	{Entity "beach_cliff1" 0x4ad
+		{Position 3891.52 3798.08 -198.42}
+		{xform zl -9.12 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4ae
+		{Position 3892.74 4117.75 -202.42}
+		{xform zl 12.9 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4af
+		{Position 3893.9 4365.56 -198.42}
+		{xform zl -24.7 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b0
+		{Position 3980.89 4673.18 -202.42}
+		{xform zl -2.67 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b1
+		{Position 4044.13 4852.25 -190.92}
+		{xform zl -6.65 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "ground_pattern_snow" 0x4b2
+		{Position -4107.96 4452.88 203.63}
+		{xform zl -133.74 scale 1.656}
+		{Constrain none}
+		{Opacity 0.894118}
+	}
+	{Entity "beach_cliff1" 0x4b3
+		{Position -3327.27 3977.48 -187.92}
+		{xform zl 177.1 y 4.69 zw -75.76 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b4
+		{Position -3433.36 4052.9 -187.92}
+		{xform zl 177.1 y 4.69 zw -144.91 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b5
+		{Position -2670.58 3953.66 -187.92}
+		{xform zl 177.1 y 4.69 zw -92.74 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b6
+		{Position -2968.41 3961.97 -187.92}
+		{xform zl 177.09 y 4.69 zw -101.44 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b7
+		{Position -2324.45 3945.56 -187.92}
+		{xform zl 177.09 y 4.67 zw -92.73 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b8
+		{Position -1948.45 3829.22 -187.92}
+		{xform zl 177.1 y 4.67 zw -132.47 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4b9
+		{Position -2010.57 3212.6 -168.92}
+		{xform zl 177.09 y 4.69 zw 123.53 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4ba
+		{Position -1809.97 3486.57 -187.92}
+		{xform zl 177.09 y 4.67 zw 168.3 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4bb
+		{Position -2322.04 3159.83 -168.92}
+		{xform zl 177.09 y 4.67 zw 91.43 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4bc
+		{Position -2484.15 3069.46 -168.92}
+		{xform zl 177.09 y 4.67 zw 148.46 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4bd
+		{Position -2488.38 3010.67 -168.92}
+		{xform zl 177.08 y 4.67 zw -122.45 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4be
+		{Position -2257.67 2882.49 -168.92}
+		{xform zl 177.08 y 4.67 zw -109.87 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4bf
+		{Position -1952.55 2785.1 -168.92}
+		{xform zl 177.07 y 4.66 zw -109.86 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4c0
+		{Position -1704.32 2509.87 -168.92}
+		{xform zl 177.07 y 4.66 zw -164.43 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4c1
+		{Position -1714.63 2154.51 -175.42}
+		{xform zl 177.07 y 4.66 zw 164.06 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "snow_dune" 0x4c2
+		{Position -785.91 859.85}
+		{xform zl -82.11}
+	}
+	{Entity "beach_cliff1" 0x4c3
+		{Position -1770.79 1967.77 -186.42}
+		{xform zl 177.05 y 4.65 zw 164.05 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4c4
+		{Position -1894.4 1625.96 -196.42}
+		{xform zl 177.05 y 4.65 zw 144.5 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4c5
+		{Position -2096.3 1383.73 -196.42}
+		{xform zl 177.05 y 4.64 zw 130.55 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4c6
+		{Position -2274.77 1367.59 -196.42}
+		{xform zl 177.05 y 4.64 zw 144.5 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x4c7
+		{Position -2512.49 1306.13 -196.42}
+		{xform zl 177.05 y 4.64 zw 90.33 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "hedgehog_wood" 0x4c8
+		{Position -2393.3 1939.64}
+		{xform scale 1.866}
+		{TexMod "win"}
+	}
+	{Entity "ground_pattern_snow" 0x4c9
+		{Position -2474.5 2118.68 205.26}
+		{xform zl 69.61 scale 2.275}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x408f
+		{Position -892.44 -1008.04 79.85}
+		{xform zl 76.76 y 166.91 zw 99.89 scale 1.089}
+		{Constrain none}
+		{DecalOrder 5}
+		{Opacity 0.694118}
+	}
+	{Entity "bush_euro_small3" 0x4090
+		{Position -3648.75 1322.15 -4.58}
+		{xform zl -62.5 scale 0.991}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x4091
+		{Position -3575.04 1304.79 -4.02}
+		{xform zl 142.22 scale 0.971}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x4092
+		{Position -3596.22 1273.37 -4.94}
+		{xform zl -144.38 scale 1.188}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x4093
+		{Position -3654.38 1283.15 -4.96}
+		{xform zl 130.78 scale 1.016}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x4094
+		{Position -3613.73 1295.14 -4.94}
+		{xform zl 9.97 scale 0.93}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "ground_pattern_snow" 0x4095
+		{Position 42.19 -1380.38 79.85}
+		{xform zl 76.76 y 166.9 zw 99.89 scale 1.089}
+		{Constrain none}
+		{DecalOrder 5}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x4096
+		{Position 1728.98 -1951.27 79.85}
+		{xform zl 76.76 y 166.9 zw 99.88 scale 1.089}
+		{Constrain none}
+		{DecalOrder 5}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x4097
+		{Position 3372.86 -1861.22 79.85}
+		{xform zl 76.76 y 166.9 zw 99.88 scale 1.089}
+		{Constrain none}
+		{DecalOrder 5}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x4098
+		{Position 2365.63 230.6 79.85}
+		{xform zl 76.76 y 166.9 zw 99.89 scale 1.089}
+		{Constrain none}
+		{DecalOrder 5}
+		{Opacity 0.694118}
+	}
+	{Entity "beach_cliff1" 0x2042
+		{Position -4637.13 2212.01 -141.92}
+		{xform zl 162.45 y 20.76 zw 60.48 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x2043
+		{Position -4496.08 2061.22 -123.92}
+		{xform zl -178.91 y 37.84 zw 55.69 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x2044
+		{Position -3844.42 13.75}
+		{xform zl 12.65}
+		{TexMod "win"}
+	}
+	{Entity "euro_snow_road1" 0x2045
+		{Position -3632.16 64.36}
+		{xform zl 12.65}
+		{TexMod "win"}
+	}
+	{Entity "snow_footsteps" 0x2047
+		{Position 1231.25 -3399.42}
+	}
+	{Entity "snow_footsteps" 0x2048
+		{Position 58.45 4023.12}
+	}
+	{Entity "snow_footsteps" 0x2049
+		{Position 1805.65 3877.09}
+	}
+	{Entity "snow_footsteps" 0x204a
+		{Position 2206.14 4136.49}
+	}
+	{Entity "snow_footsteps" 0x204b
+		{Position 2746.13 4115.64 198.98}
+	}
+	{Entity "snow_footsteps" 0x204c
+		{Position 1613.97 4092.38}
+	}
+	{Entity "snow_footsteps" 0x204e
+		{Position -2606.29 3429.12 199.98}
+	}
+	{Entity "snow_footsteps" 0x204f
+		{Position -2950.91 3160.13 199.98}
+	}
+	{Entity "snow_footsteps" 0x2050
+		{Position -4769.27 3276.92 199.98}
+	}
+	{Entity "snow_footsteps" 0x2051
+		{Position -4715.42 2972.2}
+	}
+	{Entity "snow_footsteps" 0x2052
+		{Position -3889.67 3550.98 199.98}
+	}
+	{Entity "snow_footsteps" 0x2053
+		{Position -4017.61 3679.64}
+	}
+	{Entity "snow_footsteps" 0x2054
+		{Position -4241.95 4662.94 199.98}
+	}
+	{Entity "snow_footsteps" 0x2055
+		{Position -3676.33 4584.25 201.1}
+	}
+	{Entity "euro_field_win" 0x4ca
+		{Position -2338.84 -4297.2}
+	}
+	{Entity "euro_field_win" 0x4cb
+		{Position -2117.93 -4303.48 130.02}
+	}
+	{Entity "euro_field_win" 0x4cc
+		{Position -2124.43 -4517.75 130.02}
+	}
+	{Entity "euro_field_win" 0x4cd
+		{Position -2347.47 -4503.34 129.98}
+	}
+	{Entity "euro_hay_stack2" 0x60de
+		{Position -2038.49 -4218.02 129.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x60df
+		{Position -2035.31 -4605.98 129.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x60e0
+		{Position -2222.83 -4406.2 129.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x60e1
+		{Position -2431.29 -4592.15 129.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "tall-grass_01a" 0x60e2
+		{Position -2219.1 -4186.34 124.53}
+		{xform zl 127.47}
+		{TexMod "win"}
+	}
+	{Entity "tall-grass_01a" 0x60e3
+		{Position -2461.9 -4392.29 124.53}
+		{xform zl 42.08}
+		{TexMod "win"}
+	}
+	{Entity "rocks_pile" 0x60e4
+		{Position -1979.48 -3156.32}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60e5
+		{Position -1478.41 -3316.4}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60e6
+		{Position -1764.28 218.07}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60e7
+		{Position -2987.44 191.72}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60e8
+		{Position -255.61 -2471.63}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60e9
+		{Position 3003.47 -3602.09}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60ea
+		{Position 3304.88 -2592.18}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60eb
+		{Position 4493.93 -224.57}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60ec
+		{Position 1545.69 4752.94}
+		{xform zl -30.92}
+	}
+	{Entity "rocks_pile" 0x60ed
+		{Position 762.58 4679.02}
+		{xform zl -30.92}
+	}
+	{Entity "footpath_clay_b" 0x60ee
+		{Position -236.9 -1594.74}
+		{xform zl -24.53}
+	}
+	{Entity "plough_lines_win_1" 0x60ef
+		{Position -3011.33 2659.4 199.98}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f0
+		{Position -3055.68 2577.53}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f1
+		{Position -3099.06 2497.25 200.02}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f2
+		{Position -3149.78 2414.86}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f3
+		{Position -3404.96 2551.97}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f4
+		{Position -3355.14 2618.09 200.02}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f5
+		{Position -3300.06 2693.82}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f6
+		{Position -3239.87 2785.89 200.02}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f7
+		{Position -3189.73 2346.87}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f8
+		{Position -3432.29 2481.79}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60f9
+		{Position -3256.65 2280.62}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60fa
+		{Position -3476.71 2407.93}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60fb
+		{Position -3297.36 2203.88}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60fc
+		{Position -3517.42 2331.2}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60fd
+		{Position -2865.18 1954.3}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60fe
+		{Position -3085.24 2081.61}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x60ff
+		{Position -2799.31 2030.51}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6100
+		{Position -3019.37 2157.82}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6101
+		{Position -2738.62 2121.79}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6102
+		{Position -2958.68 2249.1}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6103
+		{Position -2680.88 2221.5}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6104
+		{Position -2900.94 2348.8}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6116
+		{Position -2621.54 2303.53}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6117
+		{Position -2841.6 2430.84}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6118
+		{Position -2566.37 2395.13}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6119
+		{Position -2786.43 2522.45}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x611a
+		{Position -2509.2 2479.12}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x611b
+		{Position -2729.26 2606.44}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x611c
+		{Position -2961.16 2734.91}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x611d
+		{Position -3181.22 2862.22}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x611e
+		{Position -2942.93 2814.47}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x611f
+		{Position -3162.99 2941.78}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6120
+		{Position -2838.06 2889.88}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6121
+		{Position -3058.12 3017.19}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6122
+		{Position -2435.87 2550.9}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6123
+		{Position -2655.93 2678.22}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6124
+		{Position -2404.14 2644.51}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6125
+		{Position -2624.21 2771.82}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6126
+		{Position -3332.78 3145.41}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6127
+		{Position -3552.84 3272.72}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6128
+		{Position -3341.43 3038.31}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6129
+		{Position -3561.49 3165.62}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x612a
+		{Position -3414.22 2931.58}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x612b
+		{Position -3634.28 3058.89}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x612c
+		{Position -3475.4 2810.21}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x612d
+		{Position -3695.46 2937.52}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x612e
+		{Position -3556.83 2728.67}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x612f
+		{Position -3776.89 2855.98}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6130
+		{Position -3616.71 2642.49}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6131
+		{Position -3836.77 2769.8}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6132
+		{Position -3661.13 2523.56}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6133
+		{Position -3881.19 2650.87}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6134
+		{Position -3716.95 2456.57}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6135
+		{Position -3937.01 2583.87}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6136
+		{Position -3629.95 2590.74}
+		{xform zl -29.13}
+	}
+	{Entity "plough_lines_win_1" 0x6137
+		{Position -3850.01 2718.05}
+		{xform zl -29.13}
+	}
+	{Entity "snow_c" 0x6138
+		{Position -4179.6 3146.87}
+	}
+	{Entity "snow_ridge" 0x6139
+		{Position -3421.97 3731.01}
+	}
+	{Entity "snow_terrain_b" 0x613a
+		{Position -3064.43 1516.48}
+		{xform zl -55.36}
+	}
+	{Entity "snow_terrain_b" 0x613b
+		{Position -3912.53 1952.09}
+		{xform zl -55.36}
+	}
+	{Entity "snow_terrain_b" 0x613c
+		{Position -3479.47 1814.03}
+		{xform zl -55.36}
+	}
+	{Entity "snow_trim_01" 0x613d
+		{Position -3495.32 1281.43}
+	}
+	{Entity "snow_trim_01" 0x613e
+		{Position -4409.31 1266.63}
+	}
+	{Entity "snow_trim_01" 0x613f
+		{Position 1480.89 3165.84 16.37}
+	}
+	{Entity "snow_trim_01" 0x6140
+		{Position 1046.46 3257.74}
+	}
+	{Entity "snow_trim_02_turn" 0x6141
+		{Position 533.86 3221.96}
+	}
+	{Entity "snow_trim_02_turn" 0x6142
+		{Position 3339.24 1712.02}
+	}
+	{Entity "snow_trim_02_turn" 0x6143
+		{Position 4181.27 816.22 1.86}
+	}
+	{Entity "snow_wave" 0x6144
+		{Position 3311.54 1363.56 26.01}
+	}
+	{Entity "snow_wave" 0x6145
+		{Position 3013.84 30.62 0.04}
+	}
+	{Entity "snow_wave" 0x6146
+		{Position 3471.56 622.65}
+	}
+	{Entity "snow_wave" 0x6147
+		{Position 4346.17 19.87 34.93}
+	}
+	{Entity "snow_wave_b" 0x6148
+		{Position 3852.77 371.31 0.03}
+	}
+	{Entity "snow_wave_b" 0x6149
+		{Position 2484.77 -3283.37 4.46}
+	}
+	{Entity "snow_terrain" 0x614a
+		{Position 334.25 -3409.01 12.23}
+	}
+	{Entity "snow_ridge" 0x614b
+		{Position 1304.16 3666.67}
+	}
+	{Entity "snow_ridge" 0x614c
+		{Position 3307.61 4267.63}
+	}
+	{Entity "snow_ridge" 0x614d
+		{Position 2660.05 4425.34}
+	}
+	{Entity "snow_terrain_b" 0x614e
+		{Position 2531.46 3326.64 1.07}
+	}
+	{Entity "snow_terrain_b" 0x614f
+		{Position 2067.33 3211.35 34.79}
+	}
+	{Entity "ruins_muddy" 0x6150
+		{Position 866.78 827.15}
+	}
+	{Entity "ruins_muddy" 0x6151
+		{Position 2203.56 1542.76}
+	}
+	{Entity "ruins_muddy" 0x6152
+		{Position 2408.56 602.39}
+	}
+	{Entity "stonechip1" 0x6153
+		{Position 2028.28 -1134.87}
+	}
+	{Entity "stonechip1" 0x6154
+		{Position 2079.4 -1231.09}
+	}
+	{Entity "crash_brick2" 0x6155
+		{Position 675.2 -11.99}
+	}
+	{Entity "crash_brick2" 0x6156
+		{Position 350.06 -789.88}
+	}
+	{Entity "crash_brick2" 0x6157
+		{Position -560.52 -640.07}
+	}
+	{Entity "crash_brick2" 0x6158
+		{Position -550.82 -730.83}
+	}
+	{Entity "crash_brick2" 0x6159
+		{Position -438.63 -526.9}
+	}
+	{Entity "crash_brick2" 0x615b
+		{Position -643.84 -733.07}
+	}
+	{Entity "crash_brick2" 0x615c
+		{Position 2172.99 103.71}
+	}
+	{Entity "crash_brick2" 0x615d
+		{Position 2190.57 -129.47}
+	}
+	{Entity "crash_brick2" 0x615e
+		{Position 2684.24 -1509.57 0.02}
+	}
+	{Entity "crash_brick2" 0x615f
+		{Position 2630.59 -2218.06 -0.02}
+	}
+	{Entity "crash_brick2" 0x6160
+		{Position 2752.12 -2364.98 -0.03}
+	}
+	{Entity "crash_brick2" 0x6161
+		{Position 2698.89 -2315.96 0.02}
+	}
+	{Entity "crash_brick2" 0x6162
+		{Position 2787.32 -2365.8}
+	}
+	{Entity "crash_brick2" 0x6163
+		{Position 2599.7 -2191.74}
+	}
+	{Entity "crash_brick2" 0x6164
+		{Position 2111.77 -1908.64}
+	}
+	{Entity "crash_brick2" 0x6165
+		{Position 2035.15 -1903.83}
+	}
+	{Entity "crash_brick2" 0x6166
+		{Position 1830.89 -1480.93}
+	}
+	{Entity "crash_brick2" 0x6167
+		{Position 1760.57 -1591.36}
+	}
+	{Entity "crash_brick2" 0x6168
+		{Position 1694.14 -1668.75}
+	}
+	{Entity "crash_brick2" 0x6169
+		{Position 1064.46 -1868.08}
+	}
+	{Entity "crash_brick2" 0x616a
+		{Position 1144.66 -1790.49}
+	}
+	{Entity "crash_brick2" 0x616b
+		{Position 1151.13 -1858.98}
+	}
+	{Entity "crash_brick2" 0x616c
+		{Position 1012 -1823.04}
+	}
+	{Entity "crash_brick2" 0x616d
+		{Position 1014.84 -1998.29}
+	}
+	{Entity "crash_brick2" 0x616e
+		{Position 1012.41 -1896.81}
+	}
+	{Entity "crash_brick2" 0x616f
+		{Position 1130.38 -1956}
+	}
+	{Entity "crash_brick2" 0x6170
+		{Position 1182.71 -1987.15}
+	}
+	{Entity "crash_brick2" 0x6171
+		{Position -93.75 -1218.06}
+	}
+	{Entity "crash_brick2" 0x6172
+		{Position -58.24 -1056.72}
+	}
+	{Entity "crash_brick2" 0x6173
+		{Position -136 -1024.43}
+	}
+	{Entity "crash_brick2" 0x6174
+		{Position -154.91 -1043.4}
+	}
+	{Entity "crash_brick2" 0x6175
+		{Position -30.83 -977.62}
+	}
+	{Entity "crash_brick2" 0x6176
+		{Position -2.67 -1033.29}
+	}
+	{Entity "crash_brick2" 0x6177
+		{Position -377.31 -1192.4}
+	}
+	{Entity "crash_brick2" 0x6178
+		{Position -641.15 -647.96}
+	}
+	{Entity "crash_brick2" 0x6179
+		{Position -561.34 -526.46}
+	}
+	{Entity "crash_brick2" 0x617a
+		{Position -734.67 -270.41 6.85}
+	}
+	{Entity "crash_brick2" 0x617b
+		{Position -826.32 -179.25}
+	}
+	{Entity "crash_brick2" 0x617c
+		{Position -991.01 -563.03}
+	}
+	{Entity "snow_dune_02" 0x617d
+		{Position 3089.09 -3410.38}
+	}
+	{Entity "snow_dune_03" 0x617e
+		{Position 4164.69 -4237.06 150.03}
+	}
+	{Entity "snow_skid_02" 0x617f
+		{Position 4751.54 -3864.43 146.16}
+	}
+	{Entity "winter_roads_tank_straight" 0x6180
+		{Position -1666.15 4549.19}
+		{xform zl -45.66}
+	}
+	{Entity "winter_roads_tank_straight" 0x6181
+		{Position -1404.09 4285.21}
+		{xform zl -45.66}
+	}
+	{Entity "winter_roads_tank_t-junction" 0x6182
+		{Position -2119.26 938.45}
+		{xform zl -162.62}
+	}
+	{Entity "winter_roads_veh_curved" 0x6184
+		{Position -3286.26 290.49}
+		{xform zl 51.94}
+	}
+	{Entity "winter_roads_tank_t-junction" 0x50c8
+		{Position -3080.61 653.13}
+		{xform zl -80.44}
+	}
+	{Entity "winter_roads_veh_curved" 0x50c9
+		{Position -3356.58 913.25}
+		{xform zl 138.14}
+	}
+	{Entity "euro_snow_road1" 0x50ca
+		{Position -3497.09 103.6}
+		{xform zl 24.25}
+		{TexMod "win"}
+	}
+	{Entity "winter_roads_veh_straight" 0x50cb
+		{Position -2758.76 778.14 4.96}
+		{xform zl 18.79}
+	}
+	{Entity "winter_roads_veh_straight" 0x50cc
+		{Position -2442.72 928.9 9.64}
+		{xform zl 32.38}
+	}
+	{Entity "snow_skid_02" 0x408e
+		{Position -2358.36 -2945.42 128.96}
+		{xform zl -154.58}
+	}
+	{Entity "euro_hay_stack2" 0x4099
+		{Position -1040.48 -3653.25 51.71}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x409a
+		{Position -935.8 -4089.45 79.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x409b
+		{Position -468.26 -3208.35 18.79}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x409c
+		{Position -377.41 -3653.57 78.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x409d
+		{Position -1761.75 -3721.9 128.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x409e
+		{Position 748.82 -4186.38 79.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x409f
+		{Position 767.4 -3234.6 78.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x40a0
+		{Position 1554.67 -4672.54 79.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x40a1
+		{Position 91.09 -3747.15 78.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_hay_stack2" 0x40a2
+		{Position 270.13 -4556.04 79.97}
+		{xform zl -154.28}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x40a3
+		{Position 4457.02 -3557.35 144.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x305e
+		{Position 4398.81 -2868.09 144.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x305f
+		{Position 4118.39 -3180.67 144.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x3060
+		{Position 4383.6 -3985.71 144.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x3061
+		{Position 4777.06 -4870.9 144.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x3062
+		{Position 3254.02 -4197.08 91.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x3063
+		{Position 2890.67 -3736.67 91.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x3064
+		{Position 3783.36 -3927.48 106}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "euro_conifer1" 0x3065
+		{Position 4662.9 -1798.38 115.5}
+		{xform zl -2.38}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "pine3" 0x3066
+		{Position 4441.14 -3810.16}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3067
+		{Position 4491.5 -3828.25 134.63}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "pine3" 0x3068
+		{Position 4561.52 -3312.22}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x3069
+		{Position 4611.9 -3330.31 134.63}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "pine3" 0x306a
+		{Position 3489.64 -4619.38 65.5}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x306b
+		{Position 3540.01 -4637.47 100.13}
+		{xform zl 146.72 scale 0.981}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x306c
+		{Position 4475.91 -3149.99 134.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x306d
+		{Position 4362.96 -3238.1 137.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x306e
+		{Position 4240.18 -3606.72 137.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x306f
+		{Position 3606.61 -4557.04 91.86}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x3070
+		{Position 3160.01 -3997.53 87.36}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x3071
+		{Position 4046.65 -4291.33 141.36}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x3072
+		{Position -55.67 -3128.77 45.36}
+		{xform zl 147.47 scale 1.191}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x707d
+		{Position -86.51 3487.71 2.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x707e
+		{Position 4908.84 -2283.56 187.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x707f
+		{Position 4796.7 -2039.48 192.97}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7080
+		{Position 4923.08 -1941.5 187.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7081
+		{Position 4596.46 -2978.39 140.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7082
+		{Position 4260.41 -3046.84 140.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7083
+		{Position 4217.04 -3459.25 140.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7084
+		{Position 4369.67 -3682.96 140.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7085
+		{Position 3896.95 -4100.5 140.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7086
+		{Position 4253.5 -3972.38 140.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7087
+		{Position 2970.11 -3912.26 97.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7088
+		{Position 3129.8 -4131.19 97.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x7089
+		{Position 3400 -4420.77 97.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "bush_euro_small3" 0x708a
+		{Position 3189.12 -4152.85 97.47}
+		{xform zl -91.38 scale 1.002}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "tent2" 0x708b
+		{Position 3545.11 3976.76}
+		{TexMod "win"}
+	}
+	{Entity "tent2" 0x708c
+		{Position 1838.98 4526.29}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x708d
+		{Position 1982.76 1980.21}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x708e
+		{Position 2122.39 1950.79}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x708f
+		{Position 328.58 2020.21}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x7090
+		{Position 78.54 1885.45}
+		{xform zl 43.32}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x7092
+		{Position -98.17 1505.33}
+		{xform zl 67.58}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x7093
+		{Position -56.92 1665.23}
+		{xform zl 69.32}
+		{TexMod "win"}
+	}
+	{Entity "tree_euro_small2" 0x3073
+		{Position -1704.6 -563.48 -39.22}
+		{xform zl -106.31 scale 1.422}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3074
+		{Position 2197.25 2648.54}
+		{xform zl -26.88}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3075
+		{Position 1912.55 2095.51}
+		{xform zl -125.83}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3076
+		{Position 437.75 2097.6}
+		{xform zl -105.06}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3077
+		{Position 1854.27 2944.85}
+		{xform zl -165.12}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3078
+		{Position 351.6 3515.07}
+		{xform zl -47.93}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3079
+		{Position 852.21 3344.59}
+		{xform zl -137}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x307a
+		{Position -374.79 3037.76}
+		{xform zl -122.26}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x307b
+		{Position -2683.03 3677.79}
+		{xform zl 99.02}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x307c
+		{Position -2703.43 2912.23}
+		{xform zl 62.25}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x307d
+		{Position -3884.09 4006.3}
+		{xform zl 116.45}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x307e
+		{Position -3966.9 3862.64}
+		{xform zl -166.46}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x307f
+		{Position -4396.61 3421}
+		{xform zl 58.81}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small" 0x3080
+		{Position -4792.34 3354.19 199.97}
+		{xform zl -51.07}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small_spread" 0x3081
+		{Position -4436.19 2947.49 193.98}
+		{xform zl 61.47}
+		{TexMod "win"}
+	}
+	{Entity "rocks_small_spread" 0x3082
+		{Position -4428.77 2648.02 182.82}
+		{xform zl -155.81}
+		{TexMod "win"}
+	}
+	{Entity "rock_cliff" 0x3083
+		{Position 3277.51 2968.94 22.49}
+		{TexMod "win"}
+	}
+	{Entity "rock_cliff" 0x3084
+		{Position 3948.53 3280.36}
+		{TexMod "win"}
+	}
+	{Entity "rock_cliff" 0x3085
+		{Position 4047.34 3703.25}
+		{TexMod "win"}
+	}
+	{Entity "rock_group01" 0x3086
+		{Position 2311.18 2028.28}
+		{TexMod "win"}
+	}
+	{Entity "rock_group01" 0x3088
+		{Position 3149.42 1832.35}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50cd
+		{Position 887.57 -3929.87}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50ce
+		{Position 136.44 -4094.41 80.01}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50cf
+		{Position -249.73 -3957.55}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50d0
+		{Position -109.99 -3413.31 78.98}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50d1
+		{Position 805.24 -2245.71}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50d2
+		{Position 1285.43 -2112.46}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50d3
+		{Position 2116.07 -2224.86}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50d5
+		{Position -1588.99 -1632.47}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro5" 0x50d6
+		{Position -1491.61 -1360.32}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro6" 0x1049
+		{Position -1355.37 -1570.94}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro6" 0x104b
+		{Position -3626.07 317.25}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro6" 0x104c
+		{Position -3531.93 -183.82}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro6" 0x104d
+		{Position -1836.54 993.7}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro6" 0x104e
+		{Position -292.47 1062.31}
+		{TexMod "win"}
+	}
+	{Entity "rock_moss_euro6" 0x104f
+		{Position 1072.01 2965.53}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1050
+		{Position 1031.56 2341.7}
+		{xform zl 9.39}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1051
+		{Position 1253.79 2411.29}
+		{xform zl -1.75}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1052
+		{Position 1492.86 2377.11}
+		{xform zl 3.51}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1053
+		{Position 1701.29 2340.97}
+		{xform zl -12.88}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1054
+		{Position -665.44 -1548.41}
+		{xform zl -24.97}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1055
+		{Position -517.63 -1597.48}
+		{xform zl -9.68}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1056
+		{Position 360.28 -2090.69}
+		{xform zl -0.06}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1057
+		{Position 63.28 -2016.88}
+		{xform zl -20.95}
+		{TexMod "win"}
+	}
+	{Entity "wired_obstacle4" 0x1058
+		{Position -68.78 -1888.26}
+		{xform zl -56.18}
+		{TexMod "win"}
+	}
+	{Entity "water_river_na" 0x1059
+		{Position -4747.93 -744.32 -12.5}
+		{xform zl 88.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x105a
+		{Position -4169.84 -740.57 -12.5}
+		{xform zl 88.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x105b
+		{Position -3586.34 -946.32 -12.5}
+		{xform zl 88.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x105c
+		{Position -2942.24 -915.04 -12.5}
+		{xform zl 100.96 scale 1.493}
+	}
+	{Entity "water_river_na" 0x105d
+		{Position -2358.15 -807.46 -12.5}
+		{xform zl 88.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x105e
+		{Position -2277.88 -544.11 -12.5}
+		{xform zl 137.23 scale 1.493}
+	}
+	{Entity "water_river_na" 0x105f
+		{Position -1796.92 -284.45 -12.5}
+		{xform zl 88.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1060
+		{Position -1652.45 -708.2 -12.5}
+		{xform zl 130.33 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1061
+		{Position -1416.37 -284.1 -12.5}
+		{xform zl 88.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1062
+		{Position -1124.9 23.35 -12.5}
+		{xform zl 159.88 scale 1.842}
+	}
+	{Entity "water_river_na" 0x1063
+		{Position -1215.14 735.44 -12.5}
+		{xform zl 36.66 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1064
+		{Position -1371.4 1287.68 -12.5}
+		{xform zl 165.46 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1065
+		{Position -1174.94 1802.61 -12.5}
+		{xform zl 165.46 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1066
+		{Position -935.46 2394.08 -12.5}
+		{xform zl 165.46 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1067
+		{Position -756.51 2895.57 -12.5}
+		{xform zl 178.04 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1068
+		{Position -680 3576 -12.5}
+		{xform zl 165.46 scale 1.493}
+	}
+	{Entity "water_river_na" 0x1069
+		{Position -742.03 4117.31 -12.5}
+		{xform zl 165.46 scale 1.493}
+	}
+	{Entity "water_river_na" 0x106a
+		{Position -1006.53 4612.19 -12.5}
+		{xform zl -152.83 scale 1.493}
+	}
+	{Entity "water_river_na" 0x106b
+		{Position -1169.94 4973.81 -12.5}
+		{xform zl -164.04 scale 1.493}
+	}
+	{Entity "snow_embankment3b" 0x106c
+		{Position -1597 3145.08 193.11}
+		{xform zl 21.66}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x106d
+		{Position -1592.22 3058.68 180}
+		{xform zl 176.28}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3b" 0x6814
+		{Position 1118.68 -2897.31 193.11}
+		{xform zl 50.34}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x6815
+		{Position 1164.35 -2970.83 180}
+		{xform zl -155.03}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3b" 0x6816
+		{Position -2125.02 -2927.07 193.11}
+		{xform zl 50.34}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x6817
+		{Position -2079.36 -3000.59 180}
+		{xform zl -155.03}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3b" 0x6818
+		{Position -1014.11 -3411.03 193.11}
+		{xform zl 80.37}
+		{Constrain none}
+	}
+	{Entity "snow_embankment3a" 0x6819
+		{Position -937.78 -3451.82 180}
+		{xform zl -124.99}
+		{Constrain none}
+	}
+	{Entity "winter_roads_tank_curved" 0x6183
+		{Position -1212.09 3992.92}
+		{xform zl 108.99}
+	}
+	{Entity "winter_roads_tank_straight" 0x6185
+		{Position -1202.51 3617.32}
+		{xform zl -100.9}
+	}
+	{Entity "winter_roads_tank_t-junction" 0x6186
+		{Position -1114.76 3268.64}
+		{xform zl -92.63}
+	}
+	{Entity "winter_roads_tank_straight" 0x6187
+		{Position -1256.61 2923.49}
+		{xform zl -89.61}
+	}
+	{Entity "winter_roads_tank_straight" 0x6188
+		{Position -1294.1 2575.76}
+		{xform zl 75.3}
+	}
+	{Entity "winter_roads_tank_straight" 0x6189
+		{Position -1398.37 2246.67}
+		{xform zl -111.77}
+	}
+	{Entity "winter_roads_tank_straight" 0x618a
+		{Position -1531.74 1909.13}
+		{xform zl 68.91}
+	}
+	{Entity "winter_roads_tank_straight" 0x618b
+		{Position -1655.46 1589.89}
+		{xform zl 69.74}
+	}
+	{Entity "winter_roads_tank_curved" 0x618c
+		{Position -1837.76 1249.37}
+		{xform zl 49.72}
+	}
+	{Entity "winter_roads_tank_straight" 0x618d
+		{Position -261.23 3254.17}
+		{xform zl 0.97}
+	}
+	{Entity "winter_roads_tank_curved" 0x2046
+		{Position 39.52 3179.08}
+		{xform zl 153.42}
+	}
+	{Entity "winter_roads_tank_straight" 0x2056
+		{Position 304.04 2922.43}
+		{xform zl -56.44}
+	}
+	{Entity "winter_roads_tank_straight" 0x2057
+		{Position 521.32 2636.44}
+		{xform zl 130.37}
+	}
+	{Entity "trench_modular" 0x40a4
+		{Position 602.65 -1871.1 0}
+		{xform zl -12.42}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x40a5
+		{Position 652.03 -1881.5 0.21}
+		{xform zl -12.42}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x40a6
+		{Position 700.39 -1893.57 0.44}
+		{xform zl -12.42}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular_ramp" 0x40a7
+		{Position 750 -1904.44 0.89}
+		{xform zl -12.42}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x40a9
+		{Position -374.65 -1580.06 3.08}
+		{xform zl -27.72}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x40aa
+		{Position -331.21 -1604.46 -1.04}
+		{xform zl -27.72}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular_ramp" 0x40ab
+		{Position -286.22 -1628.03 -0.61}
+		{xform zl -27.72}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x813
+		{Position -236.54 -1653.51 -0.51}
+		{xform zl -27.71}
+		{TexMod "win"}
+	}
+	{Entity "trench_modular" 0x814
+		{Position -194.79 -1675.41 1.33}
+		{xform zl -27.71}
+		{TexMod "win"}
+	}
+	{Entity "winter_roads_tank_t-junction" 0x7803
+		{Position 810.81 2360.45}
+		{xform zl -179.25}
+	}
+	{Entity "winter_roads_tank_straight" 0x3800
+		{Position 1154.14 2515.73}
+		{xform zl -171.76}
+	}
+	{Entity "winter_roads_tank_straight" 0x3801
+		{Position 1525.48 2549.05}
+		{xform zl -179.91}
+	}
+	{Entity "winter_roads_tank_straight" 0x3802
+		{Position 1895.29 2523.71}
+		{xform zl 171.9}
+	}
+	{Entity "winter_roads_tank_straight" 0x3803
+		{Position 3597.11 2793.36}
+		{xform zl -154.71}
+	}
+	{Entity "winter_roads_veh_curved" 0x3804
+		{Position 2891.87 2455.62}
+		{xform zl 2.56}
+	}
+	{Entity "winter_roads_tank_straight" 0x3805
+		{Position 2514.11 2497.42}
+		{xform zl 171.9}
+	}
+	{Entity "winter_roads_tank_straight" 0x3806
+		{Position 2203.4 2508.96}
+		{xform zl -176.91}
+	}
+	{Entity "winter_roads_tank_straight" 0x3807
+		{Position 3221.48 2581.68}
+		{xform zl -143.16}
+	}
+	{Entity "winter_roads_tank_straight" 0x3808
+		{Position 3456.49 2727.53}
+		{xform zl -154.71}
+	}
+	{Entity "winter_roads_tank_straight" 0x3809
+		{Position 3912.93 2990.59}
+		{xform zl -142.75}
+	}
+	{Entity "winter_roads_tank_straight" 0x380a
+		{Position 4181.35 3222.53}
+		{xform zl -135.61}
+	}
+	{Entity "winter_roads_tank_straight" 0x380b
+		{Position 4463.08 3450.91}
+		{xform zl -148.67}
+	}
+	{Entity "winter_roads_tank_straight" 0x380c
+		{Position 4773.71 3620.78}
+		{xform zl -154.71}
+	}
+	{Entity "winter_roads_tank_straight" 0x380d
+		{Position 4975.54 3726.83}
+		{xform zl -154.71}
+	}
+	{Entity "beach_cliff1" 0x380e
+		{Position 3123.32 3177.42 -182.92}
+		{xform zl -153.6 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "beach_cliff1" 0x380f
+		{Position 2947.58 3315.88 -236.42}
+		{xform zl -147.17 scale 1.849}
+		{Constrain none}
+		{TexMod "win"}
+	}
+	{Entity "winter_roads_tank_curved" 0x3810
+		{Position 2244.04 -2999.26}
+		{xform zl -119.72}
+	}
+	{Entity "winter_roads_tank_curved" 0x5800
+		{Position 2999.82 -2648.9}
+		{xform zl 44.48}
+	}
+	{Entity "winter_roads_tank_straight" 0x5801
+		{Position 2494.62 -2825.34 -0.02}
+		{xform zl 11.22}
+	}
+	{Entity "winter_roads_tank_curved" 0x5802
+		{Position 3075.48 -2322.89}
+		{xform zl 108.19}
+	}
+	{Entity "winter_roads_tank_straight" 0x5803
+		{Position 2727.7 -2779.08 -0.02}
+		{xform zl 9}
+	}
+	{Entity "winter_roads_tank_straight" 0x5804
+		{Position 2865.69 -2036.92 -0.02}
+		{xform zl -39.12}
+	}
+	{Entity "winter_roads_tank_straight" 0x50d4
+		{Position 2583.1 -1819.17 -0.02}
+		{xform zl -35.4}
+	}
+	{Entity "winter_roads_tank_straight" 0x50d7
+		{Position -1440.1 -2017.27}
+		{xform zl 46.44}
+	}
+	{Entity "winter_roads_tank_straight" 0x50d8
+		{Position -1197.96 -1760.93}
+		{xform zl 46.44}
+	}
+	{Entity "winter_roads_veh_t-junction" 0x50d9
+		{Position -1753.18 -2014.18 -0.04}
+	}
+	{Entity "winter_roads_tank_straight" 0x50da
+		{Position -946.72 -1499.67}
+		{xform zl 46.44}
+	}
+	{Entity "winter_roads_tank_curved" 0x50db
+		{Position -2777.74 -1844.74}
+		{xform zl -176.12}
+	}
+	{Entity "winter_roads_tank_straight" 0x50dd
+		{Position -2415.61 -1936.68}
+		{xform zl -24.91}
+	}
+	{Entity "winter_roads_tank_straight" 0x1800
+		{Position -2111.14 -2081.1}
+		{xform zl -24.91}
+	}
+	{Entity "fly_small" 0x228
+		{Position 4027.5 -336.34 16.22}
+	}
+	{Entity "mossy_soil" 0x5400
+		{Position -2220.05 2519.77 693.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5401
+		{Position -2240.68 2496.06 720.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5402
+		{Position -2388.18 2139.21 693.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5403
+		{Position -2408.81 2115.5 720.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5404
+		{Position -2529.03 1797.29 693.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5405
+		{Position -2549.66 1773.58 720.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5406
+		{Position 3374 3722.01 693.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5407
+		{Position 3353.37 3698.3 720.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5408
+		{Position 2490.9 4083.1 692.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5409
+		{Position 2470.27 4059.39 719.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x540a
+		{Position 2000.97 4084.05 692.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x540b
+		{Position 1980.34 4060.34 719.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x540c
+		{Position -413 -4212.06 573.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x540d
+		{Position -433.63 -4235.77 600.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x540e
+		{Position -1799.05 -3967.42 623.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x540f
+		{Position -1819.68 -3991.13 650.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5410
+		{Position 1221.18 -4090.96 573.94}
+		{xform zl -134.47}
+		{DecalOrder 11}
+	}
+	{Entity "mossy_soil" 0x5411
+		{Position 1200.55 -4114.67 600.48}
+		{xform zl -73.71}
+		{DecalOrder 11}
+	}
+	{Entity "ground_pattern_snow" 0x2c00
+		{Position -4022.23 3888.58 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c01
+		{Position -4502.17 3447.31 205.26}
+		{xform zl 50.13 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c02
+		{Position 3363.18 3689.65 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c03
+		{Position 1994.01 3910.08 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c04
+		{Position 2778.97 4087.26 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c05
+		{Position 1751.9 4347.43 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c06
+		{Position -3156.81 -2538.23 205.26}
+		{xform zl 50.73 scale 1.725}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c07
+		{Position -3639.29 -2893.02 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Entity "ground_pattern_snow" 0x2c08
+		{Position -2902.06 -2319.84 205.26}
+		{xform zl 69.61 scale 1.409}
+		{Constrain none}
+		{Opacity 0.694118}
+	}
+	{Link 0x167 {0x163 "sandbag"}}
+	{Link 0x169 {0x3004 "sandbag"}}
+	{Link 0x1023 {0x1039 "gbn7_pc01_point"}}
+	{Link 0x1025 {0x1039 "gbn7_pc02_point"}}
+	{Link 0x1026 {0x1039 "gbn7_pc03_point"}}
+	{Link 0x1027 {0x1039 "gbn7_pc04_point"}}
+	{Link 0x1028 {0x1039 "gbn7_pc05_point"}}
+	{Link 0x1029 {0x1039 "gbn7_pc06_point"}}
+	{Link 0x102a {0x1039 "gbn7_pc07_point"}}
+	{Link 0x102b {0x1039 "gbn7_pc08_point"}}
+	{Link 0x102c {0x1039 "gbn7_pc09_point"}}
+	{Link 0x102d {0x1039 "gbn7_pc10_point"}}
+	{Link 0x102e {0x1039 "gbn7_pc11_point"}}
+	{Link 0x102f {0x1039 "gbn7_pc12_point"}}
+	{Link 0x1030 {0x1039 "gbn7_pc13_point"}}
+	{Link 0x1031 {0x1039 "gbn7_pc15_point"}}
+	{Link 0x1032 {0x1039 "gbn7_pc16_point"}}
+	{Link 0x1033 {0x1039 "gbn7_pc17_point"}}
+	{Link 0x1034 {0x1039 "gbn7_pc18_point"}}
+	{Link 0x1035 {0x1039 "gbn7_pc19_point"}}
+	{Link 0x1036 {0x1039 "gbn7_pc20_point"}}
+	{Link 0x1038 {0x1039 "gbn7_pc14_point"}}
+	{Link 0x504f {0x5061 "e_f018_point"}}
+	{Link 0x5050 {0x5061 "e_f001_point"}}
+	{Link 0x5051 {0x5061 "e_f002_point"}}
+	{Link 0x5052 {0x5061 "e_f003_point"}}
+	{Link 0x5053 {0x5061 "e_f004_point"}}
+	{Link 0x5054 {0x5061 "e_f005_point"}}
+	{Link 0x5055 {0x5061 "e_f006_point"}}
+	{Link 0x5056 {0x5061 "e_f007_point"}}
+	{Link 0x5057 {0x5061 "e_f008_point"}}
+	{Link 0x5058 {0x5061 "e_f009_point"}}
+	{Link 0x5059 {0x5061 "e_f010_point"}}
+	{Link 0x505a {0x5061 "e_f011_point"}}
+	{Link 0x505b {0x5061 "e_f012_point"}}
+	{Link 0x505c {0x5061 "e_f013_point"}}
+	{Link 0x505d {0x5061 "e_f014_point"}}
+	{Link 0x505e {0x5061 "e_f015point"}}
+	{Link 0x505f {0x5061 "e_f016_point"}}
+	{Link 0x5060 {0x5061 "e_f017_point"}}
+	{Link 0x5062 {0x5074 "e_f018_point"}}
+	{Link 0x5063 {0x5074 "e_f001_point"}}
+	{Link 0x5064 {0x5074 "e_f002_point"}}
+	{Link 0x5065 {0x5074 "e_f003_point"}}
+	{Link 0x5066 {0x5074 "e_f004_point"}}
+	{Link 0x5067 {0x5074 "e_f005_point"}}
+	{Link 0x5068 {0x5074 "e_f006_point"}}
+	{Link 0x5069 {0x5074 "e_f007_point"}}
+	{Link 0x506a {0x5074 "e_f008_point"}}
+	{Link 0x506b {0x5074 "e_f009_point"}}
+	{Link 0x506c {0x5074 "e_f010_point"}}
+	{Link 0x506d {0x5074 "e_f011_point"}}
+	{Link 0x506e {0x5074 "e_f012_point"}}
+	{Link 0x506f {0x5074 "e_f013_point"}}
+	{Link 0x5070 {0x5074 "e_f014_point"}}
+	{Link 0x5071 {0x5074 "e_f015point"}}
+	{Link 0x5072 {0x5074 "e_f016_point"}}
+	{Link 0x5073 {0x5074 "e_f017_point"}}
+	{Link 0x60cd {0x60ce "sandbag"}}
+}

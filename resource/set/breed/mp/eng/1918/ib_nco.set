@@ -1,0 +1,67 @@
+{breed
+	{behaviour soldier}
+	{skin "djakovic_officer"}
+	{portrait dab_brig_officer}
+	{icon pistol}
+	{icon_priority 1}
+	{tags "soldier"}
+	{nationality pol}
+	{armors
+		{head cap_star_brown}
+	}
+	{perks
+		{"rocketlauncher" lvl_1
+		}
+		{"rifle" lvl_2
+		}
+		{"pistol" lvl_2
+		}
+		{"smg" lvl_1
+		}
+		{"mgun" lvl_1
+		}
+		{"melee" lvl_3
+		}
+		{"health" "100%"
+		}
+		{"health_regeneration" "15%"
+		}
+		{"stamina" "120%"
+		}
+		{"stamina_regeneration" "125%"
+		}
+		{"vision" human
+		}
+		{"mechanic"}
+		{"tank_gun" lvl_1
+		}
+	}
+	{veterancy
+		{"lvl_1" 10
+		}
+		{"lvl_2" 20
+		}
+		{"lvl_3" 30
+		}
+		{"lvl_4" 40
+		}
+		{"lvl_5" 40
+		}
+		{"lvl_6" 40
+		}
+		{"lvl_7" 60
+		}
+		{"lvl_8" 80
+		}
+	}
+	{inventory
+		{item "m24_splinter grenade" 2}
+		{item "bandage_ger" 3}
+		{item "binocular"}
+		{item "spain_accesories2"}
+		{item "nagant_revolver" filled}
+		{item "revolver_clip ammo" 60}
+		{item "shovel_rus"}
+		{in_hands 4}
+	}
+}

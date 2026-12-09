@@ -1,0 +1,7 @@
+{mod
+	{name "Spain 1936-39 - War of Brothers MP"}
+	{tags "Mod, Multiplayer, Maps"}
+	{desc "Multiplayer Battle Zones for Spain 1936-39 - War of Brothers. 5 maps, Spanish factions (Bando Nacional and Republica) with AI. v0.13. Requires Spain 1936-39 - War of Brothers, loaded before this mod."}
+	{minGameVersion "any"}
+	{maxGameVersion "any"}
+}

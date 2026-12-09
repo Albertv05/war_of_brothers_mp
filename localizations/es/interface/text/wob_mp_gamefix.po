@@ -1,0 +1,6308 @@
+msgctxt "desc/ammo/flare_eng artillery_88"
+msgid "Flare (Eng 25-pdr)"
+msgstr "Bengala (cañón 25 libras)"
+
+msgctxt "desc/ammo/flare_eng artillery_114"
+msgid "Flare (Eng 4.5-inch)"
+msgstr "Bengala (cañón 4,5 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng artillery_127"
+msgid "Flare (Eng 5-inch)"
+msgstr "Bengala (cañón 5 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng artillery_140"
+msgid "Flare (Eng 5.5-inch)"
+msgstr "Bengala (cañón 5,5 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng artillery_152"
+msgid "Flare (Eng 6-inch)"
+msgstr "Bengala (cañón 6 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng artillery_183"
+msgid "Flare (Eng 7.2-inch)"
+msgstr "Bengala (cañón 7,2 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng artillery_203"
+msgid "Flare (Eng 8-inch)"
+msgstr "Bengala (cañón 8 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng mortar_81"
+msgid "Flare (Eng Mortar 3-inch)"
+msgstr "Bengala (mortero inglés de 3 pulgadas)"
+
+msgctxt "desc/ammo/flare_eng mortar_107"
+msgid "Flare (Eng Mortar 4.2-inch)"
+msgstr "Bengala (mortero inglés de 4,2 pulgadas)"
+
+msgctxt "desc/ammo/7_65mm_pistol"
+msgid ".32 ACP Welrod Magazine"
+msgstr "Cargador Welrod .32 ACP"
+
+msgctxt "desc/ammo/eng_revolver_clip_38"
+msgid ".38 Revolver Mk.IIz Clip"
+msgstr "Revólver .38 Mk.IIz Clip"
+
+msgctxt "desc/ammo/eng_revolver_clip_45"
+msgid ".455 Webley Revolver Clip"
+msgstr "Cargador para revólver Webley .455"
+
+msgctxt "desc/ammo/sten_mag eng_smg"
+msgid "9mm Sten Magazine"
+msgstr "Cargador Sten de 9 mm"
+
+msgctxt "desc/ammo/lanchester_mag eng_smg"
+msgid "9mm Lanchester Magazine"
+msgstr "Cargador Lanchester de 9 mm"
+
+msgctxt "desc/ammo/de_lisle_carbine_mag"
+msgid ".45 ACP De Lisle Carbine Magazine"
+msgstr "Cargador para carabina De Lisle calibre .45 ACP"
+
+msgctxt "desc/ammo/rifle_eng clip"
+msgid ".303 Mk.VII Rifle Clip"
+msgstr "Cargador para rifle .303 Mk.VII"
+
+msgctxt "desc/ammo/mgun_eng belt"
+msgid ".303 Mk.VIIIz Belt"
+msgstr "Cinturón .303 Mk.VIIIz"
+
+msgctxt "desc/ammo/hmgun_eng"
+msgid "S.A. AP .5 inch W.I Belt"
+msgstr "Cinturón S.A. AP .5 pulgadas W.I"
+
+msgctxt "desc/stuff/hmgun_eng"
+msgid "S.A. AP .5 inch W.I Belt"
+msgstr "Cinturón S.A. AP .5 pulgadas W.I"
+
+msgctxt "desc/ammo/bulleteng_15_auto ap"
+msgid "S.A. AP 15mm W.G Mk.IZ Belt"
+msgstr "Cinturón S.A. AP 15 mm W.G Mk.IZ"
+
+msgctxt "desc/stuff/bulleteng_15_auto ap"
+msgid "S.A. AP 15mm W.G Mk.IZ Belt"
+msgstr "Cinturón S.A. AP 15 mm W.G Mk.IZ"
+
+msgctxt "desc/ammo/bren_drum_mag"
+msgid ".303 Bren Drum Magazine"
+msgstr "Cargador de tambor Bren .303"
+
+msgctxt "desc/ammo/vickers_berthier_mag"
+msgid ".303 Vickers-Berthier Magazine"
+msgstr "Cargador Vickers-Berthier .303"
+
+msgctxt "desc/ammo/lewis_mag"
+msgid ".303 Lewis Gun Magazine"
+msgstr "Cargador para ametralladora Lewis calibre .303"
+
+msgctxt "desc/ammo/vickers_go_mag"
+msgid ".303 Vickers GO Magazine"
+msgstr "Cargador .303 Vickers GO "
+
+msgctxt "desc/ammo/bullet_37x257 eng ap"
+msgid "37mm AP Shot Mk.I [<c(ff6a00)>AP</c>] <c(65696d)>L/45</c>"
+msgstr "Proyectil AP 37 mm AP Shot Mk.I [<c(ff6a00)>AP</c>] <c(65696d)>L/45</c>"
+
+msgctxt "desc/ammo/bullet_37x257 eng he"
+msgid "37mm HE Shell Mk.I [<c(ff1200)>HE</c>] <c(65696d)>L/45</c>"
+msgstr "Proyectil HE Mk.I de 37 mm [<c(ff1200)>HE</c>] <c(65696d)>L/45</c>"
+
+msgctxt "desc/ammo/bullet_40x158mm_auto eng he"
+msgid "40mm HE Shell [<c(ff1200)>HE</c>] <c(65696d)>L/39</c>"
+msgstr "Proyectil HE de 40 mm [<c(ff1200)>HE</c>] <c(65696d)>L/39</c>"
+
+msgctxt "desc/ammo/bullet_57x307 eng ap"
+msgid "6-pdr Hotchkiss AP Shot[<c(ff6a00)>AP</c>] <c(65696d)>L/40</c>"
+msgstr "Proyectil AP Hotchkiss de 6 libras [<c(ff6a00)>AP</c>] <c(65696d)>L/40</c>"
+
+msgctxt "desc/ammo/bullet_57x307 eng he"
+msgid "6-pdr Hotchkiss HE Shell [<c(ff1200)>HE</c>] <c(65696d)>L/40</c>"
+msgstr "Proyectil HE Hotchkiss de 6 libras [<c(ff1200)>HE</c>] <c(65696d)>L/40</c>"
+
+msgctxt "desc/ammo/bullet_57x441 eng ap"
+msgid "6-pdr AP Shot Mk.II.T [<c(ff6a00)>AP</c>] <c(65696d)>L/43 L/50</c>"
+msgstr "Proyectil 6-pdr AP Shot Mk.II.T [<c(ff6a00)>AP</c>] <c(65696d)>L/43 L/50</c>"
+
+msgctxt "desc/ammo/bullet_57x441 eng apc"
+msgid "6-pdr APC Shot Mk.VIII.T [<c(ff6a00)>APC</c>] <c(65696d)>L/43 L/50</c>"
+msgstr "Proyectil 6-pdr APC Shot Mk.VIII.T [<c(ff6a00)>APC</c>] <c(65696d)>L/43 L/50</c>"
+
+msgctxt "desc/ammo/bullet_57x441 eng apcbc"
+msgid "6-pdr APCBC Shot Mk.IX.T [<c(ff6a00)>APCBC</c>] <c(65696d)>L/43 L/50</c>"
+msgstr "Proyectil APCBC de 6 libras Mk.IX.T [<c(ff6a00)>APCBC</c>] <c(65696d)>L/43 L/50</c>"
+
+msgctxt "desc/ammo/bullet_57x441 eng apcr"
+msgid "6-pdr APCR Shot Mk.I.T [<c(48c445)>APCR</c>] <c(65696d)>L/43 L/50</c>"
+msgstr "Proyectil 6-pdr APCR Shot Mk.I.T [<c(48c445)>APCR</c>] <c(65696d)>L/43 L/50</c>"
+
+msgctxt "desc/ammo/bullet_57x441 eng apds"
+msgid "6-pdr APDS Shot Mk.I.T [<c(48c445)>APDS</c>] <c(65696d)>L/43 L/50</c>"
+msgstr "Proyectil APDS Mk.I.T de 6 libras [<c(48c445)>APDS</c>] <c(65696d)>L/43 L/50</c>"
+
+msgctxt "desc/ammo/bullet_57x441 eng he"
+msgid "6-pdr HE Shell Mk.X.T [<c(ff1200)>HE</c>] <c(65696d)>L/43 L/50</c>"
+msgstr "Proyectil HE Mk.X.T de 6 libras [<c(ff1200)>HE</c>] <c(65696d)>L/43 L/50</c>"
+
+msgctxt "desc/ammo/bulletusa_37 littlejohn apcr"
+msgid "37mm APSV Shot Mk.I.T [<c(48c445)>APCNR</c>] <c(65696d)>L/53</c>"
+msgstr "Proyectil 37 mm APSV Shot Mk.I.T [<c(48c445)>APCNR</c>] <c(65696d)>L/53</c>"
+
+msgctxt "desc/ammo/bulleteng_40 ap2"
+msgid "2-pdr AP Shot Mk.I.T [<c(ff6a00)>AP</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil 2-pdr AP Shot Mk.I.T [<c(ff6a00)>AP</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bulleteng_40 he"
+msgid "2-pdr HE Shell Mk.II.T [<c(ff1200)>HE</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil HE Mk.II.T de 2 libras [<c(ff1200)>HE</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bulleteng_40 littlejohn apcr"
+msgid "2-pdr APSV Shot Mk.I.T [<c(48c445)>APCNR</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil APSV Mk.I.T de 2 pulgadas [<c(48c445)>APCNR</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bulleteng_40 littlejohn apcr2"
+msgid "2-pdr APSV Shot Mk.II.T [<c(48c445)>APCNR</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil 2-pdr APSV Shot Mk.II.T [<c(48c445)>APCNR</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bulleteng_76 he2"
+msgid "17-pdr HE/HC Shell Mk.I.T [<c(ff1200)>HE</c>] <c(65696d)>L/55</c>"
+msgstr "Proyectil HE/HC Mk.I.T de 17 libras [<c(ff1200)>HE</c>] <c(65696d)>L/55</c>"
+
+msgctxt "desc/ammo/bullet_84x294 eng ap"
+msgid "18-pdr AP Shot Mk.I.T [<c(ff6a00)>AP</c>] <c(65696d)>L/28</c>"
+msgstr "Proyectil AP Mk.I.T de 18 libras [<c(ff6a00)>AP</c>] <c(65696d)>L/28</c>"
+
+msgctxt "desc/ammo/bullet_84x294 eng he"
+msgid "18-pdr HE Shell Mk.I [<c(ff1200)>HE</c>] <c(65696d)>L/28</c>"
+msgstr "Proyectil HE Mk.I de 18 libras [<c(ff1200)>HE</c>] <c(65696d)>L/28</c>"
+
+msgctxt "desc/ammo/bulleteng_94_l50 ap"
+msgid "3.7-inch AP Shot Mk.V.T [<c(ff6a00)>AP</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil AP Mk.V.T de 3.7 pulgadas [<c(ff6a00)>AP</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bulleteng_94_l50 he"
+msgid "3.7-inch HE Shell Mk.V [<c(ff1200)>HE</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil HE Mk.V de 3.7 pulgadas [<c(ff1200)>HE</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bulleteng_94_l50 aphe"
+msgid "3.7-inch SAP Shot Mk.IV.T [<c(ff6a00)>APHE</c>] <c(65696d)>L/50</c>"
+msgstr "Proyectil SAP Mk.IV.T de 3.7 pulgadas [<c(ff6a00)>APHE</c>] <c(65696d)>L/50</c>"
+
+msgctxt "desc/ammo/bullet_114x86 eng he"
+msgid "4.5-inch HE Shell Mk.I.D [<c(ff1200)>HE</c>] <c(65696d)>L/13.2</c>"
+msgstr "Proyectil HE Mk.I.D de 4,5 pulgadas [<c(ff1200)>HE</c>] <c(65696d)>L/13,2</c>"
+
+msgctxt "desc/ammo/bullet_114x86 eng wp"
+msgid "4.5-inch Smoke Bursting Shell Mk.I.D [<c(FFFFFF)>WP</c>] <c(65696d)>L/13.2</c>"
+msgstr "Proyectil fumígeno de 4,5 pulgadas Mk.I.D [<c(FFFFFF)>WP</c>] <c(65696d)>L/13,2</c>"
+
+msgctxt "desc/ammo/bulleteng_120 he"
+msgid "4.7-inch 50-lb HE Shell [<c(ff1200)>HE</c>] <c(65696d)>L/45</c>"
+msgstr "Proyectil HE de 4,7 pulgadas y 50 libras [<c(ff1200)>HE</c>] <c(65696d)>L/45</c>"
+
+msgctxt "desc/ammo/bulleteng_140 he2"
+msgid "5.5-inch HE 80-lb Shell Mk.I.D [<c(ff1200)>HE</c>] <c(65696d)>L/30</c>"
+msgstr "Proyectil HE de 5,5 pulgadas y 80 libras Mk.I.D [<c(ff1200)>HE</c>] <c(65696d)>L/30</c>"
+
+msgctxt "desc/ammo/bulleteng_152 he2"
+msgid "6-inch HE Shell Mk.XX.B [<c(ff1200)>HE</c>] <c(65696d)>L/35</c>"
+msgstr "Proyectil HE de 6 pulgadas Mk.XX.B [<c(ff1200)>HE</c>] <c(65696d)>L/35</c>"
+
+msgctxt "desc/ammo/bulleteng_230 he"
+msgid "No. 1 Demolition Bomb [<c(ff1200)>HE</c>] <c(65696d)>Flying Dustbin</c>"
+msgstr "Bomba de demolición n.º 1 [<c(ff1200)>HE</c>] <c(65696d)>Cubo de basura volador</c>"
+
+msgctxt "desc/ammo/mortareng_50 he"
+msgid "2-inch HE Bomb [<c(ff1200)>HE</c>]"
+msgstr "Bomba HE de 2 pulgadas [<c(ff1200)>HE</c>]"
+
+msgctxt "desc/ammo/mortareng_50 sm"
+msgid "2-inch Smoke Bomb [<c(FFFFFF)>SMOKE</c>]"
+msgstr "Bomba de humo de 2 pulgadas [<c(FFFFFF)>SMOKE</c>]"
+
+msgctxt "desc/ammo/mortareng_50 wp"
+msgid "2-inch Bursting Smoke Bomb [<c(FFFFFF)>WP</c>]"
+msgstr "Bomba de humo explosiva de 2 pulgadas [<c(FFFFFF)>WP</c>]"
+
+msgctxt "desc/ammo/mortareng_81 he"
+msgid "3-inch HE Bomb [<c(ff1200)>HE</c>]"
+msgstr "Bomba HE de 3 pulgadas [<c(ff1200)>HE</c>]"
+
+msgctxt "desc/ammo/mortareng_81 sm"
+msgid "3-inch Smoke Bomb [<c(FFFFFF)>SMOKE</c>]"
+msgstr "Bomba de humo de 3 pulgadas [<c(FFFFFF)>SMOKE</c>]"
+
+msgctxt "desc/ammo/mortareng_81 wp"
+msgid "3-inch Bursting Smoke Bomb [<c(FFFFFF)>WP</c>]"
+msgstr "Bomba de humo explosiva de 3 pulgadas [<c(FFFFFF)>WP</c>]"
+
+msgctxt "desc/ammo/mortareng_107 he"
+msgid "4.2-inch HE Bomb [<c(ff1200)>HE</c>]"
+msgstr "Bomba HE de 4,2 pulgadas [<c(ff1200)>HE</c>]"
+
+msgctxt "desc/ammo/mortareng_107 sm"
+msgid "4.2-inch Smoke Bomb [<c(FFFFFF)>SMOKE</c>]"
+msgstr "Bomba de humo de 4,2 pulgadas [<c(FFFFFF)>SMOKE</c>]"
+
+msgctxt "desc/ammo/mortareng_107 wp"
+msgid "4.2-inch Bursting Smoke Bomb [<c(FFFFFF)>WP</c>]"
+msgstr "Bomba de humo explosiva de 4,2 pulgadas [<c(FFFFFF)>WP</c>]"
+
+msgctxt "desc/ammo/eng_grenade he"
+msgid "[<c(ff1200)>HE</c>] Rifle Grenade No.36M Mk.I"
+msgstr "[<c(ff1200)>HE</c>] Granada de fusil n.º 36M Mk.I"
+
+msgctxt "desc/ammo/eng_grenade heat"
+msgid "[<c(c9a6ff)>HEAT</c>] Rifle Grenade No.68/AT"
+msgstr "[<c(c9a6ff)>HEAT</c>] Granada de fusil n.º 68/AT"
+
+msgctxt "desc/ammo/piat_bomb heat"
+msgid "[<c(c9a6ff)>HEAT</c>] PIAT Bomb Mk.IA"
+msgstr "[<c(c9a6ff)>HEAT</c>] Bomba PIAT Mk.IA"
+
+msgctxt "desc/ammo/piat_bomb heata"
+msgid "[<c(c9a6ff)>HEAT</c>] PIAT Bomb Mk.IV"
+msgstr "[<c(c9a6ff)>HEAT</c>] Bomba PIAT Mk.IV"
+
+msgctxt "desc/ammo/76mm_rp3 he"
+msgid "RP-3 60lb Rocket [<c(ff1200)>HE</c>]"
+msgstr "Cohete RP-3 de 60 libras [<c(ff1200)>HE</c>]"
+
+msgctxt "desc/ammo/air_bomb_eng_250lb"
+msgid "250lb GP Mk.IV Bomb"
+msgstr "Bomba GP Mk.IV de 250 libras"
+
+msgctxt "desc/ammo/air_bomb_eng_500lb"
+msgid "500lb MC Bomb"
+msgstr "Bomba MC de 500 libras"
+
+msgctxt "desc/ammo/m1907_mag"
+msgid "9mm M1907 Rounds"
+msgstr "Balas de 9mm de M1907"
+
+msgctxt "desc/ammo/kg_m21_mag"
+msgid "6.5mm KG M/21 Magazine"
+msgstr "Cargador de 6.5mm de KG M/21"
+
+msgctxt "desc/ammo/rifle_swe clip"
+msgid "6.5mm Mauser Rounds"
+msgstr "Balas de 6.5mm de Mauser"
+
+msgctxt "desc/ammo/bulletrus_45 apcbc"
+msgid "45 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+msgstr "45 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+
+msgctxt "desc/ammo/bulletger_75_l43 apcbc"
+msgid "75 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+msgstr "75 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+
+msgctxt "desc/ammo/bulletrus_76 apcbc"
+msgid "76 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+msgstr "76 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+
+msgctxt "desc/ammo/bulletrus_76 heatb"
+msgid "76 hkr 42-18/24-38 [<c(c9a6ff)>HEAT</c>]"
+msgstr "76 hkr 42-18/24-38 [<c(c9a6ff)>HEAT</c>]"
+
+msgctxt "desc/ammo/bulletrus_76 heatc"
+msgid "76 hrk Vj 42/C-18/24-38 [<c(c9a6ff)>HEAT</c>]"
+msgstr "76 hrk Vj 42/C-18/24-38 [<c(c9a6ff)>HEAT</c>]"
+
+msgctxt "desc/ammo/bullet_114x86 fin wp"
+msgid "114 fsakrv 51/61-106E [<c(FFFFFF)>WP</c>] <c(65696d)>L/15.6</c>"
+msgstr "114 fsakrv 51/61-106E [<c(FFFFFF)>WP</c>] <c(65696d)>L/15.6</c>"
+
+msgctxt "desc/ammo/mortarfin_300 he"
+msgid "[<c(ff1200)>HE</c>] 300-mm Mortar"
+msgstr "[<c(ff1200)>HE</c>] Mortero de 300 mm"
+
+msgctxt "desc/ammo/bulletrus_76_l55 apcbc"
+msgid "76 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+msgstr "76 psa-Vj4 [<c(ff6a00)>APCBC</c>]"
+
+msgctxt "desc/ammo/bulletfra_25 ap"
+msgid "25 mm Mle 1934 P (Ch F) [<c(ff6a00)>AP</c>] <c(65696d)>L/72</c>"
+msgstr "25 mm Mle 1934 P (Ch F) [<c(ff6a00)>AP</c>] <c(65696d)>L/72</c>"
+
+msgctxt "desc/ammo/rifle_fra clip"
+msgid "8mm Berthier clip"
+msgstr "Cargador Berthier de 8 mm"
+
+msgctxt "desc/ammo/fm_24_29_mag"
+msgid "7.5mm FM 24/29 Magazine"
+msgstr "Cargador FM 24/29 de 7,5 mm"
+
+msgctxt "desc/ammo/air_bomb_rus_50kg"
+msgid "FAB-50 [<c(ff1200)>HE</c>]"
+msgstr "FAB-50 [<c(ff1200)>AE</c>]"
+
+msgctxt "desc/ammo/air_bomb_rus_250kg"
+msgid "FAB-250 [<c(ff1200)>HE</c>]"
+msgstr "FAB-250 [<c(ff1200)>AE</c>]"
+
+msgctxt "desc/human/mp/fin/early/engineer_mine_ap"
+msgid "Pioneeri AP miner [Maavoimat]"
+msgstr "Pioneeri Minero AP [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/tank_commander_vet"
+msgid "Veteran Tank commander [Maavoimat]"
+msgstr "Comandante de carro veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/tankman_vet"
+msgid "Veteran Tankman [Maavoimat]"
+msgstr "Carrista veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/tank_commander_vet"
+msgid "Veteran Tank commander [Maavoimat]"
+msgstr "Comandante de carro veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/tankman_vet"
+msgid "Veteran Tankman [Maavoimat]"
+msgstr "Carrista veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/tank_commander_vet"
+msgid "Veteran Tank commander [Maavoimat]"
+msgstr "Comandante de tanque veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/tankman_vet"
+msgid "Veteran Tankman [Maavoimat]"
+msgstr "Tanquista veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/assault_rifle"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/assault_sa"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/assault_sa_avt"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/assault_smg_drum"
+msgid "Iskuryhmä SMG Inf. [Maavoimat]"
+msgstr "Iskuryhmä SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/assault_smg_m20"
+msgid "Iskuryhmä SMG Inf. [Maavoimat]"
+msgstr "Iskuryhmä SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/assault_squadleader"
+msgid "Iskuryhmä Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/fortress_rifle"
+msgid "Fortress Rifleman [Maavoimat]"
+msgstr "Fusilero de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/fortress_rifle_mosin"
+msgid "Fortress Rifleman [Maavoimat]"
+msgstr "Fusilero de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/fortress_sl"
+msgid "Fortress Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra de la fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_mg"
+msgid "Hämeen Ratsuväki MG Operator [Maavoimat]"
+msgstr "Hämeen Ratsuväki Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_mg_asst"
+msgid "Hämeen Ratsuväki MG Asst. [Maavoimat]"
+msgstr "Hämeen Ratsuväki MG Ast. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_rifle"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_sa"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_sl"
+msgid "Hämeen Ratsuväki Squadleader [Maavoimat]"
+msgstr "Hämeen Ratsuväki Jefe de escuadrón [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_smg"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/hrr_cav_smg_stick"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_mg"
+msgid "Kevyt Osasto MG Operator [Maavoimat]"
+msgstr "Kevyt Osasto Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_mg_asst"
+msgid "Kevyt Osasto MG Asst. [Maavoimat]"
+msgstr "Kevyt Osasto Asistente MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_rifle"
+msgid "Kevyt Osasto Rifleman [Maavoimat]"
+msgstr "Fusilero Kevyt Osasto [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_sa_avs"
+msgid "Kevyt Osasto Rifleman [Maavoimat]"
+msgstr "Fusilero Kevyt Osasto [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_sa_svt"
+msgid "Kevyt Osasto Rifleman [Maavoimat]"
+msgstr "Fusilero Kevyt Osasto [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_sl"
+msgid "Kevyt Osasto Squadleader [Maavoimat]"
+msgstr "Kevyt Osasto Jefe de escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/light_scout_smg"
+msgid "Kevyt Osasto SMG Inf. [Maavoimat]"
+msgstr "Kevyt Osasto SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/mp_off"
+msgid "Sotapoliisi Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Sotapoliisi [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/mp_off_asst"
+msgid "Sotapoliisi Asst. Leader [Maavoimat]"
+msgstr "Sotapoliisi Ast. Líder [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/mp_rifle"
+msgid "Sotapoliisi [Maavoimat]"
+msgstr "Sotapoliisi [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/swe_jag_mg"
+msgid "Jägar MG Operator [Svensk Volontär]"
+msgstr "Jägar MG Operador [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_jag_mg_asst"
+msgid "Jägar MG Asst. [Svensk Volontär]"
+msgstr "Jägar MG Ast. [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_jag_rifle"
+msgid "Jägar [Svensk Volontär]"
+msgstr "Jägar [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_jag_sl"
+msgid "Jägar Squadleader [Svensk Volontär]"
+msgstr "Jägar Líder de Escuadra [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_jag_sl_asst"
+msgid "Jägar Asst. Leader [Svensk Volontär]"
+msgstr "Jägar Ast. Líder [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_jag_smg"
+msgid "Jägar [Svensk Volontär]"
+msgstr "Jägar [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_mg"
+msgid "MG Operator [Svensk Volontär]"
+msgstr "Operador MG [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_mg_asst"
+msgid "MG Asst. [Svensk Volontär]"
+msgstr "Asistente MG [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_recon_rifle"
+msgid "Recon [Svensk Volontär]"
+msgstr "Reconocimiento [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_recon_sl"
+msgid "Recon Squadleader [Svensk Volontär]"
+msgstr "Líder de escuadrón de reconocimiento [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_rifle"
+msgid "Rifleman [Svensk Volontär]"
+msgstr "Fusilero [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_sl"
+msgid "Squadleader [Svensk Volontär]"
+msgstr "Líder de escuadrón [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_sl_asst"
+msgid "Asst. Leader [Svensk Volontär]"
+msgstr "Líder adjunto [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/swe_smg"
+msgid "SMG Inf. [Svensk Volontär]"
+msgstr "Infantería subfusil [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_mg"
+msgid "Uudenmaan Ratsuväki MG Operator [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_mg_asst"
+msgid "Uudenmaan Ratsuväki MG Asst. [Maavoimat]"
+msgstr "Asistente de Uudenmaan Ratsuväki MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_rifle"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_sa"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_sl"
+msgid "Uudenmaan Ratsuväki Squadleader [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_smg"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/early/urr_cav_smg_stick"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_mg"
+msgid "Iskuryhmä MG Operator [Maavoimat]"
+msgstr "Operador MG Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_mg_asst"
+msgid "Iskuryhmä MG Asst. [Maavoimat]"
+msgstr "Iskuryhmä MG Ast. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_rifle"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_sa"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_smg_drum"
+msgid "Iskuryhmä SMG Inf. [Maavoimat]"
+msgstr "Iskuryhmä SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_smg_stick"
+msgid "Iskuryhmä SMG Inf. [Maavoimat]"
+msgstr "Iskuryhmä SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/assault_squadleader"
+msgid "Iskuryhmä Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/fortress_mg"
+msgid "Fortress MG Operator [Maavoimat]"
+msgstr "Operador de MG de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/fortress_mg_asst"
+msgid "Fortress MG Asst. [Maavoimat]"
+msgstr "Asistente de MG de la fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/fortress_rifle"
+msgid "Fortress Rifleman [Maavoimat]"
+msgstr "Fusilero de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/fortress_rifle_mosin"
+msgid "Fortress Rifleman [Maavoimat]"
+msgstr "Fusilero de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/fortress_sl"
+msgid "Fortress Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra de la fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_jag_rifle"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_jag_sa"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_jag_sl"
+msgid "Kaukopartiojoukot Jääkäri Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_jag_smg"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_pio_rifle"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_pio_rifle_demo"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_pio_sa"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_pio_sl"
+msgid "Kaukopartiojoukot Pioneeri Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_pio_smg"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_recon_rifle"
+msgid "Kaukopartiojoukot Scout [Maavoimat]"
+msgstr "Explorador Kaukopartiojoukot [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_recon_sa"
+msgid "Kaukopartiojoukot Scout [Maavoimat]"
+msgstr "Explorador Kaukopartiojoukot [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_recon_sl"
+msgid "Kaukopartiojoukot Scout Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Jefe de Escuadra de Exploradores [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_sl"
+msgid "Kaukopartiojoukot Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Jefe de escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_smg_drum"
+msgid "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+msgstr "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hq_lr_smg_stick"
+msgid "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+msgstr "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hrr_cav_mg"
+msgid "Hämeen Ratsuväki MG Operator [Maavoimat]"
+msgstr "Hämeen Ratsuväki Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hrr_cav_mg_asst"
+msgid "Hämeen Ratsuväki MG Asst. [Maavoimat]"
+msgstr "Hämeen Ratsuväki MG Asst. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hrr_cav_rifle"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hrr_cav_sa"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hrr_cav_sl"
+msgid "Hämeen Ratsuväki Squadleader [Maavoimat]"
+msgstr "Hämeen Ratsuväki Jefe de escuadrón [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/hrr_cav_smg"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/light_scout_rifle"
+msgid "Kevyt Osasto Rifleman [Maavoimat]"
+msgstr "Fusilero Kevyt Osasto [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/light_scout_sa_avt"
+msgid "Kevyt Osasto Rifleman [Maavoimat]"
+msgstr "Fusilero Kevyt Osasto [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/light_scout_sa_svt"
+msgid "Kevyt Osasto Rifleman [Maavoimat]"
+msgstr "Fusilero Kevyt Osasto [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/light_scout_sl"
+msgid "Kevyt Osasto Squadleader [Maavoimat]"
+msgstr "Kevyt Osasto Jefe de escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/light_scout_smg"
+msgid "Kevyt Osasto SMG Inf. [Maavoimat]"
+msgstr "Kevyt Osasto SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/mp_off"
+msgid "Sotapoliisi Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Sotapoliisi [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/mp_rifle"
+msgid "Sotapoliisi [Maavoimat]"
+msgstr "Sotapoliisi [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/penal_mg"
+msgid "Penal MG Operator [Maavoimat]"
+msgstr "Penal MG Operador [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/penal_mg_asst"
+msgid "Penal MG Asst. [Maavoimat]"
+msgstr "Asistente MG Penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/penal_rifle"
+msgid "Penal Rifleman [Maavoimat]"
+msgstr "Fusilero penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/penal_sa"
+msgid "Penal Rifleman [Maavoimat]"
+msgstr "Fusilero penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/penal_sl"
+msgid "Penal Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/swe_mg"
+msgid "MG Operator [Svensk Volontär]"
+msgstr "Operador MG [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/mid/swe_mg_asst"
+msgid "MG Asst. [Svensk Volontär]"
+msgstr "Asistente MG [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/mid/swe_rifle"
+msgid "Rifleman [Svensk Volontär]"
+msgstr "Fusilero [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/mid/swe_sl"
+msgid "Squadleader [Svensk Volontär]"
+msgstr "Líder de escuadrón [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/mid/swe_sl_asst"
+msgid "Asst. Leader [Svensk Volontär]"
+msgstr "Líder adjunto [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/mid/swe_smg"
+msgid "SMG Inf. [Svensk Volontär]"
+msgstr "Infantería subfusil [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/mid/urr_cav_mg"
+msgid "Uudenmaan Ratsuväki MG Operator [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/urr_cav_mg_asst"
+msgid "Uudenmaan Ratsuväki MG Asst. [Maavoimat]"
+msgstr "Asistente de Uudenmaan Ratsuväki MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/urr_cav_rifle"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/urr_cav_sa"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/urr_cav_sl"
+msgid "Uudenmaan Ratsuväki Squadleader [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/urr_cav_smg"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/vet_jag_strike_rifle"
+msgid "Veteran Jääkäri [Maavoimat]"
+msgstr "Veterano Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/vet_jag_strike_rifle_demo"
+msgid "Veteran Jääkäri [Maavoimat]"
+msgstr "Veterano Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/vet_jag_strike_sa"
+msgid "Veteran Jääkäri [Maavoimat]"
+msgstr "Veterano Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/vet_jag_strike_sl"
+msgid "Veteran Jääkäri Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Jääkäri Veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/mid/vet_jag_strike_smg"
+msgid "Veteran Jääkäri [Maavoimat]"
+msgstr "Veterano Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_avt"
+msgid "Panssarijääkäri [Maavoimat]"
+msgstr "Panssarijääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_mg"
+msgid "Panssarijääkäri MG Operator [Maavoimat]"
+msgstr "Operador MG Panssarijääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_mg_asst"
+msgid "Panssarijääkäri MG Asst. [Maavoimat]"
+msgstr "Panssarijääkäri MG Ast. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_pzs"
+msgid "Panssarijääkäri AT Inf. [Maavoimat]"
+msgstr "Panssarijääkäri AT Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_pzs_asst"
+msgid "Panssarijääkäri AT Asst. [Maavoimat]"
+msgstr "Panssarijääkäri AT Ast. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_rifle"
+msgid "Panssarijääkäri [Maavoimat]"
+msgstr "Panssarijääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_sa"
+msgid "Panssarijääkäri [Maavoimat]"
+msgstr "Panssarijääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_sl"
+msgid "Panssarijääkäri Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Panssarijääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_jag_smg"
+msgid "Panssarijääkäri [Maavoimat]"
+msgstr "Panssarijääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_pio_flamer"
+msgid "Panssaripioneeri Flamer inf. [Maavoimat]"
+msgstr "Panssaripioneeri Flamer inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_pio_rifle"
+msgid "Panssaripioneeri [Maavoimat]"
+msgstr "Panssaripioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_pio_rifle_pzf"
+msgid "Panssaripioneeri [Maavoimat]"
+msgstr "Panssaripioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_pio_sa"
+msgid "Panssaripioneeri [Maavoimat]"
+msgstr "Panssaripioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_pio_sl"
+msgid "Panssaripioneeri Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Panssaripioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/arm_pio_smg"
+msgid "Panssaripioneeri [Maavoimat]"
+msgstr "Panssaripioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/assault_mg"
+msgid "Iskuryhmä MG Operator [Maavoimat]"
+msgstr "Operador MG Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/assault_mg_asst"
+msgid "Iskuryhmä MG Asst. [Maavoimat]"
+msgstr "Iskuryhmä MG Ast. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/assault_rifle"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/assault_sa"
+msgid "Iskuryhmä Rifleman [Maavoimat]"
+msgstr "Fusilero Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/assault_smg_drum"
+msgid "Iskuryhmä SMG Inf. [Maavoimat]"
+msgstr "Iskuryhmä SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/assault_squadleader"
+msgid "Iskuryhmä Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Iskuryhmä [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/fortress_mg"
+msgid "Fortress MG Operator [Maavoimat]"
+msgstr "Operador de MG de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/fortress_mg_asst"
+msgid "Fortress MG Asst. [Maavoimat]"
+msgstr "Asistente de MG de la fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/fortress_rifle"
+msgid "Fortress Rifleman [Maavoimat]"
+msgstr "Fusilero de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/fortress_rifle_mosin"
+msgid "Fortress Rifleman [Maavoimat]"
+msgstr "Fusilero de fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/fortress_sl"
+msgid "Fortress Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra de la fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/fortress_smg"
+msgid "Fortress SMG Inf. [Maavoimat]"
+msgstr "Inf. SMG de la fortaleza [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_jag_avt"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_jag_rifle"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_jag_sa"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_jag_sl"
+msgid "Kaukopartiojoukot Jääkäri Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_jag_smg"
+msgid "Kaukopartiojoukot Jääkäri [Maavoimat]"
+msgstr "Kaukopartiojoukot Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_pio_rifle"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_pio_rifle_demo"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_pio_sa"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_pio_sl"
+msgid "Kaukopartiojoukot Pioneeri Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_pio_smg"
+msgid "Kaukopartiojoukot Pioneeri [Maavoimat]"
+msgstr "Kaukopartiojoukot Pioneeri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_recon_rifle"
+msgid "Kaukopartiojoukot Scout [Maavoimat]"
+msgstr "Explorador Kaukopartiojoukot [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_recon_sa"
+msgid "Kaukopartiojoukot Scout [Maavoimat]"
+msgstr "Explorador Kaukopartiojoukot [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_recon_sl"
+msgid "Kaukopartiojoukot Scout Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Jefe de Escuadra de Exploradores [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_sl"
+msgid "Kaukopartiojoukot Squadleader [Maavoimat]"
+msgstr "Kaukopartiojoukot Jefe de escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_smg_drum"
+msgid "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+msgstr "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hq_lr_smg_stick"
+msgid "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+msgstr "Kaukopartiojoukot SMG Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_mg"
+msgid "Hämeen Ratsuväki MG Operator [Maavoimat]"
+msgstr "Hämeen Ratsuväki Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_mg_asst"
+msgid "Hämeen Ratsuväki MG Asst. [Maavoimat]"
+msgstr "Hämeen Ratsuväki MG Ast. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_rifle"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_rifle_pzf"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_sa"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_sl"
+msgid "Hämeen Ratsuväki Squadleader [Maavoimat]"
+msgstr "Hämeen Ratsuväki Jefe de escuadrón [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/hrr_cav_smg"
+msgid "Hämeen Ratsuväki [Maavoimat]"
+msgstr "Hämeen Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/mp_off"
+msgid "Sotapoliisi Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Sotapoliisi [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/mp_rifle"
+msgid "Sotapoliisi [Maavoimat]"
+msgstr "Sotapoliisi [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/penal_mg"
+msgid "Penal MG Operator [Maavoimat]"
+msgstr "Operador MG penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/penal_mg_asst"
+msgid "Penal MG Asst. [Maavoimat]"
+msgstr "Asistente MG Penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/penal_rifle"
+msgid "Penal Rifleman [Maavoimat]"
+msgstr "Fusilero penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/penal_sa"
+msgid "Penal Rifleman [Maavoimat]"
+msgstr "Fusilero penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/penal_sl"
+msgid "Penal Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Penal [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/penal_smg"
+msgid "Penal SMG Inf. [Maavoimat]"
+msgstr "Penal Inf. [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/reservist_mg_asst_m21"
+msgid "Reserve MG Asst. [Maavoimat]"
+msgstr "Asistente MG de Reserva [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/reservist_mg_m21"
+msgid "Reserve MG Operator [Maavoimat]"
+msgstr "Operador MG de reserva [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/reservist_sl_m20"
+msgid "Reserve Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra de reserva [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/reservist_smg_m20"
+msgid "Reserve SMG inf. [Maavoimat]"
+msgstr "Reserva inf. subfusil [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/swe_mg"
+msgid "MG Operator [Svensk Volontär]"
+msgstr "Operador MG [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/swe_mg_asst"
+msgid "MG Asst. [Svensk Volontär]"
+msgstr "Asistente MG [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/swe_rifle"
+msgid "Rifleman [Svensk Volontär]"
+msgstr "Fusilero [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/swe_rifle_pzf"
+msgid "Rifleman [Svensk Volontär]"
+msgstr "Fusilero [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/swe_sl"
+msgid "Squadleader [Svensk Volontär]"
+msgstr "Líder de escuadrón [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/swe_sl_asst"
+msgid "Asst. Leader [Svensk Volontär]"
+msgstr "Líder adjunto [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/swe_smg"
+msgid "SMG Inf. [Svensk Volontär]"
+msgstr "Infantería subfusil [Svensk Volontär]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_mg"
+msgid "Uudenmaan Ratsuväki MG Operator [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki Operador MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_mg_asst"
+msgid "Uudenmaan Ratsuväki MG Asst. [Maavoimat]"
+msgstr "Asistente de Uudenmaan Ratsuväki MG [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_rifle"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_rifle_pzf"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_sa"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_sl"
+msgid "Uudenmaan Ratsuväki Squadleader [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki Jefe de Escuadra [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/urr_cav_smg"
+msgid "Uudenmaan Ratsuväki [Maavoimat]"
+msgstr "Uudenmaan Ratsuväki [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/vet_jag_strike_sl"
+msgid "Veteran Jääkäri Squadleader [Maavoimat]"
+msgstr "Jefe de Escuadra Jääkäri Veterano [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/vet_jag_strike_smg"
+msgid "Veteran Jääkäri [Maavoimat]"
+msgstr "Veterano Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/fin/late/vet_jag_strike_smg_demo"
+msgid "Veteran Jääkäri [Maavoimat]"
+msgstr "Veterano Jääkäri [Maavoimat]"
+
+msgctxt "desc/human/mp/rus/mid/marine_reg_crew"
+msgid "Marine [VMF]"
+msgstr "Marine [VMF]"
+
+msgctxt "desc/human/mp/rus/mid/marine_reg_medic"
+msgid "Marine Medic [VMF]"
+msgstr "Médico marine [VMF]"
+
+msgctxt "desc/human/mp/rus/mid/marine_reg_smg"
+msgid "Marine [VMF]"
+msgstr "Marine [VMF]"
+
+msgctxt "desc/human/mp/usa/late/101st_speirs"
+msgid "<c(A6EAB1)>Ronald Speirs</c>"
+msgstr "<c(A6EAB1)>Ronald Speirs</c>"
+
+msgctxt "desc/human/mp/usa/late/101st_winters"
+msgid "<c(A6EAB1)>Richard Winters</c>"
+msgstr "<c(A6EAB1)>Richard Winters</c>"
+
+msgctxt "desc/human/mp/usa/late/ranger_assault_1st_sgt"
+msgid "Ranger Company First Sergeant [USAGF]"
+msgstr "Sargento Primero de la Compañía Ranger [USAGF]"
+
+msgctxt "desc/human/mp/usa/late/ranger_assault_sniper"
+msgid "Ranger Sniper [USAGF]"
+msgstr "Francotirador Ranger [USAGF]"
+
+msgctxt "desc/human/mp/usa/late/ranger_assault_m1a1"
+msgid "Ranger AT Inf. [USAGF]"
+msgstr "Ranger Infantería AT [USAGF]"
+
+msgctxt "desc/human/mp/usa/late/82nd_medic"
+msgid "82nd Airborne Medic [USAGF]"
+msgstr "82º Médico Aerotransportado [USAGF]"
+
+msgctxt "desc/human/mp/usa/late/82nd_late_medic"
+msgid "82nd Airborne Medic [USAGF]"
+msgstr "82º Médico Aerotransportado [USAGF]"
+
+msgctxt "desc/human/mp/usa/late/101st_medic"
+msgid "101st Airborne Medic [USAGF]"
+msgstr "101ª Médico Aerotransportado [USAGF]"
+
+msgctxt "desc/human/mp/usa/late/101st_late_medic"
+msgid "101st Airborne Medic [USAGF]"
+msgstr "101ª Médico Aerotransportado [USAGF]"
+
+msgctxt "desc/human/single/ger/1944_summer/tankman_com"
+msgid "Leutnant [Panzerwaffe]"
+msgstr "Leutnant [Panzerwaffe]"
+
+msgctxt "desc/human/single/rus/1944_summer/assault-sap_4"
+msgid "Assault Sapper [SSV]"
+msgstr "Zapador de asalto [SSV]"
+
+msgctxt "desc/human/single/rus/1944_summer/artilleryman"
+msgid "Artilleryman [KA]"
+msgstr "Artillero [SSV]"
+
+msgctxt "desc/human/narrator/fin-sniper"
+msgid "Simo Häyhä"
+msgstr "Simo Häyhä"
+
+msgctxt "desc/human/narrator/ger-hellmann"
+msgid "Dietrich Hellmann"
+msgstr "Dietrich Hellmann"
+
+msgctxt "desc/human/narrator/yug-partisan1"
+msgid "Yugoslavian Partisan leader"
+msgstr "Líder partisano yugoslavo"
+
+msgctxt "desc/human/narrator/yug-partisan2"
+msgid "Bolshoy Iosif"
+msgstr "Bolshoy Iosif"
+
+msgctxt "desc/human/narrator/rus-tankist"
+msgid "Soviet tank commander"
+msgstr "Comandante de tanque soviético"
+
+msgctxt "desc/human/narrator/rus-aydinov"
+msgid "Lt. Arkady Aydinov"
+msgstr "Teniente Arkady Aydinov"
+
+msgctxt "desc/stuff/steak"
+msgid "Meat"
+msgstr "Carne"
+
+msgctxt "desc/stuff/gold_bar"
+msgid "Gold bar"
+msgstr "Lingote de oro"
+
+msgctxt "desc/stuff/can_beret_para"
+msgid "Paratrooper Beret [Canadian]"
+msgstr "Boina de paracaidista [canadiense]"
+
+msgctxt "desc/stuff/pol_beret_para"
+msgid "Paratrooper Beret [Polish]"
+msgstr "Boina de paracaidista [polaca]"
+
+msgctxt "desc/stuff/uk_beanie"
+msgid "Cap, Comforter"
+msgstr "Gorro, edredón"
+
+msgctxt "desc/stuff/uk_beret_commando"
+msgid "Commando Beret"
+msgstr "Boina de comando"
+
+msgctxt "desc/stuff/uk_beret_para"
+msgid "Paratrooper Beret"
+msgstr "Boina de paracaidista"
+
+msgctxt "desc/stuff/uk_beret_para_eng"
+msgid "Paratrooper Engineer Beret"
+msgstr "Boina de ingeniero paracaidista"
+
+msgctxt "desc/stuff/uk_beret_pol_tank"
+msgid "Tanker Beret [Polish]"
+msgstr "Boina de tanquista [polaco]"
+
+msgctxt "desc/stuff/uk_beret_pol_tank_headset"
+msgid "Tanker Beret - Headset [Polish]"
+msgstr "Boina de tanquista - Auriculares [polaco]"
+
+msgctxt "desc/stuff/uk_beret_rm_commando"
+msgid "Royal Marines Commando Beret"
+msgstr "Boina de comando de los Royal Marines"
+
+msgctxt "desc/stuff/uk_beret_sas"
+msgid "SAS Beret"
+msgstr "Boina SAS"
+
+msgctxt "desc/stuff/uk_beret_sas_early"
+msgid "SAS Beret"
+msgstr "Boina SAS"
+
+msgctxt "desc/stuff/uk_beret_tank"
+msgid "Tanker Beret"
+msgstr "Boina de tanquista"
+
+msgctxt "desc/stuff/uk_beret_tank_headset"
+msgid "Tanker Beret - Headset"
+msgstr "Boina tanquista - Auriculares"
+
+msgctxt "desc/stuff/uk_helm_brodie"
+msgid "Steel Helmet Mk. II"
+msgstr "Casco de acero Mk. II"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie"
+msgid "Steel Helmet Mk. II"
+msgstr "Casco de acero Mk. II"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_chinstrap"
+msgid "Steel Helmet Mk. II"
+msgstr "Casco de acero Mk. II"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_mesh"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_mesh_chinstrap"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_mesh_scrim_1"
+msgid "Steel Helmet Mk. II - Scrim"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_mesh_scrim_2"
+msgid "Steel Helmet Mk. II - Scrim"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_mesh_scrim_3"
+msgid "Steel Helmet Mk. II - Scrim"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_beanie_mesh_torn"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_chinstrap"
+msgid "Steel Helmet Mk. II"
+msgstr "Casco de acero Mk. II"
+
+msgctxt "desc/stuff/uk_helm_brodie_medic"
+msgid "Steel Helmet Mk. II - Medic"
+msgstr "Casco de acero Mk. II - Médico"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_chinstrap"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_scrim_1"
+msgid "Steel Helmet Mk. II - Scrim"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_scrim_2"
+msgid "Steel Helmet Mk. II - Scrim"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_scrim_3"
+msgid "Steel Helmet Mk. II - Scrim"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_torn"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_veil_down"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mesh_veil_up"
+msgid "Steel Helmet Mk. II - Cover"
+msgstr "Casco de acero Mk. II - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3"
+msgid "Steel Helmet Mk. III"
+msgstr "Casco de acero Mk. III"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie"
+msgid "Steel Helmet Mk. III"
+msgstr "Casco de acero Mk. III"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_chinstrap"
+msgid "Steel Helmet Mk. III"
+msgstr "Casco de acero Mk. III"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_mesh"
+msgid "Steel Helmet Mk. III - Cover"
+msgstr "Casco de acero Mk. III - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_mesh_chinstrap"
+msgid "Steel Helmet Mk. III - Cover"
+msgstr "Casco de acero Mk. III - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_mesh_scrim_1"
+msgid "Steel Helmet Mk. III - Scrim"
+msgstr "Casco de acero Mk. III - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_mesh_scrim_2"
+msgid "Steel Helmet Mk. III - Scrim"
+msgstr "Casco de acero Mk. III - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_mesh_scrim_3"
+msgid "Steel Helmet Mk. III - Scrim"
+msgstr "Casco de acero Mk. III - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_beanie_mesh_torn"
+msgid "Steel Helmet Mk. III - Cover"
+msgstr "Casco de acero Mk. III - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_chinstrap"
+msgid "Steel Helmet Mk. III"
+msgstr "Casco de acero Mk. III"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_mesh"
+msgid "Steel Helmet Mk. III - Cover"
+msgstr "Casco de acero Mk. III - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_mesh_chinstrap"
+msgid "Steel Helmet Mk. III - Cover"
+msgstr "Casco de acero Mk. III - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_mesh_scrim_1"
+msgid "Steel Helmet Mk. III - Scrim"
+msgstr "Casco de acero Mk. III - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_mesh_scrim_2"
+msgid "Steel Helmet Mk. III - Scrim"
+msgstr "Casco de acero Mk. III - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_mesh_scrim_3"
+msgid "Steel Helmet Mk. III - Scrim"
+msgstr "Casco de acero Mk. III - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_mk3_mesh_torn"
+msgid "Steel Helmet Mk. III - Cover"
+msgstr "Casco de acero Mk. III - Funda"
+
+msgctxt "desc/stuff/uk_helm_brodie_net"
+msgid "Steel Helmet Mk. II - Net"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_brodie_net_scrim"
+msgid "Steel Helmet Mk. II - Net"
+msgstr "Casco de acero Mk. II - Red"
+
+msgctxt "desc/stuff/uk_helm_para"
+msgid "Helmet HSAT Mk. I"
+msgstr "Casco HSAT Mk. I"
+
+msgctxt "desc/stuff/uk_helm_para_net"
+msgid "Helmet HSAT Mk. I - Net"
+msgstr "Casco HSAT Mk. I - Red"
+
+msgctxt "desc/stuff/uk_helm_para_net_scrim"
+msgid "Helmet HSAT Mk. I - Net"
+msgstr "Casco HSAT Mk. I - Red"
+
+msgctxt "desc/stuff/uk_helm_para_medic"
+msgid "Helmet HSAT Mk. I - Medic"
+msgstr "Casco HSAT Mk. I - Médico"
+
+msgctxt "desc/stuff/uk_helm_para_pol"
+msgid "Helmet HSAT Mk. I [Polish] "
+msgstr "Casco HSAT Mk. I [polaco] "
+
+msgctxt "desc/stuff/uk_helm_para_pol_net"
+msgid "Helmet HSAT Mk. I - Net [Polish]"
+msgstr "Casco HSAT Mk. I - Red [Polaco]"
+
+msgctxt "desc/stuff/uk_helm_para_pol_net_scrim"
+msgid "Helmet HSAT Mk. I - Net [Polish]"
+msgstr "Casco HSAT Mk. I - Red [Polaco]"
+
+msgctxt "desc/stuff/uk_helm_brodie_pol"
+msgid "Steel Helmet Mk. II [Polish]"
+msgstr "Casco de acero Mk. II [polaco]"
+
+msgctxt "desc/stuff/uk_helm_brodie_pol_net"
+msgid "Steel Helmet Mk. II - Net [Polish]"
+msgstr "Casco de acero Mk. II - Red [Polaco]"
+
+msgctxt "desc/stuff/uk_helm_brodie_pol_net_scrim"
+msgid "Steel Helmet Mk. II - Net [Polish]"
+msgstr "Casco de acero Mk. II - Red [Polaco]"
+
+msgctxt "desc/stuff/uk_helm_brodie_rn"
+msgid "Steel Helmet Mk. II [Navy]"
+msgstr "Casco de acero Mk. II [Marina]"
+
+msgctxt "desc/stuff/uk_helm_brodie_net_rn"
+msgid "Steel Helmet Mk. II - Net [Navy]"
+msgstr "Casco de acero Mk. II - Red [Marina]"
+
+msgctxt "desc/stuff/uk_helm_brodie_net_scrim_rn"
+msgid "Steel Helmet Mk. II - Net [Navy]"
+msgstr "Casco de acero Mk. II - Red [Marina]"
+
+msgctxt "desc/stuff/uk_peaked_cap_inf"
+msgid "Officer Peaked Cap [Infantry]"
+msgstr "Gorra de oficial [Infantería]"
+
+msgctxt "desc/stuff/uk_peaked_cap_light_inf"
+msgid "Officer Peaked Cap [Light Infantry]"
+msgstr "Gorra de oficial [Infantería ligera]"
+
+msgctxt "desc/stuff/uk_peaked_cap_mp"
+msgid "Military Police Service Cap"
+msgstr "Gorra del Servicio de Policía Militar"
+
+msgctxt "desc/stuff/uk_peaked_cap_navy"
+msgid "Officer Peaked Cap [Navy]"
+msgstr "Gorra de oficial con visera [azul marino]"
+
+msgctxt "desc/stuff/uk_servicecap_var1"
+msgid "General Service Cap"
+msgstr "Gorro de servicio general"
+
+msgctxt "desc/stuff/uk_servicecap_var2"
+msgid "General Service Cap"
+msgstr "Gorro de servicio general"
+
+msgctxt "desc/stuff/uk_servicecap_var2_inf"
+msgid "General Service Cap [Infantry]"
+msgstr "Gorro de servicio general [Infantería]"
+
+msgctxt "desc/stuff/uk_servicecap_var2_pol"
+msgid "General Service Cap [Polish]"
+msgstr "Gorro de servicio general [polaco]"
+
+msgctxt "desc/stuff/uk_sidecap_var1"
+msgid "Field Service Sidecap"
+msgstr "Gorra de servicio"
+
+msgctxt "desc/stuff/uk_sidecap_var1_pol"
+msgid "Field Service Sidecap [Polish]"
+msgstr "Gorro de servicio de campo [polaco]"
+
+msgctxt "desc/stuff/uk_sidecap_var2"
+msgid "Field Service Sidecap"
+msgstr "Gorra de servicio"
+
+msgctxt "desc/stuff/uk_sidecap_var2_pol"
+msgid "Field Service Sidecap [Polish]"
+msgstr "Gorro de servicio de campo [polaco]"
+
+msgctxt "desc/stuff/uk_servicecap_hd_bw"
+msgid "General Service Cap - Black Watch"
+msgstr "Gorra de servicio general - Black Watch"
+
+msgctxt "desc/stuff/uk_servicecap_hd"
+msgid "General Service Cap - Highland Division"
+msgstr "Gorro de servicio general - División Highland"
+
+msgctxt "desc/stuff/bagpipes"
+msgid "Scottish Bagpipes"
+msgstr "Gaitas escocesas"
+
+msgctxt "desc/stuff/no36m"
+msgid "No.36M Mk.I Grenade 'Mills bomb'"
+msgstr "Granada Nº 36M Mk.I «Bomba Mills»"
+
+msgctxt "desc/stuff/no36m_early"
+msgid "No.36M Mk.I Grenade 'Mills bomb' (Early fuze)"
+msgstr "Granada Nº 36M Mk.I «Bomba Mills» (espoleta antigua)"
+
+msgctxt "desc/stuff/no69"
+msgid "No.69 Mk.I Grenade"
+msgstr "Granada Nº 69 Mk.I"
+
+msgctxt "desc/stuff/no76_ic"
+msgid "No.76 Special Incendiary Grenade"
+msgstr "Granada incendiaria especial Nº 76"
+
+msgctxt "desc/stuff/no77_wp"
+msgid "No.77 Mk.I Grenade (Smoke WP)"
+msgstr "Granada Nº 77 Mk.I (humo de fósforo)"
+
+msgctxt "desc/stuff/no82"
+msgid "No.82 Mk.I Grenade 'Gammon bomb'"
+msgstr "Granada Nº 82 Mk.I «Bomba Gammon»"
+
+msgctxt "desc/stuff/ap_shrapnel_mk1 mine"
+msgid "Antipersonnel Shrapnel Mine Mk.I"
+msgstr "Mina antipersonal de metralla Mk.I"
+
+msgctxt "desc/stuff/at_gs_mk4 mine"
+msgid "Anti-Tank Mine GS Mk.IV"
+msgstr "Mina antitanque GS Mk.IV"
+
+msgctxt "desc/stuff/at_gs_mk5 mine"
+msgid "Anti-Tank Mine GS Mk.V"
+msgstr "Mina antitanque GS Mk.V"
+
+msgctxt "desc/stuff/shovel_eng"
+msgid "Pattern 1937 Entrenching Tool"
+msgstr "Pala de trinchera Modelo 1937"
+
+msgctxt "desc/stuff/knife_eng"
+msgid "F-S Knife"
+msgstr "Cuchillo F-S"
+
+msgctxt "desc/stuff/bandage_eng"
+msgid "British First-Aid Dressing"
+msgstr "Apósito británico de primeros auxilios"
+
+msgctxt "desc/stuff/satchel_charge_eng"
+msgid "Demolition Charge"
+msgstr "Carga de demolición"
+
+msgctxt "desc/stuff/tnt_eng"
+msgid "4x Demolition Slab C.E. TNT"
+msgstr "4x Losa de demolición C.E. TNT"
+
+msgctxt "desc/stuff/eng_radio"
+msgid "Wireless Set No.18 Set"
+msgstr "Radio inalámbrica Nº 18"
+
+msgctxt "desc/stuff/luhas mine"
+msgid "Antipersonnel Luhas mine"
+msgstr "Mina antipersona Luhas"
+
+msgctxt "desc/stuff/svkkr_pm"
+msgid "Svkkr PM (Smoke)"
+msgstr "Svkkr PM (Humo)"
+
+msgctxt "desc/stuff/fin_helm_cze"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_arm"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_camo1"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_camo2"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_camo3"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_camo4"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage_arm"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage_camo1"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage_camo2"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage_camo3"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage_camo4"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_foliage_var2"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_cze_var2"
+msgid "Czech M/32 Steel Helmet"
+msgstr "Casco checo de acero M/32"
+
+msgctxt "desc/stuff/fin_helm_m17"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_arm"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_camo1"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_camo2"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_camo3"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_camo4"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap_arm"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap_camo1"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap_camo2"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap_camo3"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap_camo4"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_fieldcap_skull"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap_arm"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap_camo1"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap_camo2"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap_camo3"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap_camo4"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_furcap_skull"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m17_skull"
+msgid "M/17 Steel Helmet"
+msgstr "Casco de acero M/17"
+
+msgctxt "desc/stuff/fin_helm_m38"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_arm1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1_arm"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1_camo1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1_camo2"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1_camo3"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1_green"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var1_skull"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2_arm"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2_camo1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2_camo2"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2_camo3"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2_green"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_band_var2_skull"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_camo1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_camo2"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_camo3"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage_arm"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage_camo1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage_camo2"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage_camo3"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage_green"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_foliage_skull"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_skull"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1_arm"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1_camo1"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1_camo2"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1_camo3"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1_green"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m38_var1_skull"
+msgid "M/38 Steel Helmet"
+msgstr "Casco de acero M/38"
+
+msgctxt "desc/stuff/fin_helm_m40"
+msgid "M/40 Steel Helmet"
+msgstr "Casco de acero M/40"
+
+msgctxt "desc/stuff/fin_helm_m40_band"
+msgid "M/40 Steel Helmet"
+msgstr "Casco de acero M/40"
+
+msgctxt "desc/stuff/fin_helm_m40_foliage"
+msgid "M/40 Steel Helmet"
+msgstr "Casco de acero M/40"
+
+msgctxt "desc/stuff/swe_helm"
+msgid "Swedish M/26 Steel Helmet"
+msgstr "Casco de acero sueco M/26"
+
+msgctxt "desc/stuff/swe_helm_m37"
+msgid "Swedish M/37 Steel Helmet"
+msgstr "Casco de acero sueco M/37"
+
+msgctxt "desc/stuff/swe_helm_m37_band"
+msgid "Swedish M/37 Steel Helmet"
+msgstr "Casco de acero sueco M/37"
+
+msgctxt "desc/stuff/swe_helm_m37_foliage"
+msgid "Swedish M/37 Steel Helmet"
+msgstr "Casco de acero sueco M/37"
+
+msgctxt "desc/stuff/fin_fieldcap_m27"
+msgid "M/27 Field Hat"
+msgstr "Gorro de campo M/27"
+
+msgctxt "desc/stuff/fin_fieldcap_m27_brown"
+msgid "M/27 Field Hat"
+msgstr "Gorro de campo M/27"
+
+msgctxt "desc/stuff/fin_fieldcap_m27_brown_nco"
+msgid "M/27 Field Hat (NCO)"
+msgstr "Gorra de campaña M/27 (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m27_brown_officer"
+msgid "M/27 Field Hat (Officer)"
+msgstr "Gorro de campaña M/27 (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m27_nco"
+msgid "M/27 Field Hat (NCO)"
+msgstr "Gorra de campaña M/27 (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m27_officer"
+msgid "M/27 Field Hat (Officer)"
+msgstr "Gorro de campaña M/27 (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_air"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_arm"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_arm_nco_inf"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_arm_officer_tank"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_foliage"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_arm"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_arm_nco_inf"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_arm_officer_tank"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_foliage"
+msgid "M/36 Verikauha Field Hat"
+msgstr "Gorra de campo M/36 Verikauha"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_nco"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_nco_inf"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_gray_officer_inf"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_nco"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_nco_arty"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_nco_cav"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_nco_inf"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_nco_tank"
+msgid "M/36 Verikauha Field Hat (NCO)"
+msgstr "Gorra de campaña M/36 Verikauha (suboficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_officer_air"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_officer_arty"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_officer_cav"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_officer_inf"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_fieldcap_m36_officer_tank"
+msgid "M/36 Verikauha Field Hat (Officer)"
+msgstr "Gorra de campaña M/36 Verikauha (Oficial)"
+
+msgctxt "desc/stuff/fin_furcap_m27"
+msgid "M/27 Field Hat"
+msgstr "Gorro de campo M/27"
+
+msgctxt "desc/stuff/fin_furcap_m27_brown"
+msgid "M/27 Field Hat"
+msgstr "Gorro de campo M/27"
+
+msgctxt "desc/stuff/fin_furcap_m27_brown_nco"
+msgid "M/27 Field Hat (NCO)"
+msgstr "Gorra de campaña M/27 (suboficial)"
+
+msgctxt "desc/stuff/fin_furcap_m27_brown_officer"
+msgid "M/27 Field Hat (Officer)"
+msgstr "Gorro de campaña M/27 (Oficial)"
+
+msgctxt "desc/stuff/fin_furcap_m27_nco"
+msgid "M/27 Field Hat (NCO)"
+msgstr "Gorra de campaña M/27 (suboficial)"
+
+msgctxt "desc/stuff/fin_furcap_m27_officer"
+msgid "M/27 Field Hat (Officer)"
+msgstr "Gorro de campaña M/27 (Oficial)"
+
+msgctxt "desc/stuff/fin_furcap_m39_closed"
+msgid "M/39 Fur Hat"
+msgstr "M/39 Sombrero de piel"
+
+msgctxt "desc/stuff/fin_furcap_m39_down"
+msgid "M/39 Fur Hat"
+msgstr "M/39 Sombrero de piel"
+
+msgctxt "desc/stuff/fin_furcap_m39_up"
+msgid "M/39 Fur Hat"
+msgstr "M/39 Sombrero de piel"
+
+msgctxt "desc/stuff/fin_furcap_m39_up_officer"
+msgid "M/39 Fur Hat (Officer)"
+msgstr "M/39 Sombrero de piel (Oficial)"
+
+msgctxt "desc/stuff/fin_hat_koivistolainen"
+msgid "Koivistolainen"
+msgstr "Koivistolainen"
+
+msgctxt "desc/stuff/fin_hat_m27"
+msgid "M/27 Hat"
+msgstr "Sombrero M/27"
+
+msgctxt "desc/stuff/fin_hat_m27_brown"
+msgid "M/27 Hat"
+msgstr "Sombrero M/27"
+
+msgctxt "desc/stuff/fin_helm_tank"
+msgid "Nakkipipo Tank Helmet"
+msgstr "Casco Tanque Nakkipipo"
+
+msgctxt "desc/stuff/fin_summercap_m39"
+msgid "M/39 Summer Hat"
+msgstr "M/39 Sombrero de verano"
+
+msgctxt "desc/stuff/fin_summercap_m39_air"
+msgid "M/39 Summer Hat"
+msgstr "M/39 Sombrero de verano"
+
+msgctxt "desc/stuff/fin_summercap_m39_arm"
+msgid "M/39 Summer Hat"
+msgstr "M/39 Sombrero de verano"
+
+msgctxt "desc/stuff/fin_summercap_m39_arm_nco_inf"
+msgid "M/39 Summer Hat (NCO)"
+msgstr "M/39 Sombrero de verano (suboficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_arm_officer_tank"
+msgid "M/39 Summer Hat (Officer)"
+msgstr "M/39 Sombrero de verano (Oficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_nco_cav"
+msgid "M/39 Summer Hat (NCO)"
+msgstr "M/39 Sombrero de verano (suboficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_nco_inf"
+msgid "M/39 Summer Hat (NCO)"
+msgstr "M/39 Sombrero de verano (suboficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_nco_tank"
+msgid "M/39 Summer Hat (NCO)"
+msgstr "M/39 Sombrero de verano (suboficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_officer_air"
+msgid "M/39 Summer Hat (Officer)"
+msgstr "M/39 Sombrero de verano (Oficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_officer_arty"
+msgid "M/39 Summer Hat (Officer)"
+msgstr "M/39 Sombrero de verano (Oficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_officer_cav"
+msgid "M/39 Summer Hat (Officer)"
+msgstr "M/39 Sombrero de verano (Oficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_officer_inf"
+msgid "M/39 Summer Hat (Officer)"
+msgstr "M/39 Sombrero de verano (Oficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_officer_tank"
+msgid "M/39 Summer Hat (Officer)"
+msgstr "M/39 Sombrero de verano (Oficial)"
+
+msgctxt "desc/stuff/fin_summercap_m39_side"
+msgid "M/39 Summer Hat"
+msgstr "M/39 Sombrero de verano"
+
+msgctxt "desc/stuff/fin_summercap_m39_strap"
+msgid "M/39 Summer Hat"
+msgstr "M/39 Sombrero de verano"
+
+msgctxt "desc/stuff/swe_furcap"
+msgid "Swedish Palsmössa M1909 Fur Hat"
+msgstr "Gorro de piel sueco Palsmössa M1909"
+
+msgctxt "desc/stuff/swe_sidecap"
+msgid "Swedish Side Cap"
+msgstr "Gorra militar sueca"
+
+msgctxt "desc/stuff/swe_sidecap_green"
+msgid "Swedish Side Cap"
+msgstr "Gorra militar sueca"
+
+msgctxt "desc/stuff/swe_sidecap_side"
+msgid "Swedish Side Cap"
+msgstr "Gorra militar sueca"
+
+msgctxt "desc/stuff/swe_sidecap_side_green"
+msgid "Swedish Side Cap"
+msgstr "Gorra militar sueca"
+
+msgctxt "desc/stuff/swe_skicap"
+msgid "Swedish Skidmössa Ski Cap"
+msgstr "Gorro de esquí sueco Skidmössa"
+
+msgctxt "desc/stuff/swe_skicap_green"
+msgid "Swedish Skidmössa Ski Cap"
+msgstr "Gorro de esquí sueco Skidmössa"
+
+msgctxt "desc/stuff/ger_stalhelm_m43_cover_face"
+msgid "Stahlhelm 35 - Cover [Sniper]"
+msgstr "Stahlhelm 35 - Camuflaje [Francotirador]"
+
+msgctxt "desc/stuff/ger_stalhelm_m43_cover_ital_face"
+msgid "Stahlhelm 35 - Cover [Sniper]"
+msgstr "Stahlhelm 35 - Camuflaje [Francotirador]"
+
+msgctxt "desc/stuff/ger_stalhelm_m43_cover_sumpf_face"
+msgid "Stahlhelm 35 - Cover [Sniper]"
+msgstr "Stahlhelm 35 - Camuflaje [Francotirador]"
+
+msgctxt "desc/stuff/ger_gasmask_1"
+msgid "Gasmaske 38"
+msgstr "Máscara de Gas - Gasmaske 38"
+
+msgctxt "desc/stuff/ger_gasmask_2"
+msgid "Gasmaske 38"
+msgstr "Máscara de Gas - Gasmaske 38"
+
+msgctxt "desc/stuff/compositionb_x4"
+msgid "Composition B"
+msgstr "Composición B"
+
+msgctxt "desc/stuff/compositionb_x4_mission"
+msgid "Composition B"
+msgstr "Composición B"
+
+msgctxt "desc/squad/doctrine_panzer5d"
+msgid "<c(B29557)>( III )</c> Pz.Kpfw V Ausf.D"
+msgstr "<c(B29557)>( III )</c> Pz.Kpfw V Ausf.D"
+
+msgctxt "desc/squad/doctrine_squad_assault_mid(fin)"
+msgid "<c(B29557)>( I )</c> Assault Squad"
+msgstr "<c(B29557)>( I )</c> Escuadrón de Asalto"
+
+msgctxt "desc/squad/doctrine_stand"
+msgid "<c(B29557)>( I )</c> DS-39 Stand"
+msgstr "<c(B29557)>( I )</c> Soporte DS-39"
+
+msgctxt "desc/squad/doctrine_volvo_127d_itk40_mid"
+msgid "<c(B29557)>( I )</c> Volvo LV 127 (20 ItK/40)"
+msgstr "<c(B29557)>( I )</c> Volvo LV 127 (20 ItK/40)"
+
+msgctxt "desc/squad/doctrine_volvo_127d_itk40_late"
+msgid "<c(B29557)>( I )</c> Volvo LV 127 (20 ItK/40)"
+msgstr "<c(B29557)>( I )</c> Volvo LV 127 (20 ItK/40)"
+
+msgctxt "desc/squad/doctrine_76mm_k00"
+msgid "<c(B29557)>( II )</c> 76 K/00"
+msgstr "<c(B29557)>( II )</c> 76 K/00"
+
+msgctxt "desc/squad/doctrine_114mm_h18_how_early"
+msgid "<c(B29557)>( III )</c> 114 H/18"
+msgstr "<c(B29557)>( III )</c> 114 H/18"
+
+msgctxt "desc/squad/doctrine_155mm_k17_mid"
+msgid "<c(B29557)>( III )</c> 155 K/17"
+msgstr "<c(B29557)>( III )</c> 155 K/17"
+
+msgctxt "desc/squad/doctrine_155mm_k17_late"
+msgid "<c(B29557)>( III )</c> 155 K/17"
+msgstr "<c(B29557)>( III )</c> 155 K/17"
+
+msgctxt "desc/squad/doctrine_210mm_h17_mid"
+msgid "<c(B29557)>( III )</c> 210 H/17"
+msgstr "<c(B29557)>( III )</c> 210 H/17"
+
+msgctxt "desc/squad/doctrine_210mm_h17_late"
+msgid "<c(B29557)>( III )</c> 210 H/17"
+msgstr "<c(B29557)>( III )</c> 210 H/17"
+
+msgctxt "desc/squad/doctrine_kv1e_fin_mid"
+msgid "<c(B29557)>( III )</c> KV-1B (Captured)"
+msgstr "<c(B29557)>( III )</c> KV-1B (Capturado)"
+
+msgctxt "desc/squad/doctrine_300mm_krh42"
+msgid "<c(B29557)>( III )</c> 300 Krh/42 Prototype"
+msgstr "<c(B29557)>( III )</c> 300 Krh/42 Prototipo"
+
+msgctxt "desc/squad/doctrine_squad_cav_mid_all"
+msgid "<c(B29557)>( I )</c> Cavalry Recon Section"
+msgstr "<c(B29557)>( I )</c> Exploradores Caballería"
+
+msgctxt "desc/squad/doctrine_squad_engineer_mid(usa)"
+msgid "<c(B29557)>( I )</c> Engineer Squad"
+msgstr "<c(B29557)>( I )</c> Ingenieros"
+
+msgctxt "desc/squad/doctrine_m5a1_stuart_late"
+msgid "<c(B29557)>( I )</c> M5A1 Stuart (Late)"
+msgstr "<c(B29557)>( I )</c> M5A1 Stuart (Nuevo)"
+
+msgctxt "desc/squad/doctrine_squad_engineer_late(usa)"
+msgid "<c(B29557)>( I )</c> Engineer Squad"
+msgstr "<c(B29557)>( I )</c> Ingenieros"
+
+msgctxt "desc/squad/doctrine_squad_m18(usa)"
+msgid "<c(B29557)>( I )</c> M18 Recoilless Rifle Squad"
+msgstr "<c(B29557)>( I )</c> M18 Recoilless Rifle Squad"
+
+msgctxt "desc/squad/fin_captured_v_t3476_mid"
+msgid "Captured Vehicles"
+msgstr "Tanques capturados"
+
+msgctxt "desc/squad/squad_vet_cav_mid_off(fin)"
+msgid "<c(A5A095)>(3+)</c> Veteran Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Caballería veterana"
+
+msgctxt "desc/squad/maxim_m32_33_early"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "desc/squad/maxim_m32_33_early_off"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "desc/squad/maxim_m32_33_mid"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "desc/squad/maxim_m32_33_late"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "desc/squad/maxim_m1910_30_early"
+msgid "Maxim M/09-09"
+msgstr "Maxim M/09-09"
+
+msgctxt "desc/squad/maxim_m1910_30_mid"
+msgid "Maxim M/09-09"
+msgstr "Maxim M/09-09"
+
+msgctxt "desc/squad/maxim_m1910_30_late"
+msgid "Maxim M/09-09"
+msgstr "Maxim M/09-09"
+
+msgctxt "desc/squad/ds39_stand_fin_early"
+msgid "DS-39/VKT Stand"
+msgstr "DS-39/VKT con soporte"
+
+msgctxt "desc/squad/ds39_stand_fin_mid"
+msgid "DS-39/VKT Stand"
+msgstr "DS-39/VKT con soporte"
+
+msgctxt "desc/squad/ds39_stand_fin_late"
+msgid "DS-39/VKT Stand"
+msgstr "DS-39/VKT con soporte"
+
+msgctxt "desc/squad/mg08_fin_mid"
+msgid "Maxim MG 08"
+msgstr "Maxim MG 08"
+
+msgctxt "desc/squad/mg08_fin_late"
+msgid "Maxim MG 08"
+msgstr "Maxim MG 08"
+
+msgctxt "desc/squad/squad_civil_guard_early_all(fin)"
+msgid "<c(A5A095)>(1)</c> Civil Guard Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadra de la Guardia Civil Sueca"
+
+msgctxt "desc/squad/squad_fortress_rifle_early_def(fin)"
+msgid "<c(A5A095)>(1)</c> Fortress Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadra de Fusileros de la fortaleza"
+
+msgctxt "desc/squad/squad_military_police_early_irr(fin)"
+msgid "<c(A5A095)>(1)</c> Military Police Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de policía militar"
+
+msgctxt "desc/squad/squad_civil_guard_early_off(fin)"
+msgid "<c(A5A095)>(1)</c> Civil Guard Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadra de la Guardia Civil Sueca"
+
+msgctxt "desc/squad/squad_hrr_cav_rifle_early_all(fin)"
+msgid "<c(A5A095)>(4)</c> Häme Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de fusileros de Caballería Häme [Época tardía]"
+
+msgctxt "desc/squad/squad_hrr_cav_mg_early_all(fin)"
+msgid "<c(A5A095)>(4)</c> Häme Cavalry LMG Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de Caballería Häme LMG"
+
+msgctxt "desc/squad/squad_urr_cav_rifle_early_all(fin)"
+msgid "<c(A5A095)>(4+)</c> Uusimaa Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadrón de Fusileros de Caballería Uusimaa [Época tardía]"
+
+msgctxt "desc/squad/squad_urr_cav_mg_early_all(fin)"
+msgid "<c(A5A095)>(4+)</c> Uusimaa Cavalry LMG Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadrón de Caballería Uusimaa LMG"
+
+msgctxt "desc/squad/squad_marksmen_rifle_early_irr(fin)"
+msgid "<c(A5A095)>(2+)</c> Marksmen Rifle Squad"
+msgstr "<c(A5A095)>(2+)</c> Escuadra de fusileros tiradores"
+
+msgctxt "desc/squad/squad_swe_recon_early_irr(fin)"
+msgid "<c(A5A095)>(3)</c> Swedish Recon Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadrón de reconocimiento sueco"
+
+msgctxt "desc/squad/squad_swe_rifle_early_irr(fin)"
+msgid "<c(A5A095)>(3)</c> Swedish Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de fusileros suecos [Época media]"
+
+msgctxt "desc/squad/squad_swe_jag_early_irr(fin)"
+msgid "<c(A5A095)>(4)</c> Swedish Jägar Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadra Jägar sueca"
+
+msgctxt "desc/squad/squad_light_scout_rifle_early_off(fin)"
+msgid "<c(A5A095)>(3)</c> Light Scout Rifle Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de fusileros exploradores Ligeros"
+
+msgctxt "desc/squad/squad_light_scout_mg_early_off(fin)"
+msgid "<c(A5A095)>(3)</c> Light Scout LMG Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de exploradores ligeros LMG"
+
+msgctxt "desc/squad/squad_assault_early_1_off(fin)"
+msgid "<c(A5A095)>(3)</c> <c(E56042)>1.</c> Assault Squad"
+msgstr "<c(A5A095)>(3)</c> <c(E56042)>1.</c> Escuadra de Asalto"
+
+msgctxt "desc/squad/squad_assault_early_2_off(fin)"
+msgid "<c(A5A095)>(3)</c> <c(E56042)>2.</c> Assault Squad"
+msgstr "<c(A5A095)>(3)</c> <c(E56042)>2.</c> Escuadra de Asalto"
+
+msgctxt "desc/squad/squad_jag_scout_off(fin)"
+msgid "<c(A5A095)>(4)</c> Jäger Scout Section"
+msgstr "<c(A5A095)>(4)</c> Sección de exploradores Jäger"
+
+msgctxt "desc/squad/squad_reserves_mid_all(fin)"
+msgid "<c(A5A095)>(1)</c> Reserve Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de fusileros de reserva"
+
+msgctxt "desc/squad/squad_fortress_rifle_mid_def(fin)"
+msgid "<c(A5A095)>(1)</c> Fortress Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadra de Fusileros de la fortaleza"
+
+msgctxt "desc/squad/squad_military_police_mid_irr(fin)"
+msgid "<c(A5A095)>(1)</c> Military Police Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de policía militar"
+
+msgctxt "desc/squad/squad_reserves_mid_len(fin)"
+msgid "<c(A5A095)>(1)</c> Reserve Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de fusileros de reserva"
+
+msgctxt "desc/squad/squad_vet_scout_all(fin)"
+msgid "<c(A5A095)>(2+)</c> Veteran Scout Section"
+msgstr "<c(A5A095)>(2+)</c> Sección de exploradores veteranos"
+
+msgctxt "desc/squad/squad_light_scout_mid_all(fin)"
+msgid "<c(A5A095)>(3)</c> Light Scout Rifle Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de Fusileros exploradores ligeros"
+
+msgctxt "desc/squad/squad_assault_mid_all(fin)"
+msgid "<c(A5A095)>(3)</c> Assault Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de asalto"
+
+msgctxt "desc/squad/squad_elite_rifle_mid_all(fin)"
+msgid "<c(A5A095)>(3+)</c> Elite Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de fusileros de élite"
+
+msgctxt "desc/squad/squad_hq_lr_pio_mid_def(fin)"
+msgid "<c(A5A095)>(3)</c> HQ Long-Range Pioneer Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de ingenieros de largo alcance del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_border_jag_mid_def(fin)"
+msgid "<c(A5A095)>(4)</c> Border Jäger Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón Jäger fronterizo"
+
+msgctxt "desc/squad/squad_hq_lr_recon_mid_def(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Recon Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de reconocimiento a larga distancia del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_mid_def(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Patrol Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de patrulla de largo alcance del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_jag_mid_def(fin)"
+msgid "<c(A5A095)>(4+)</c> HQ Long-Range Jäger Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadra Jäger de Largo Alcance del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_penal_mid_irr(fin)"
+msgid "<c(A5A095)>(2)</c> Penal 'Black Arrow' Squad"
+msgstr "<c(A5A095)>(2)</c> Escuadra Penal \"Flecha Negra\""
+
+msgctxt "desc/squad/squad_marksmen_rifle_mid_irr(fin)"
+msgid "<c(A5A095)>(2+)</c> Marksmen Rifle Squad"
+msgstr "<c(A5A095)>(2+)</c> Escuadra de fusileros tiradores"
+
+msgctxt "desc/squad/squad_hrr_cav_mid_irr(fin)"
+msgid "<c(A5A095)>(4)</c> Häme Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de fusileros de Caballería Häme [Época tardía]"
+
+msgctxt "desc/squad/squad_urr_cav_mid_irr(fin)"
+msgid "<c(A5A095)>(4+)</c> Uusimaa Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadrón de Fusileros de Caballería Uusimaa [Época tardía]"
+
+msgctxt "desc/squad/squad_vet_rifle_mid_len(fin)"
+msgid "<c(A5A095)>(2+)</c> Veteran Rifle Squad"
+msgstr "<c(A5A095)>(2+)</c> Escuadra de fusileros veteranos"
+
+msgctxt "desc/squad/squad_swe_mid_len(fin)"
+msgid "<c(A5A095)>(3+)</c> Swedish Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de fusileros suecos [Época media]"
+
+msgctxt "desc/squad/squad_jag_strike_mid_len(fin)"
+msgid "<c(A5A095)>(4+)</c> Jäger Strike Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadra de asalto Jäger [Época tardía]"
+
+msgctxt "desc/squad/squad_fortress_rifle_late_def(fin)"
+msgid "<c(A5A095)>(1)</c> Fortress Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadra de Fusileros de la fortaleza"
+
+msgctxt "desc/squad/squad_military_police_late_irr(fin)"
+msgid "<c(A5A095)>(1)</c> Military Police Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de policía militar"
+
+msgctxt "desc/squad/squad_reserves_late_len(fin)"
+msgid "<c(A5A095)>(1)</c> Reserve Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de fusileros de reserva"
+
+msgctxt "desc/squad/squad_assault_late_all(fin)"
+msgid "<c(A5A095)>(3)</c> Assault Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de asalto"
+
+msgctxt "desc/squad/squad_arm_pio_late_all(fin)"
+msgid "<c(A5A095)>(3)</c> Armor Div. Pioneer Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de Ingenieros de la división blindada"
+
+msgctxt "desc/squad/squad_arm_pio_late_mot_all(fin)"
+msgid "<c(A5A095)>(3)</c> Motorized Armor Div. Pioneer Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de Pioneros de la división blindada motorizada [Época tardía]"
+
+msgctxt "desc/squad/squad_elite_rifle_late_all(fin)"
+msgid "<c(A5A095)>(3+)</c> Elite Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de fusileros de élite"
+
+msgctxt "desc/squad/squad_arm_jag_late_all(fin)"
+msgid "<c(A5A095)>(4)</c> Armor Div. Jäger Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadra Jäger de la división blindada"
+
+msgctxt "desc/squad/squad_arm_jag_late_mot_all(fin)"
+msgid "<c(A5A095)>(4)</c> Motorized Armor Div. Jäger Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadra Jäger de la división blindada motorizada"
+
+msgctxt "desc/squad/squad_hq_lr_pio_late_def(fin)"
+msgid "<c(A5A095)>(3)</c> HQ Long-Range Pioneer Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de ingenieros de largo alcance del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_border_jag_late_def(fin)"
+msgid "<c(A5A095)>(4)</c> Border Jäger Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón Jäger fronterizo"
+
+msgctxt "desc/squad/squad_border_jag_at_late_def(fin)"
+msgid "<c(A5A095)>(4)</c> Border Jäger AT Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadra AT Jäger fronteriza"
+
+msgctxt "desc/squad/squad_hq_lr_recon_late_def(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Recon Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de reconocimiento a larga distancia del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_late_def(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Patrol Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de patrulla de largo alcance del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_jag_late_def(fin)"
+msgid "<c(A5A095)>(4+)</c> HQ Long-Range Jäger Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadra Jäger de Largo Alcance del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_penal_late_irr(fin)"
+msgid "<c(A5A095)>(2)</c> Penal 'Black Arrow' Squad"
+msgstr "<c(A5A095)>(2)</c> Escuadra Penal \"Flecha Negra\""
+
+msgctxt "desc/squad/squad_marksmen_rifle_late_irr(fin)"
+msgid "<c(A5A095)>(2+)</c> Marksmen Rifle Squad"
+msgstr "<c(A5A095)>(2+)</c> Escuadra de fusileros tiradores"
+
+msgctxt "desc/squad/squad_hrr_cav_late_irr(fin)"
+msgid "<c(A5A095)>(4)</c> Häme Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de fusileros de Caballería Häme [Época tardía]"
+
+msgctxt "desc/squad/squad_urr_cav_late_irr(fin)"
+msgid "<c(A5A095)>(4+)</c> Uusimaa Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadrón de Fusileros de Caballería Uusimaa [Época tardía]"
+
+msgctxt "desc/squad/squad_vet_rifle_late_len(fin)"
+msgid "<c(A5A095)>(2+)</c> Veteran Rifle Squad"
+msgstr "<c(A5A095)>(2+)</c> Escuadra de fusileros veteranos"
+
+msgctxt "desc/squad/squad_swe_late_len(fin)"
+msgid "<c(A5A095)>(3+)</c> Swedish Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de fusileros suecos [Época media]"
+
+msgctxt "desc/squad/squad_jag_strike_late_len(fin)"
+msgid "<c(A5A095)>(4+)</c> Jäger Strike Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadra de asalto Jäger [Época tardía]"
+
+msgctxt "desc/squad/squad_military_police_early_con(fin)"
+msgid "<c(A5A095)>(1)</c> Military Police Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadrón de policía militar"
+
+msgctxt "desc/squad/squad_fortress_rifle_early_con(fin)"
+msgid "<c(A5A095)>(1)</c> Fortress Rifle Squad"
+msgstr "<c(A5A095)>(1)</c> Escuadra de Fusileros de la fortaleza"
+
+msgctxt "desc/squad/squad_penal_mid_con(fin)"
+msgid "<c(A5A095)>(2)</c> Penal 'Black Arrow' Rifle Squad"
+msgstr "<c(A5A095)>(2)</c> Escuadra de Fusileros Penal \"Flecha Negra\""
+
+msgctxt "desc/squad/squad_swe_recon_early_con(fin)"
+msgid "<c(A5A095)>(3)</c> Swedish Recon Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadrón de reconocimiento sueco"
+
+msgctxt "desc/squad/squad_swe_rifle_early_con(fin)"
+msgid "<c(A5A095)>(3)</c> Swedish Rifle Squad"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de fusileros suecos [Época media]"
+
+msgctxt "desc/squad/squad_swe_jag_early_con(fin)"
+msgid "<c(A5A095)>(4)</c> Swedish Jägar Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadra Jägar sueca"
+
+msgctxt "desc/squad/squad_light_scout_mid_con(fin)"
+msgid "<c(A5A095)>(3)</c> Light Scout Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de exploradores ligeros LMG"
+
+msgctxt "desc/squad/squad_hq_lr_pio_mid_con(fin)"
+msgid "<c(A5A095)>(3)</c> HQ Long-Range Pioneer Squad"
+msgstr "<c(A5A095)>(3)</c> Escuadra de ingenieros de largo alcance del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_pio_late_con(fin)"
+msgid "<c(A5A095)>(3)</c> HQ Long-Range Pioneer Squad [Late]"
+msgstr "<c(A5A095)>(3)</c> Escuadra de Pioneros de Largo Alcance del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_arm_pio_late_mot_con(fin)"
+msgid "<c(A5A095)>(3)</c> Motorized Armor Div. Pioneer Squad [Late]"
+msgstr "<c(A5A095)>(3)</c> Escuadra de Pioneros de la División Blindada Motorizada [Época tardía]"
+
+msgctxt "desc/squad/squad_swe_mid_con(fin)"
+msgid "<c(A5A095)>(3+)</c> Swedish Rifle Squad [Mid]"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de Fusileros Suecos [Época media]"
+
+msgctxt "desc/squad/squad_swe_late_con(fin)"
+msgid "<c(A5A095)>(3+)</c> Swedish Rifle Squad [Late]"
+msgstr "<c(A5A095)>(3+)</c> Escuadra de Fusileros Suecos [Época tardía]"
+
+msgctxt "desc/squad/squad_arm_jag_late_mot_con(fin)"
+msgid "<c(A5A095)>(4)</c> Motorized Armor Div. Jäger Squad [Late]"
+msgstr "<c(A5A095)>(4)</c> Escuadra Jäger de la división blindada motorizada [Tarde]"
+
+msgctxt "desc/squad/squad_hrr_cav_mid_con(fin)"
+msgid "<c(A5A095)>(4)</c> Häme Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de fusileros de Caballería Häme [Época tardía]"
+
+msgctxt "desc/squad/squad_hrr_cav_late_con(fin)"
+msgid "<c(A5A095)>(4)</c> Häme Cavalry Rifle Squad [Late]"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de Fusileros de Caballería Häme [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_mid_con(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Patrol Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de patrulla de largo alcance del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_recon_mid_con(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Recon Squad"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de reconocimiento a larga distancia del cuartel general [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_late_con(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Patrol Squad [Late]"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de Patrulla de Largo Alcance del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_recon_late_con(fin)"
+msgid "<c(A5A095)>(4)</c> HQ Long-Range Recon Squad [Late]"
+msgstr "<c(A5A095)>(4)</c> Escuadrón de Reconocimiento a Larga Distancia del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_jag_strike_mid_con(fin)"
+msgid "<c(A5A095)>(4+)</c> Jäger Strike Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadra de asalto Jäger [Época tardía]"
+
+msgctxt "desc/squad/squad_jag_strike_late_con(fin)"
+msgid "<c(A5A095)>(4+)</c> Jäger Strike Squad [Late]"
+msgstr "<c(A5A095)>(4+)</c> Escuadra de asalto Jäger [Época tardía]"
+
+msgctxt "desc/squad/squad_urr_cav_mid_con(fin)"
+msgid "<c(A5A095)>(4+)</c> Uusimaa Cavalry Rifle Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadrón de Fusileros de Caballería Uusimaa [Época tardía]"
+
+msgctxt "desc/squad/squad_urr_cav_late_con(fin)"
+msgid "<c(A5A095)>(4+)</c> Uusimaa Cavalry Rifle Squad [Late]"
+msgstr "<c(A5A095)>(4+)</c> Escuadrón de Fusileros de Caballería Uusimaa [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_jag_mid_con(fin)"
+msgid "<c(A5A095)>(4+)</c> HQ Long-Range Jäger Squad"
+msgstr "<c(A5A095)>(4+)</c> Escuadra Jäger de Largo Alcance del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_hq_lr_jag_late_con(fin)"
+msgid "<c(A5A095)>(4+)</c> HQ Long-Range Jäger Squad [Late]"
+msgstr "<c(A5A095)>(4+)</c> Escuadra Jäger de Largo Alcance del Cuartel General [Época tardía]"
+
+msgctxt "desc/squad/squad_101st_pathfinder_late_all(usa)"
+msgid "<c(A5A095)>(4)</c> 101st AB Pathfinder Team"
+msgstr "<c(A5A095)>(4)</c> Exploradores de la 101.ª"
+
+msgctxt "desc/squad/squad_101st_pathfinder_late_def(usa)"
+msgid "<c(A5A095)>(4)</c> 101st AB Pathfinder Team"
+msgstr "<c(A5A095)>(4)</c> Exploradores de la 101.ª"
+
+msgctxt "desc/squad/squad_82nd_pathfinder_late_irr(usa)"
+msgid "<c(A5A095)>(4+)</c> 82nd AB Pathfinder Team"
+msgstr "<c(A5A095)>(4+)</c> Exploradores de la 82.ª"
+
+msgctxt "desc/squad/squad_82nd_pathfinder_late_off(usa)"
+msgid "<c(A5A095)>(4+)</c> 82nd AB Pathfinder Team"
+msgstr "<c(A5A095)>(4+)</c> Exploradores de la 82.ª"
+
+msgctxt "desc/squad/50cal_quad_m45_mid"
+msgid "M55 Quadmount"
+msgstr "M55 Cuádruple de ametralladoras"
+
+msgctxt "desc/squad/single_shotgun(usa)"
+msgid "Shotgun Team"
+msgstr "Equipo de escopetas"
+
+msgctxt "desc/entity/willys_mb_eng"
+msgid "Willys MB"
+msgstr "Willys MB"
+
+msgctxt "info/special/willys_mb_eng"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/willys_mb_mg_eng"
+msgid "Willys MB (MG)"
+msgstr "Willys MB (MG)"
+
+msgctxt "info/special/willys_mb_mg_eng"
+msgid "<c(c3baae)>Armed Transport</c>"
+msgstr "<c(c3baae)>Transporte armado</c>"
+
+msgctxt "desc/entity/willys_mb_vgo_eng"
+msgid "Willys MB (MG)"
+msgstr "Willys MB (MG)"
+
+msgctxt "info/special/willys_mb_vgo_eng"
+msgid "<c(c3baae)>Armed Transport</c>"
+msgstr "<c(c3baae)>Transporte armado</c>"
+
+msgctxt "desc/entity/bedford_oyc_fuel"
+msgid "Bedford OYC (Fuel)"
+msgstr "Bedford OYC (Combustible)"
+
+msgctxt "info/special/bedford_oyc_fuel"
+msgid "<c(c3baae)>Fuel Truck</c>"
+msgstr "<c(c3baae)>Camión cisterna</c>"
+
+msgctxt "desc/entity/bedford_oyd"
+msgid "Bedford OYD (Transport)"
+msgstr "Bedford OYD (Transporte)"
+
+msgctxt "info/special/bedford_oyd"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/bedford_oyd_boys"
+msgid "Bedford OYD (Transport)"
+msgstr "Bedford OYD (Transporte)"
+
+msgctxt "info/special/bedford_oyd_boys"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/bedford_oyd_piat"
+msgid "Bedford OYD (Transport)"
+msgstr "Bedford OYD (Transporte)"
+
+msgctxt "info/special/bedford_oyd_piat"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/bedford_oyd_art_ammo"
+msgid "Bedford OYD (Supply)"
+msgstr "Bedford OYD (Suministros)"
+
+msgctxt "info/special/bedford_oyd_art_ammo"
+msgid "<c(c3baae)>Ammo Truck</c>"
+msgstr "<c(c3baae)>Camión de municiones</c>"
+
+msgctxt "desc/entity/bedford_oyd_engineer"
+msgid "Bedford OYD (Engineer)"
+msgstr "Bedford OYD (ingeniero)"
+
+msgctxt "info/special/bedford_oyd_engineer"
+msgid "<c(c3baae)>Engineering Truck</c>"
+msgstr "<c(c3baae)>Camión de ingeniería</c>"
+
+msgctxt "desc/entity/bedford_qld_art_ammo"
+msgid "Bedford QLD (Supply)"
+msgstr "Bedford QLD (Suministros)"
+
+msgctxt "info/special/bedford_qld_art_ammo"
+msgid "<c(c3baae)>Ammo Truck</c>"
+msgstr "<c(c3baae)>Camión de municiones</c>"
+
+msgctxt "desc/entity/bedford_qld_engineer"
+msgid "Bedford QLD (Engineer)"
+msgstr "Bedford QLD (Ingeniero)"
+
+msgctxt "info/special/bedford_qld_engineer"
+msgid "<c(c3baae)>Engineering Truck</c>"
+msgstr "<c(c3baae)>Camión de ingeniería</c>"
+
+msgctxt "desc/entity/bedford_qlt"
+msgid "Bedford QLT (Transport)"
+msgstr "Bedford QLT (Transporte)"
+
+msgctxt "info/special/bedford_qlt"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/bedford_qlt_piat"
+msgid "Bedford QLT (Transport)"
+msgstr "Bedford QLT (Transporte)"
+
+msgctxt "info/special/bedford_qlt_piat"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/morris_c8"
+msgid "Morris C8 FAT"
+msgstr "Morris C8 FAT"
+
+msgctxt "info/special/morris_c8"
+msgid "<c(c3baae)>Artillery Tractor</c>"
+msgstr "<c(c3baae)>Tractor de artillería</c>"
+
+msgctxt "desc/entity/morris_c9_aa"
+msgid "Morris C9/B"
+msgstr "Morris C9/B"
+
+msgctxt "info/special/morris_c9_aa"
+msgid "<c(c3baae)>AA Truck</c>"
+msgstr "<c(c3baae)>Camión AA</c>"
+
+msgctxt "desc/entity/aec_mk1"
+msgid "AEC Mk.I"
+msgstr "AEC Mk.I"
+
+msgctxt "info/special/aec_mk1"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/aec_mk2"
+msgid "AEC Mk.II"
+msgstr "AEC Mk.II"
+
+msgctxt "info/special/aec_mk2"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/aec_mk3"
+msgid "AEC Mk.III"
+msgstr "AEC Mk.III"
+
+msgctxt "info/special/aec_mk3"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/bren_carrier"
+msgid "Bren No.2"
+msgstr "Bren n.º 2"
+
+msgctxt "info/special/bren_carrier"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Bren Carrier</c>"
+
+msgctxt "desc/entity/bren_carrier_boys"
+msgid "Bren No.2"
+msgstr "Bren n.º 2"
+
+msgctxt "info/special/bren_carrier_boys"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Bren Carrier</c>"
+
+msgctxt "desc/entity/daimler_dingo"
+msgid "Daimler Dingo Mk.II"
+msgstr "Daimler Dingo Mk.II"
+
+msgctxt "info/special/daimler_dingo"
+msgid "<c(c3baae)>Scout Car</c>"
+msgstr "<c(c3baae)>Vehículo exploración</c>"
+
+msgctxt "desc/entity/daimler_dingo_boys"
+msgid "Daimler Dingo Mk.II (Boys)"
+msgstr "Daimler Dingo Mk.II (Boys)"
+
+msgctxt "info/special/daimler_dingo_boys"
+msgid "<c(c3baae)>Scout Car</c>"
+msgstr "<c(c3baae)>Vehículo exploración</c>"
+
+msgctxt "desc/entity/daimler_dingo_early"
+msgid "Daimler Dingo Mk.II"
+msgstr "Daimler Dingo Mk.II"
+
+msgctxt "info/special/daimler_dingo_early"
+msgid "<c(c3baae)>Scout Car</c>"
+msgstr "<c(c3baae)>Vehículo exploración</c>"
+
+msgctxt "desc/entity/daimler_mk1"
+msgid "Daimler Mk.I"
+msgstr "Daimler Mk.I"
+
+msgctxt "info/special/daimler_mk1"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/daimler_mk1_lj"
+msgid "Daimler Mk.I 'Littlejohn'"
+msgstr "Daimler Mk.I «Littlejohn»"
+
+msgctxt "info/special/daimler_mk1_lj"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/daimler_mk2"
+msgid "Daimler Mk.II"
+msgstr "Daimler Mk.II"
+
+msgctxt "info/special/daimler_mk2"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/daimler_mk2_lj"
+msgid "Daimler Mk.II 'Littlejohn'"
+msgstr "Daimler Mk.II «Littlejohn»"
+
+msgctxt "info/special/daimler_mk2_lj"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/daimler_mk2_mid"
+msgid "Daimler Mk.II (Mid)"
+msgstr "Daimler Mk.II (Medio)"
+
+msgctxt "info/special/daimler_mk2_mid"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/humber_mk2"
+msgid "Humber Mk.II"
+msgstr "Humber Mk.II"
+
+msgctxt "info/special/humber_mk2"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/humber_mk4"
+msgid "Humber Mk.IV"
+msgstr "Humber Mk.IV"
+
+msgctxt "info/special/humber_mk4"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/humber_recon_mk2"
+msgid "Humber Light Reconnaissance Car Mk.II"
+msgstr "Coche ligero de reconocimiento Humber Mk.II"
+
+msgctxt "info/special/humber_recon_mk2"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/humber_recon_mk3"
+msgid "Humber Light Reconnaissance Car Mk.IIIA"
+msgstr "Coche ligero de reconocimiento Humber Mk.IIIA"
+
+msgctxt "info/special/humber_recon_mk3"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/humber_scout"
+msgid "Humber Scout Mk.II"
+msgstr "Humber Scout Mk.II"
+
+msgctxt "info/special/humber_scout"
+msgid "<c(c3baae)>Scout Car</c>"
+msgstr "<c(c3baae)>Coche explorador</c>"
+
+msgctxt "desc/entity/m5_halftrack"
+msgid "M5 Halftrack"
+msgstr "Semioruga M5"
+
+msgctxt "info/special/m5_halftrack"
+msgid "<c(c3baae)>Halftrack</c>"
+msgstr "<c(c3baae)>Semioruga</c>"
+
+msgctxt "desc/entity/m5_halftrack_at"
+msgid "M5 Halftrack"
+msgstr "Semioruga M5"
+
+msgctxt "info/special/m5_halftrack_at"
+msgid "<c(c3baae)>Halftrack</c>"
+msgstr "<c(c3baae)>Semioruga</c>"
+
+msgctxt "desc/entity/m5a1_halftrack"
+msgid "M5A1 Halftrack"
+msgstr "Semioruga M5A1"
+
+msgctxt "info/special/m5a1_halftrack"
+msgid "<c(c3baae)>Halftrack</c>"
+msgstr "<c(c3baae)>Semioruga</c>"
+
+msgctxt "desc/entity/m5a1_halftrack_at"
+msgid "M5A1 Halftrack"
+msgstr "Semioruga M5A1"
+
+msgctxt "info/special/m5a1_halftrack_at"
+msgid "<c(c3baae)>Halftrack</c>"
+msgstr "<c(c3baae)>Semioruga</c>"
+
+msgctxt "desc/entity/mmg_carrier_mk1"
+msgid "Machine Gun Carrier Mk.I"
+msgstr "Portaametralladoras Mk.I"
+
+msgctxt "info/special/mmg_carrier_mk1"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Transportista</c>"
+
+msgctxt "desc/entity/mmg_carrier_mk2"
+msgid "Machine Gun Carrier Mk.II"
+msgstr "Portaametralladoras Mk.II"
+
+msgctxt "info/special/mmg_carrier_mk2"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Bren Carrier</c>"
+
+msgctxt "desc/entity/mortar_carrier_mk1"
+msgid "2-inch Mortar Carrier Mk.I"
+msgstr "Bren Carrier con mortero de 2 pulgadas Mk.I"
+
+msgctxt "info/special/mortar_carrier_mk1"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Bren Carrier</c>"
+
+msgctxt "desc/entity/mortar_carrier_mk1_boys"
+msgid "2-inch Mortar Carrier Mk.I (Boys)"
+msgstr "Portamorteros de 2 pulgadas Mk.I (Boys)"
+
+msgctxt "info/special/mortar_carrier_mk1_boys"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Bren Carrier</c>"
+
+msgctxt "desc/entity/mortar_carrier_mk2"
+msgid "2-inch Mortar Carrier Mk.II"
+msgstr "Portamorteros de 2 pulgadas Mk.II"
+
+msgctxt "info/special/mortar_carrier_mk2"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Bren Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk1"
+msgid "Universal Mk.I"
+msgstr "Universal Mk.I"
+
+msgctxt "info/special/universal_carrier_mk1"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk1_2mg"
+msgid "Universal Mk.I"
+msgstr "Universal Mk.I"
+
+msgctxt "info/special/universal_carrier_mk1_2mg"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk1_boys"
+msgid "Universal Mk.I (Boys)"
+msgstr "Universal Mk.I (Rifle Boys)"
+
+msgctxt "info/special/universal_carrier_mk1_boys"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk2"
+msgid "Universal Mk.II"
+msgstr "Universal Mk.II"
+
+msgctxt "info/special/universal_carrier_mk2"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk2_2mg"
+msgid "Universal Mk.II"
+msgstr "Universal Mk.II"
+
+msgctxt "info/special/universal_carrier_mk2_2mg"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk2_boys"
+msgid "Universal Mk.II (Boys)"
+msgstr "Universal Mk.II (Boys)"
+
+msgctxt "info/special/universal_carrier_mk2_boys"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/universal_carrier_mk2_piat"
+msgid "Universal Mk.II"
+msgstr "Universal Mk.II"
+
+msgctxt "info/special/universal_carrier_mk2_piat"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/wasp_mk2c"
+msgid "Wasp Mk.IIc"
+msgstr "Wasp Mk.IIc"
+
+msgctxt "info/special/wasp_mk2c"
+msgid "<c(c3baae)>Carrier</c>"
+msgstr "<c(c3baae)>Universal Carrier</c>"
+
+msgctxt "desc/entity/morris_cs9"
+msgid "Morris CS9"
+msgstr "Morris CS9"
+
+msgctxt "info/special/morris_cs9"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/staghound_mk1"
+msgid "Staghound Mk.I"
+msgstr "Staghound Mk.I"
+
+msgctxt "info/special/staghound_mk1"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/staghound_mk1_tulip"
+msgid "Staghound Mk.I 'Tulip'"
+msgstr "Staghound Mk.I «Tulip»"
+
+msgctxt "info/special/staghound_mk1_tulip"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/staghound_mk2"
+msgid "Staghound Mk.II CS"
+msgstr "Staghound Mk.II CS"
+
+msgctxt "info/special/staghound_mk2"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/staghound_mk3"
+msgid "Staghound Mk.III"
+msgstr "Staghound Mk.III"
+
+msgctxt "info/special/staghound_mk3"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/staghound_mkaa"
+msgid "Staghound AA"
+msgstr "Staghound AA"
+
+msgctxt "info/special/staghound_mkaa"
+msgid "<c(c3baae)>Armoured Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/goatley_boat"
+msgid "Goatley Boat"
+msgstr "Barco Goatley"
+
+msgctxt "info/special/goatley_boat"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/cromwell4"
+msgid "Cromwell Mk.IV"
+msgstr "Cromwell Mk.IV"
+
+msgctxt "info/special/cromwell4"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/cromwell4_tulip"
+msgid "Cromwell Mk.IV 'Tulip'"
+msgstr "Cromwell Mk.IV «Tulip»"
+
+msgctxt "info/special/cromwell4_tulip"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/cromwell5"
+msgid "Cromwell Mk.V"
+msgstr "Cromwell Mk.V"
+
+msgctxt "info/special/cromwell5"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/cromwell6"
+msgid "Cromwell Mk.VI CS"
+msgstr "Cromwell Mk.VI CS"
+
+msgctxt "info/special/cromwell6"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/cromwell7"
+msgid "Cromwell Mk.VII"
+msgstr "Cromwell Mk.VII"
+
+msgctxt "info/special/cromwell7"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/cromwell8"
+msgid "Cromwell Mk.VIII CS"
+msgstr "Cromwell Mk.VIII CS"
+
+msgctxt "info/special/cromwell8"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/comet1_a34"
+msgid "Comet I"
+msgstr "Comet I"
+
+msgctxt "info/special/comet1_a34"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/challenger_a30"
+msgid "Challenger"
+msgstr "Challenger"
+
+msgctxt "info/special/challenger_a30"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/sherman1"
+msgid "Sherman I (Late)"
+msgstr "Sherman I (Últimos modelos)"
+
+msgctxt "info/special/sherman1"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman1_armor"
+msgid "Sherman I (Late) (Armor)"
+msgstr "Sherman I (Últimos modelos) (blindado)"
+
+msgctxt "info/special/sherman1_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman1b"
+msgid "Sherman Ib"
+msgstr "Sherman Ib"
+
+msgctxt "info/special/sherman1b"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman1c_armor"
+msgid "Sherman Ic (Armor)"
+msgstr "Sherman Ic (Blindaje extra)"
+
+msgctxt "info/special/sherman1c_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman1c"
+msgid "Sherman Ic"
+msgstr "Sherman Ic"
+
+msgctxt "info/special/sherman1c"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman1c_hybrid"
+msgid "Sherman Ic (Hybrid)"
+msgstr "Sherman Ic Hybrid"
+
+msgctxt "info/special/sherman1c_hybrid"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman1c_tulip_hybrid"
+msgid "Sherman Ic (Hybrid) 'Tulip'"
+msgstr "Sherman Ic (híbrido) «Tulip»"
+
+msgctxt "info/special/sherman1c_tulip_hybrid"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman2_dd"
+msgid "Sherman II (DD)"
+msgstr "Sherman II (DD)"
+
+msgctxt "info/special/sherman2_dd"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman2_dv"
+msgid "Sherman II (Early DV)"
+msgstr "Sherman II (DV primeros modelos)"
+
+msgctxt "info/special/sherman2_dv"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman2_late"
+msgid "Sherman II (Late)"
+msgstr "Sherman II (Últimos modelos)"
+
+msgctxt "info/special/sherman2_late"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman2a"
+msgid "Sherman IIa"
+msgstr "Sherman IIa"
+
+msgctxt "info/special/sherman2a"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_dv"
+msgid "Sherman III (Early DV)"
+msgstr "Sherman III (DV temprano)"
+
+msgctxt "info/special/sherman3_dv"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_dv_armor"
+msgid "Sherman III (Early DV) (Armor)"
+msgstr "Sherman III (DV temprano) (Blindaje extra)"
+
+msgctxt "info/special/sherman3_dv_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_early"
+msgid "Sherman III (Early)"
+msgstr "Sherman III (Primeros modelos)"
+
+msgctxt "info/special/sherman3_early"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_early_armor"
+msgid "Sherman III (Early) (Armor)"
+msgstr "Sherman III (Primeros modelos) (blindaje extra)"
+
+msgctxt "info/special/sherman3_early_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_late"
+msgid "Sherman III (Late)"
+msgstr "Sherman III (variante final)"
+
+msgctxt "info/special/sherman3_late"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_mid"
+msgid "Sherman III (Mid)"
+msgstr "Sherman III (producción media)"
+
+msgctxt "info/special/sherman3_mid"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman3_mid_armor"
+msgid "Sherman III (Mid) (Armor)"
+msgstr "Sherman III (producción media) (blindaje extra)"
+
+msgctxt "info/special/sherman3_mid_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5_crab"
+msgid "Sherman V 'Crab'"
+msgstr "Sherman V «Crab»"
+
+msgctxt "info/special/sherman5_crab"
+msgid "<c(c3baae)>Flail Tank</c>"
+msgstr "<c(c3baae)>Tanque Flail</c>"
+
+msgctxt "desc/entity/sherman5_croc"
+msgid "Sherman V 'Crocodile'"
+msgstr "Sherman V «Crocodile»"
+
+msgctxt "info/special/sherman5_croc"
+msgid "<c(c3baae)>Flame Tank</c>"
+msgstr "<c(c3baae)>Tanque lanzallamas</c>"
+
+msgctxt "desc/entity/sherman5_dv"
+msgid "Sherman V (Early DV)"
+msgstr "Sherman V (DV primeros modelos)"
+
+msgctxt "info/special/sherman5_dv"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5_dv_armor"
+msgid "Sherman V (Early DV) (Armor)"
+msgstr "Sherman V (DV primeros modelos) (Blindaje extra)"
+
+msgctxt "info/special/sherman5_dv_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5_mid"
+msgid "Sherman V (Mid)"
+msgstr "Sherman V (Medio)"
+
+msgctxt "info/special/sherman5_mid"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5_mid_armor"
+msgid "Sherman V (Mid) (Armor)"
+msgstr "Sherman V (Medio) (Blindaje extra)"
+
+msgctxt "info/special/sherman5_mid_armor"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5_late"
+msgid "Sherman V (Late)"
+msgstr "Sherman V (Últimos modelos)"
+
+msgctxt "info/special/sherman5_late"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5_late_tulip"
+msgid "Sherman V (Late) 'Tulip'"
+msgstr "Sherman V (Últimos modelos) «Tulip»"
+
+msgctxt "info/special/sherman5_late_tulip"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/sherman5c"
+msgid "Sherman Vc"
+msgstr "Sherman Vc"
+
+msgctxt "info/special/sherman5c"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/grant"
+msgid "Grant I"
+msgstr "Grant I"
+
+msgctxt "info/special/grant"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/wolverine_mk1"
+msgid "3-in SP Mk.I"
+msgstr "3 en SP Mk.I"
+
+msgctxt "info/special/wolverine_mk1"
+msgid "<c(c3baae)>Self-Propelled Gun</c>"
+msgstr "<c(c3baae)>Cañón autopropulsado</c>"
+
+msgctxt "desc/entity/achilles_mk2"
+msgid "17-pdr SP Achilles Mk.IIc"
+msgstr "Cañón de 17 libras SP Achilles Mk.IIc"
+
+msgctxt "info/special/achilles_mk2"
+msgid "<c(c3baae)>Self-Propelled Gun</c>"
+msgstr "<c(c3baae)>Cañón autopropulsado</c>"
+
+msgctxt "desc/entity/churchill_mk1"
+msgid "Churchill Mk.I"
+msgstr "Churchill Mk.I"
+
+msgctxt "info/special/churchill_mk1"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk2"
+msgid "Churchill Mk.II"
+msgstr "Churchill Mk.II"
+
+msgctxt "info/special/churchill_mk2"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk3"
+msgid "Churchill Mk.III"
+msgstr "Churchill Mk.III"
+
+msgctxt "info/special/churchill_mk3"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk3_l50"
+msgid "Churchill Mk.III"
+msgstr "Churchill Mk.III"
+
+msgctxt "info/special/churchill_mk3_l50"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk3_l50_late"
+msgid "Churchill Mk.III (Late)"
+msgstr "Churchill Mk.III (últimas versiones)"
+
+msgctxt "info/special/churchill_mk3_l50_late"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk3_qf75"
+msgid "Churchill Mk.III* (75mm)"
+msgstr "Churchill Mk.III* (75 mm)"
+
+msgctxt "info/special/churchill_mk3_qf75"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk4"
+msgid "Churchill Mk.IV"
+msgstr "Churchill Mk.IV"
+
+msgctxt "info/special/churchill_mk4"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk4_l50"
+msgid "Churchill Mk.IV"
+msgstr "Churchill Mk.IV"
+
+msgctxt "info/special/churchill_mk4_l50"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk4_l50_late"
+msgid "Churchill Mk.IV (Late)"
+msgstr "Churchill Mk.IV (últimas versiones)"
+
+msgctxt "info/special/churchill_mk4_l50_late"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk4_qf75"
+msgid "Churchill Mk.IV (75mm)"
+msgstr "Churchill Mk.IV (75 mm)"
+
+msgctxt "info/special/churchill_mk4_qf75"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk4_avre"
+msgid "Churchill Mk.IV (AVRE)"
+msgstr "Churchill Mk.IV (AVRE)"
+
+msgctxt "info/special/churchill_mk4_avre"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk5"
+msgid "Churchill Mk.V CS"
+msgstr "Churchill Mk.V CS"
+
+msgctxt "info/special/churchill_mk5"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk7"
+msgid "Churchill Mk.VII"
+msgstr "Churchill Mk.VII"
+
+msgctxt "info/special/churchill_mk7"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk7_croc"
+msgid "Churchill Mk.VII 'Crocodile'"
+msgstr "Churchill Mk.VII «Crocodile»"
+
+msgctxt "info/special/churchill_mk7_croc"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/churchill_mk8"
+msgid "Churchill Mk.VIII"
+msgstr "Churchill Mk.VIII"
+
+msgctxt "info/special/churchill_mk8"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/valentine11"
+msgid "Valentine Mk.XI"
+msgstr "Valentine Mk.XI"
+
+msgctxt "info/special/valentine11"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/81mm_ml3_early"
+msgid "ML 3-inch Mortar (Early)"
+msgstr "Mortero ML de 3 pulgadas (primeros modelos)"
+
+msgctxt "info/special/81mm_ml3_early"
+msgid "<c(c3baae)>Medium Mortar</c>"
+msgstr "<c(c3baae)>Mortero mediano</c>"
+
+msgctxt "desc/entity/81mm_ml3"
+msgid "ML 3-inch Mortar"
+msgstr "Mortero ML de 3 pulgadas"
+
+msgctxt "info/special/81mm_ml3"
+msgid "<c(c3baae)>Medium Mortar</c>"
+msgstr "<c(c3baae)>Mortero mediano</c>"
+
+msgctxt "desc/entity/81mm_ml3_mortar_barrage"
+msgid "Medium Mortar Barrage"
+msgstr "Salva de mortero medio"
+
+msgctxt "desc/squad/81mm_ml3_mortar_barrage"
+msgid "ML 3-inch Mortar"
+msgstr "Mortero ML de 3 pulgadas"
+
+msgctxt "desc/entity/107mm_ml4_2"
+msgid "ML 4.2-inch Mortar"
+msgstr "Mortero ML de 4,2 pulgadas"
+
+msgctxt "info/special/107mm_ml4_2"
+msgid "<c(c3baae)>Heavy Mortar</c>"
+msgstr "<c(c3baae)>Mortero pesado</c>"
+
+msgctxt "desc/entity/107mm_ml4_2_mortar_barrage"
+msgid "Heavy Mortar Barrage"
+msgstr "bombardeo de mortero intenso"
+
+msgctxt "info/squad/107mm_ml4_2_mortar_barrage"
+msgid "ML 3-inch Mortar"
+msgstr "Mortero ML de 3 pulgadas"
+
+msgctxt "desc/entity/heavy_mg_vickers_mg"
+msgid "Vickers Mk.I"
+msgstr "Vickers Mk.I"
+
+msgctxt "info/special/heavy_mg_vickers_mg"
+msgid "<c(c3baae)>Medium MG</c>"
+msgstr "<c(c3baae)>MG media</c>"
+
+msgctxt "desc/entity/vickers_mg"
+msgid "Vickers Mk.I"
+msgstr "Vickers Mk.I"
+
+msgctxt "info/special/vickers_mg"
+msgid "<c(c3baae)>Medium MG</c>"
+msgstr "<c(c3baae)>MG Media</c>"
+
+msgctxt "desc/entity/20mm_oerlikon"
+msgid "Oerlikon No.2 Universal Mount"
+msgstr "Oerlikon n.º 2 con soporte universal"
+
+msgctxt "info/special/20mm_oerlikon"
+msgid "<c(c3baae)>Light AA Gun</c>"
+msgstr "<c(c3baae)>Cañón antiaéreo ligero</c>"
+
+msgctxt "desc/entity/20mm_polsten"
+msgid "Polsten No.2 Universal Mount"
+msgstr "Soporte universal Polsten n.º 2"
+
+msgctxt "info/special/20mm_polsten"
+msgid "<c(c3baae)>Light AA Gun</c>"
+msgstr "<c(c3baae)>Cañón antiaéreo ligero</c>"
+
+msgctxt "desc/entity/37mm_qf_mk1"
+msgid "QF 37mm Mk.I"
+msgstr "QF 37 mm Mk.I"
+
+msgctxt "info/special/37mm_qf_mk1"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/40mm_qf2_early"
+msgid "QF 2-pdr (Early)"
+msgstr "QF 2 libras (primeros modelos)"
+
+msgctxt "info/special/40mm_qf2_early"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/40mm_qf2_mid"
+msgid "QF 2-pdr (Mid)"
+msgstr "QF 2 libras (medio)"
+
+msgctxt "info/special/40mm_qf2_mid"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/40mm_qf2_late"
+msgid "QF 2-pdr (Late)"
+msgstr "QF 2 libras (tardío)"
+
+msgctxt "info/special/40mm_qf2_late"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/40mm_qf2_littlejohn_mid"
+msgid "QF 2-pdr 'Littlejohn' (Mid)"
+msgstr "QF 2-pdr «Littlejohn» (medio)"
+
+msgctxt "info/special/40mm_qf2_littlejohn_mid"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/40mm_qf2_littlejohn_late"
+msgid "QF 2-pdr 'Littlejohn' (Late)"
+msgstr "QF 2-pdr «Littlejohn» (tardío)"
+
+msgctxt "info/special/40mm_qf2_littlejohn_late"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/40mm_qf40_early"
+msgid "QF 40mm Mk.III (Early)"
+msgstr "QF 40 mm Mk.III (primeros modelos)"
+
+msgctxt "info/special/40mm_qf40_early"
+msgid "<c(c3baae)>Medium AA Gun</c>"
+msgstr "<c(c3baae)>Cañón AA mediano</c>"
+
+msgctxt "desc/entity/40mm_qf40"
+msgid "QF 40mm Mk.III"
+msgstr "QF 40 mm Mk. III"
+
+msgctxt "info/special/40mm_qf40"
+msgid "<c(c3baae)>Medium AA Gun</c>"
+msgstr "<c(c3baae)>Cañón AA mediano</c>"
+
+msgctxt "desc/entity/57mm_qf6_mk2_early"
+msgid "QF 6-pdr Mk.II (Early)"
+msgstr "QF 6-pdr Mk.II (primera versión)"
+
+msgctxt "info/special/57mm_qf6_mk2_early"
+msgid "<c(c3baae)>Medium AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque mediano</c>"
+
+msgctxt "desc/entity/57mm_qf6_mk2_late"
+msgid "QF 6-pdr Mk.II"
+msgstr "QF 6 libras Mk.II"
+
+msgctxt "info/special/57mm_qf6_mk2_late"
+msgid "<c(c3baae)>Medium AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque mediano</c>"
+
+msgctxt "desc/entity/57mm_qf6_mk4_early"
+msgid "QF 6-pdr Mk.IV"
+msgstr "QF 6 libras Mk.IV"
+
+msgctxt "info/special/57mm_qf6_mk4_early"
+msgid "<c(c3baae)>Medium AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque mediano</c>"
+
+msgctxt "desc/entity/57mm_qf6_mk4_late"
+msgid "QF 6-pdr Mk.IV (Late)"
+msgstr "QF 6-pdr Mk.IV (últimos modelos)"
+
+msgctxt "info/special/57mm_qf6_mk4_late"
+msgid "<c(c3baae)>Medium AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque mediano</c>"
+
+msgctxt "desc/entity/75mm_m1a1_eng"
+msgid "75mm M1A1 (M8 Carriage)"
+msgstr "75 mm M1A1 (carro M8)"
+
+msgctxt "info/special/75mm_m1a1_eng"
+msgid "<c(c3baae)>Light Pack Howitzer</c>"
+msgstr "<c(c3baae)>Obús ligero</c>"
+
+msgctxt "desc/entity/76mm_qf17_early"
+msgid "QF 17-pdr"
+msgstr "QF 17 libras"
+
+msgctxt "info/special/76mm_qf17_early"
+msgid "<c(c3baae)>Heavy AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque pesado</c>"
+
+msgctxt "desc/entity/76mm_qf17_mid"
+msgid "QF 17-pdr"
+msgstr "QF 17 libras"
+
+msgctxt "info/special/76mm_qf17_mid"
+msgid "<c(c3baae)>Heavy AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque pesado</c>"
+
+msgctxt "desc/entity/76mm_qf17_late"
+msgid "QF 17-pdr"
+msgstr "QF 17 libras"
+
+msgctxt "info/special/76mm_qf17_late"
+msgid "<c(c3baae)>Heavy AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque pesado</c>"
+
+msgctxt "desc/entity/76mm_qf17_25"
+msgid "QF 17/25-pdr 'Pheasant'"
+msgstr "QF 17/25-pdr «Pheasant»"
+
+msgctxt "info/special/76mm_qf17_25"
+msgid "<c(c3baae)>Heavy AT Gun</c>"
+msgstr "<c(c3baae)>Cañón antitanque pesado</c>"
+
+msgctxt "desc/entity/76mm_land_mattress"
+msgid "Land Mattress"
+msgstr "Colchón de tierra"
+
+msgctxt "info/special/76mm_land_mattress"
+msgid "<c(c3baae)>Rocket Artillery</c>"
+msgstr "<c(c3baae)>Lanzacohetes</c>"
+
+msgctxt "desc/entity/84mm_qf18_2pa"
+msgid "QF 18-pdr Mk.IIPA"
+msgstr "QF 18 libras Mk.IIPA"
+
+msgctxt "info/special/84mm_qf18_2pa"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/84mm_qf18_4p"
+msgid "QF 18-pdr Mk.IV"
+msgstr "QF 18 libras Mk.IV"
+
+msgctxt "info/special/84mm_qf18_4p"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/84mm_qf18_5p"
+msgid "QF 18-pdr Mk.IV"
+msgstr "QF 18 libras Mk.IV"
+
+msgctxt "info/special/84mm_qf18_5p"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/88mm_qf25_mk1_4p"
+msgid "QF 18/25-pdr Mk.I"
+msgstr "QF 18/25 libras Mk.I"
+
+msgctxt "info/special/88mm_qf25_mk1_4p"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/88mm_qf25_mk1_5p"
+msgid "QF 18/25-pdr Mk.I"
+msgstr "QF 18/25 libras Mk.I"
+
+msgctxt "info/special/88mm_qf25_mk1_5p"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/88mm_qf25_mk2"
+msgid "QF 25-pdr Mk.II"
+msgstr "QF 25-pdr Mk.II (últimos modelos)"
+
+msgctxt "info/special/88mm_qf25_mk2"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/88mm_qf25_mk2_late"
+msgid "QF 25-pdr Mk.II (Late)"
+msgstr "QF 25-pdr Mk.II (últimos modelos)"
+
+msgctxt "info/special/88mm_qf25_mk2_late"
+msgid "<c(c3baae)>Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña</c>"
+
+msgctxt "desc/entity/94mm_qf_how_early"
+msgid "QF 3.7-inch Howitzer (Early)"
+msgstr "Obús QF de 3,7 pulgadas (primeros modelos)"
+
+msgctxt "info/special/94mm_qf_how_early"
+msgid "<c(c3baae)>Mountain Howitzer</c>"
+msgstr "<c(c3baae)>Obús de montaña</c>"
+
+msgctxt "desc/entity/94mm_qf_how"
+msgid "QF 3.7-inch Howitzer"
+msgstr "Obús QF de 3,7 pulgadas (primeros modelos)"
+
+msgctxt "info/special/94mm_qf_how"
+msgid "<c(c3baae)>Mountain Howitzer</c>"
+msgstr "<c(c3baae)>Obús de montaña</c>"
+
+msgctxt "desc/entity/94mm_qf_3_7_aa_early"
+msgid "QF 3.7-inch AA (Early)"
+msgstr "QF 3,7 pulgadas AA (primera versión)"
+
+msgctxt "info/special/94mm_qf_3_7_aa_early"
+msgid "<c(c3baae)>Heavy AA Gun</c>"
+msgstr "<c(c3baae)>Cañón antiaéreo pesado</c>"
+
+msgctxt "desc/entity/94mm_qf_3_7_aa_mid"
+msgid "QF 3.7-inch AA (Mid)"
+msgstr "QF 3,7 pulgadas AA (medio)"
+
+msgctxt "info/special/94mm_qf_3_7_aa_mid"
+msgid "<c(c3baae)>Heavy AA Gun</c>"
+msgstr "<c(c3baae)>Cañón antiaéreo pesado</c>"
+
+msgctxt "desc/entity/94mm_qf_3_7_aa_late"
+msgid "QF 3.7-inch AA (Late)"
+msgstr "QF 3,7 pulgadas AA (última versión)"
+
+msgctxt "info/special/94mm_qf_3_7_aa_late"
+msgid "<c(c3baae)>Heavy AA Gun</c>"
+msgstr "<c(c3baae)>Cañón antiaéreo pesado</c>"
+
+msgctxt "desc/entity/114mm_bl_4_5_mk1"
+msgid "BL 4.5-inch Mk.I Gun"
+msgstr "Cañón BL Mk.I de 4,5 pulgadas"
+
+msgctxt "info/special/114mm_bl_4_5_mk1"
+msgid "<c(c3baae)>Medium Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campo mediano</c>"
+
+msgctxt "desc/entity/114mm_bl_4_5"
+msgid "BL 4.5-inch Mk.II Gun"
+msgstr "Cañón BL Mk.II de 4,5 pulgadas"
+
+msgctxt "info/special/114mm_bl_4_5"
+msgid "<c(c3baae)>Medium Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campo mediano</c>"
+
+msgctxt "desc/entity/114mm_bl_4_5_smoke_barrage"
+msgid "Medium Smoke Barrage"
+msgstr "Salva de humo mediana"
+
+msgctxt "desc/squad/114mm_bl_4_5_smoke_barrage"
+msgid "BL 4.5-inch Mk.II Gun"
+msgstr "Cañón BL Mk.II de 4,5 pulgadas"
+
+msgctxt "desc/entity/114mm_bl_4_5_artillery_barrage"
+msgid "Medium Artillery Barrage"
+msgstr "Bombardeo de artillería medio"
+
+msgctxt "desc/squad/114mm_bl_4_5_artillery_barrage"
+msgid "BL 4.5-inch Mk.II Gun"
+msgstr "Cañón BL Mk.II de 4,5 pulgadas"
+
+msgctxt "desc/entity/114mm_qf_how"
+msgid "QF 4.5-inch Howitzer"
+msgstr "Obús QF de 4,5 pulgadas"
+
+msgctxt "info/special/114mm_qf_how"
+msgid "<c(c3baae)>Medium Field Howitzer</c>"
+msgstr "<c(c3baae)>Obús de campo medio</c>"
+
+msgctxt "desc/entity/114mm_qf_how_wooden"
+msgid "QF 4.5-inch Howitzer"
+msgstr "Obús QF de 4,5 pulgadas"
+
+msgctxt "info/special/114mm_qf_how_wooden"
+msgid "<c(c3baae)>Medium Field Howitzer</c>"
+msgstr "<c(c3baae)>Obús de campo medio</c>"
+
+msgctxt "desc/entity/140mm_bl_5_5"
+msgid "BL 5.5-inch Mk.III Gun"
+msgstr "Cañón BL Mk.III de 5,5 pulgadas"
+
+msgctxt "info/special/140mm_bl_5_5"
+msgid "<c(c3baae)>Medium Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campo mediano</c>"
+
+msgctxt "desc/entity/140mm_bl_5_5_late"
+msgid "BL 5.5-inch Mk.III Gun (Late)"
+msgstr "Cañón BL de 5,5 pulgadas Mk.III (últimos modelo)"
+
+msgctxt "info/special/140mm_bl_5_5_late"
+msgid "<c(c3baae)>Medium Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campo mediano</c>"
+
+msgctxt "desc/entity/152mm_bl_6"
+msgid "BL 6-inch 26-cwt Howitzer Mk.I"
+msgstr "Obús BL de 6 pulgadas y 26-cwt Mk.I"
+
+msgctxt "info/special/152mm_bl_6"
+msgid "<c(c3baae)>Medium Howitzer</c>"
+msgstr "<c(c3baae)>Obús mediano</c>"
+
+msgctxt "desc/entity/152mm_bl_6_artillery_barrage"
+msgid "Heavy Artillery Barrage"
+msgstr "Ataque de artillería pesada"
+
+msgctxt "desc/squad/152mm_bl_6_artillery_barrage"
+msgid "BL 6-inch 26-cwt Howitzer Mk.I"
+msgstr "Obús BL de 6 pulgadas y 26-cwt Mk.I"
+
+msgctxt "desc/entity/152mm_bl_6_mk19"
+msgid "BL 6-inch Mk.XIX"
+msgstr "BL 6 pulgadas Mk.XIX"
+
+msgctxt "info/special/152mm_bl_6_mk19"
+msgid "<c(c3baae)>Heavy Field Gun</c>"
+msgstr "<c(c3baae)>Cañón pesado de campaña</c>"
+
+msgctxt "desc/entity/155mm_m1a1_longtom_eng"
+msgid "155mm Gun M1A1 'Long Tom'"
+msgstr "Cañón de 155 mm M1A1 «Long Tom»"
+
+msgctxt "info/special/155mm_m1a1_longtom_eng"
+msgid "<c(c3baae)>Heavy Field Gun</c>"
+msgstr "<c(c3baae)>Cañón pesado de campaña</c>"
+
+msgctxt "desc/entity/183mm_bl_7_2"
+msgid "BL 7.2-inch Howitzer Mk.III"
+msgstr "Obús BL de 7,2 pulgadas Mk.III"
+
+msgctxt "info/special/183mm_bl_7_2"
+msgid "<c(c3baae)>Heavy Howitzer</c>"
+msgstr "<c(c3baae)>Artillería pesada</c>"
+
+msgctxt "desc/entity/183mm_bl_7_2_mk6"
+msgid "BL 7.2-inch Howitzer Mk.VI"
+msgstr "Obús BL de 7,2 pulgadas Mk.VI"
+
+msgctxt "info/special/183mm_bl_7_2_mk6"
+msgid "<c(c3baae)>Heavy Howitzer</c>"
+msgstr "<c(c3baae)>Artillería pesada</c>"
+
+msgctxt "desc/entity/203mm_bl_8"
+msgid "BL 8-inch Howitzer Mk.VIII"
+msgstr "Obús BL de 8 pulgadas Mk.VIII"
+
+msgctxt "info/special/203mm_bl_8"
+msgid "<c(c3baae)>Heavy Howitzer</c>"
+msgstr "<c(c3baae)>Artillería pesada</c>"
+
+msgctxt "desc/entity/mimosa"
+msgid "Motor Yacht"
+msgstr "Yate a motor"
+
+msgctxt "info/special/mimosa"
+msgid "<c(c3baae)>Boat</c>"
+msgstr "<c(c3baae)>Barco</c>"
+
+msgctxt "desc/entity/drifter_eng"
+msgid "Naval Drifter"
+msgstr "Conductor naval"
+
+msgctxt "info/special/drifter_eng"
+msgid "<c(c3baae)>Boat</c>"
+msgstr "<c(c3baae)>Barco</c>"
+
+msgctxt "desc/entity/hms_boadicea"
+msgid "HMS Boadicea"
+msgstr "HMS Boadicea"
+
+msgctxt "info/special/hms_boadicea"
+msgid "<c(c3baae)>Destroyer</c>"
+msgstr "<c(c3baae)>Destructor</c>"
+
+msgctxt "desc/entity/cruiser_mk1"
+msgid "Cruiser Mk.I"
+msgstr "Cruiser Mk.I CS"
+
+msgctxt "info/special/cruiser_mk1"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk1_cs"
+msgid "Cruiser Mk.I CS"
+msgstr "Cruiser Mk.I CS"
+
+msgctxt "info/special/cruiser_mk1_cs"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk2"
+msgid "Cruiser Mk.II"
+msgstr "Cruiser Mk.II"
+
+msgctxt "info/special/cruiser_mk2"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk2a"
+msgid "Cruiser Mk.IIA"
+msgstr "Cruiser Mk.IIA"
+
+msgctxt "info/special/cruiser_mk2a"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk2a_cs"
+msgid "Cruiser Mk.IIA CS"
+msgstr "Cruiser Mk.IIA CS"
+
+msgctxt "info/special/cruiser_mk2a_cs"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk3"
+msgid "Cruiser Mk.III"
+msgstr "Cruiser Mk.III"
+
+msgctxt "info/special/cruiser_mk3"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk3_late"
+msgid "Cruiser Mk.III*"
+msgstr "Cruiser Mk.III*"
+
+msgctxt "info/special/cruiser_mk3_late"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk4"
+msgid "Cruiser Mk.IV"
+msgstr "Cruiser Mk.IV"
+
+msgctxt "info/special/cruiser_mk4"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/cruiser_mk4a"
+msgid "Cruiser Mk.IVA"
+msgstr "Cruiser Mk.IVA"
+
+msgctxt "info/special/cruiser_mk4a"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/crusader_mk1"
+msgid "Crusader Mk.I"
+msgstr "Crusader Mk.I"
+
+msgctxt "info/special/crusader_mk1"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/crusader_mk1_cs"
+msgid "Crusader Mk.I CS"
+msgstr "Crusader Mk.I CS"
+
+msgctxt "info/special/crusader_mk1_cs"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/crusader_mk2"
+msgid "Crusader Mk.II"
+msgstr "Crusader Mk.II"
+
+msgctxt "info/special/crusader_mk2"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/crusader_mk2_cs"
+msgid "Crusader Mk.II CS"
+msgstr "Crusader Mk.II CS"
+
+msgctxt "info/special/crusader_mk2_cs"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/crusader_mk3"
+msgid "Crusader Mk.III"
+msgstr "Crusader Mk.III"
+
+msgctxt "info/special/crusader_mk3"
+msgid "<c(c3baae)>Cruiser Tank</c>"
+msgstr "<c(c3baae)>Tanque Cruiser</c>"
+
+msgctxt "desc/entity/crusader_aa_mk1"
+msgid "Crusader Mk.III AA Mk.I"
+msgstr "Crusader Mk.III AA Mk.I"
+
+msgctxt "info/special/crusader_aa_mk1"
+msgid "<c(c3baae)>Medium AA</c>"
+msgstr "<c(c3baae)>Artillería AA autopropulsada</c>"
+
+msgctxt "desc/entity/crusader_aa_mk2"
+msgid "Crusader Mk.III AA Mk.III"
+msgstr "Crusader Mk.III AA Mk.II"
+
+msgctxt "info/special/crusader_aa_mk2"
+msgid "<c(c3baae)>Light AA</c>"
+msgstr "<c(c3baae)>AA ligera</c>"
+
+msgctxt "desc/entity/vickers_mk6"
+msgid "Light Mk.VIb"
+msgstr "Mk.VIb ligero"
+
+msgctxt "info/special/vickers_mk6"
+msgid "<c(c3baae)>Tank</c>"
+msgstr "<c(c3baae)>Tanque</c>"
+
+msgctxt "desc/entity/tetrarch_mk7"
+msgid "Light Mk.VII Tetrarch"
+msgstr "Light Mk.VII Tetrarch"
+
+msgctxt "info/special/tetrarch_mk7"
+msgid "<c(c3baae)>Tank</c>"
+msgstr "<c(c3baae)>Tanque</c>"
+
+msgctxt "desc/entity/tetrarch_mk7_littlejohn"
+msgid "Light Mk.VII Tetrarch 'Little John'"
+msgstr "Light Mk.VII Tetrarch «Little John»"
+
+msgctxt "info/special/tetrarch_mk7_littlejohn"
+msgid "<c(c3baae)>Tank</c>"
+msgstr "<c(c3baae)>Tanque</c>"
+
+msgctxt "desc/entity/m22_locust"
+msgid "M22 Locust"
+msgstr "M22 Locust"
+
+msgctxt "info/special/m22_locust"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/m22_locust_littlejohn"
+msgid "M22 Locust 'Little John'"
+msgstr "M22 Locust «Little John»"
+
+msgctxt "info/special/m22_locust_littlejohn"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/vickers_aa_mk1"
+msgid "Light AA Mk.I"
+msgstr "AA ligero Mk.I"
+
+msgctxt "info/special/vickers_aa_mk1"
+msgid "<c(c3baae)>Tank</c>"
+msgstr "<c(c3baae)>Tanque</c>"
+
+msgctxt "desc/entity/light_tank_mk8"
+msgid "Light Mk.VIII 'Harry Hopkins'"
+msgstr "Light Mk.VIII «Harry Hopkins»"
+
+msgctxt "info/special/light_tank_mk8"
+msgid "<c(c3baae)>Tank</c>"
+msgstr "<c(c3baae)>Tanque</c>"
+
+msgctxt "desc/entity/valentine_mk1"
+msgid "Valentine Mk.I"
+msgstr "Valentine Mk.I"
+
+msgctxt "info/special/valentine_mk1"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/valentine_mk2"
+msgid "Valentine Mk.II"
+msgstr "Valentine Mk.II"
+
+msgctxt "info/special/valentine_mk2"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/valentine_mk3"
+msgid "Valentine Mk.III"
+msgstr "Valentine Mk.III"
+
+msgctxt "info/special/valentine_mk3"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/valentine_mk3cs"
+msgid "Valentine Mk.III CS"
+msgstr "Valentine Mk.III CS"
+
+msgctxt "info/special/valentine_mk3cs"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/valentine_mk9"
+msgid "Valentine Mk.IX"
+msgstr "Valentine Mk.IX"
+
+msgctxt "info/special/valentine_mk9"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/valentine_mk10"
+msgid "Valentine Mk.X"
+msgstr "Valentine Mk.X"
+
+msgctxt "info/special/valentine_mk10"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/valentine_mk11"
+msgid "Valentine Mk.XI"
+msgstr "Valentine Mk.XI"
+
+msgctxt "info/special/valentine_mk11"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/lvt4_eng"
+msgid "LVT-4"
+msgstr "LVT-4"
+
+msgctxt "info/special/lvt4_eng"
+msgid "<c(c3baae)>Amphibious Transport</c>"
+msgstr "<c(c3baae)>Transporte anfibio</c>"
+
+msgctxt "desc/entity/matilda1"
+msgid "Matilda I"
+msgstr "Matilda I"
+
+msgctxt "info/special/matilda1"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/matilda1_50"
+msgid "Matilda I (.5-inch)"
+msgstr "Matilda I (1,27 cm)"
+
+msgctxt "info/special/matilda1_50"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/matilda2_mk1"
+msgid "Matilda II Mk.I"
+msgstr "Matilda II Mk.I"
+
+msgctxt "info/special/matilda2_mk1"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/matilda2_mk3"
+msgid "Matilda II Mk.III"
+msgstr "Matilda II Mk.III"
+
+msgctxt "info/special/matilda2_mk3"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/matilda2_mk4_cs"
+msgid "Matilda II Mk.IV CS"
+msgstr "Matilda II Mk.IV CS"
+
+msgctxt "info/special/matilda2_mk4_cs"
+msgid "<c(c3baae)>Infantry Tank</c>"
+msgstr "<c(c3baae)>Tanque de infantería</c>"
+
+msgctxt "desc/entity/stuart1"
+msgid "Stuart I 'Honey'"
+msgstr "Stuart I «Honey»"
+
+msgctxt "info/special/stuart1"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/stuart3"
+msgid "Stuart III"
+msgstr "Stuart III"
+
+msgctxt "info/special/stuart3"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/stuart5"
+msgid "Stuart V"
+msgstr "Stuart V"
+
+msgctxt "info/special/stuart5"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/stuart5_recce"
+msgid "Stuart V Recce"
+msgstr "Stuart V Recce"
+
+msgctxt "info/special/stuart5_recce"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/stuart6"
+msgid "Stuart VI"
+msgstr "Stuart VI"
+
+msgctxt "info/special/stuart6"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/bishop"
+msgid "Valentine 25-pdr Mk.I 'Bishop'"
+msgstr "Valentine 25-pdr Mk.I «Bishop»"
+
+msgctxt "info/special/bishop"
+msgid "<c(c3baae)>Self-Propelled Gun</c>"
+msgstr "<c(c3baae)>Cañón autopropulsado</c>"
+
+msgctxt "desc/entity/archer"
+msgid "Valentine 17-pdr Mk.I 'Archer'"
+msgstr "Valentine 17 libras Mk.I Archer"
+
+msgctxt "info/special/archer"
+msgid "<c(c3baae)>Self-Propelled Gun</c>"
+msgstr "<c(c3baae)>Cañón autopropulsado</c>"
+
+msgctxt "desc/entity/sexton_mk2"
+msgid "25-pdr SP Tracked Mk.II 'Sexton'"
+msgstr "25-pdr SP Tracked Mk.II «Sexton»"
+
+msgctxt "info/special/sexton_mk2"
+msgid "<c(c3baae)>Self-Propelled Gun</c>"
+msgstr "<c(c3baae)>Cañón autopropulsado</c>"
+
+msgctxt "desc/entity/horsa_mk1"
+msgid "Airspeed AS.51 Horsa Mk.I"
+msgstr "Airspeed AS.51 Horsa Mk.I"
+
+msgctxt "info/special/horsa_mk1"
+msgid "<c(c3baae)>Transport Aircraft</c>"
+msgstr "<c(c3baae)>Avión de transporte</c>"
+
+msgctxt "desc/human/blenheim_mk1_eng"
+msgid "Bristol Blenheim Mk.I"
+msgstr "Bristol Blenheim Mk.I"
+
+msgctxt "desc/entity/blenheim_mk1_eng"
+msgid "Bristol Blenheim Mk.I"
+msgstr "Bristol Blenheim Mk.I"
+
+msgctxt "info/special/blenheim_mk1_eng"
+msgid "<c(c3baae)>Bomber</c>"
+msgstr "<c(c3baae)>Bomber</c>"
+
+msgctxt "desc/human/blenheim_mk1_eng_recon"
+msgid "Bristol Blenheim Mk.I"
+msgstr "Bristol Blenheim Mk.I"
+
+msgctxt "desc/entity/blenheim_mk1_eng_recon"
+msgid "Bristol Blenheim Mk.I"
+msgstr "Bristol Blenheim Mk.I"
+
+msgctxt "info/special/blenheim_mk1_eng_recon"
+msgid "<c(c3baae)>Recon</c>"
+msgstr "<c(c3baae)>Recon</c>"
+
+msgctxt "desc/human/hurricane_mk1a"
+msgid "Hawker Hurricane Ia"
+msgstr "Hawker Hurricane Ia"
+
+msgctxt "desc/entity/hurricane_mk1a"
+msgid "Hawker Hurricane Ia"
+msgstr "Hawker Hurricane Ia"
+
+msgctxt "info/special/hurricane_mk1a"
+msgid "<c(c3baae)>Fighter</c>"
+msgstr "<c(c3baae)>Caza</c>"
+
+msgctxt "desc/human/hurribomber_mk2c"
+msgid "Hawker Hurribomber IIc"
+msgstr "Hawker Hurribomber IIc"
+
+msgctxt "desc/entity/hurribomber_mk2c"
+msgid "Hawker Hurribomber IIc"
+msgstr "Hawker Hurribomber IIc"
+
+msgctxt "info/special/hurribomber_mk2c"
+msgid "<c(c3baae)>Bomber</c>"
+msgstr "<c(c3baae)>Ataque a suelo</c>"
+
+msgctxt "desc/human/typhoon_mk1b"
+msgid "Hawker Typhoon Ib"
+msgstr "Hawker Typhoon Ib"
+
+msgctxt "desc/entity/typhoon_mk1b"
+msgid "Hawker Typhoon Ib"
+msgstr "Hawker Typhoon Ib"
+
+msgctxt "info/special/typhoon_mk1b"
+msgid "<c(c3baae)>Fighter</c>"
+msgstr "<c(c3baae)>Caza</c>"
+
+msgctxt "desc/human/typhoon_mk1b_recon"
+msgid "Hawker Typhoon Ib"
+msgstr "Hawker Typhoon Ib"
+
+msgctxt "desc/entity/typhoon_mk1b_recon"
+msgid "Hawker Typhoon Ib"
+msgstr "Hawker Typhoon Ib"
+
+msgctxt "info/special/typhoon_mk1b_recon"
+msgid "<c(c3baae)>Recon</c>"
+msgstr "<c(c3baae)>Reconocimiento</c>"
+
+msgctxt "desc/entity/inf_crate_eng"
+msgid "British Ammo Crate"
+msgstr "Caja de municiones británica"
+
+msgctxt "info/special/inf_crate_eng"
+msgid "<c(c3baae)>Supply</c>"
+msgstr "<c(c3baae)>Suministros</c>"
+
+msgctxt "desc/entity/ammo_trailer_eng"
+msgid "British Ammo Trailer"
+msgstr "Remolque de municiones británico"
+
+msgctxt "info/special/ammo_trailer_eng"
+msgid "<c(c3baae)>Supply</c>"
+msgstr "<c(c3baae)>Suministro</c>"
+
+msgctxt "desc/entity/ram_kangaroo"
+msgid "Ram Mk.I Kangaroo"
+msgstr "Ram Mk.I Kangaroo"
+
+msgctxt "info/special/ram_kangaroo"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque mediano</c>"
+
+msgctxt "desc/entity/ram_kangaroo_mk2"
+msgid "Ram Mk.II Kangaroo"
+msgstr "Ram Mk.II Kangaroo"
+
+msgctxt "info/special/ram_kangaroo_mk2"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque mediano</c>"
+
+msgctxt "desc/entity/75mm_itk37_stat_early"
+msgid "75 ItK/37 (Static)"
+msgstr "75 ItK/37 (Estático)"
+
+msgctxt "info/special/75mm_itk37_stat_early"
+msgid "<c(c3baae)>Heavy AA Gun</c>"
+msgstr "<c(c3baae)>Cañón AA pesado</c>"
+
+msgctxt "desc/entity/75mm_itk37_stat_late"
+msgid "75 ItK/37 (Static)"
+msgstr "75 ItK/37 (Estático)"
+
+msgctxt "info/special/75mm_itk37_stat_late"
+msgid "<c(c3baae)>Heavy AA Gun</c>"
+msgstr "<c(c3baae)>Cañón AA pesado</c>"
+
+msgctxt "desc/entity/t26_33_fin"
+msgid "T-26B"
+msgstr "T-26B"
+
+msgctxt "info/special/t26_33_fin"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/mg08_fin"
+msgid "Maxim MG 08"
+msgstr "Maxim MG 08"
+
+msgctxt "info/special/mg08_fin"
+msgid "<c(c3baae)>Medium MG</c>"
+msgstr "<c(c3baae)>MG media</c>"
+
+msgctxt "desc/entity/25mm_pstk37"
+msgid "25 PstK/37"
+msgstr "25 PstK/37"
+
+msgctxt "info/special/25mm_pstk37"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/76mm_k00"
+msgid "76 K/00"
+msgstr "76 K/00"
+
+msgctxt "info/special/76mm_k00"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/76mm_lk13"
+msgid "76 LK/13"
+msgstr "76 LK/13"
+
+msgctxt "info/special/76mm_lk13"
+msgid "<c(c3baae)>Light Infantry Gun</c>"
+msgstr "<c(c3baae)>Cañón de infantería ligera</c>"
+
+msgctxt "desc/entity/76mm_rk27_39"
+msgid "76 RK/27-39"
+msgstr "76 RK/27-39"
+
+msgctxt "info/special/76mm_rk27_39"
+msgid "<c(c3baae)>Light Infantry Gun</c>"
+msgstr "<c(c3baae)>Cañón de infantería ligera</c>"
+
+msgctxt "desc/entity/114mm_h18_how_early"
+msgid "114 H/18"
+msgstr "114 H/18"
+
+msgctxt "info/special/114mm_h18_how_early"
+msgid "<c(c3baae)>Medium Field Howitzer</c>"
+msgstr "<c(c3baae)>Obús de campaña medio</c>"
+
+msgctxt "desc/entity/114mm_h18_how_mid"
+msgid "114 H/18 (Mid)"
+msgstr "114 H/18 (Medio)"
+
+msgctxt "info/special/114mm_h18_how_mid"
+msgid "<c(c3baae)>Medium Field Howitzer</c>"
+msgstr "<c(c3baae)>Obús de campaña medio</c>"
+
+msgctxt "desc/entity/114mm_h18_how_late"
+msgid "114 H/18 (Late)"
+msgstr "114 H/18 (Prod. tardía)"
+
+msgctxt "info/special/114mm_h18_how_late"
+msgid "<c(c3baae)>Medium Field Howitzer</c>"
+msgstr "<c(c3baae)>Obús de campaña medio</c>"
+
+msgctxt "desc/entity/ba10m_fin"
+msgid "BAF C (Late)"
+msgstr "BAF C (Prod. tardía)"
+
+msgctxt "info/special/ba10m_fin"
+msgid "<c(c3baae)>Armored Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/latil_m2tl6"
+msgid "Latil M2 TL6"
+msgstr "Latil M2 TL6"
+
+msgctxt "info/special/latil_m2tl6"
+msgid "<c(c3baae)>Tractor</c>"
+msgstr "<c(c3baae)>Tractor</c>"
+
+msgctxt "desc/entity/t26c"
+msgid "T-26C"
+msgstr "T-26C"
+
+msgctxt "info/special/t26c"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/t28e_fin"
+msgid "T-28E"
+msgstr "T-28E"
+
+msgctxt "info/special/t28e_fin"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/t28e_fin_late"
+msgid "T-28E (Late)"
+msgstr "T-28E (Prod. tardía)"
+
+msgctxt "info/special/t28e_fin_late"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/210mm_h17"
+msgid "210 H/17"
+msgstr "210 H/17"
+
+msgctxt "info/special/210mm_h17"
+msgid "<c(c3baae)>Heavy Field Howitzer</c>"
+msgstr "<c(c3baae)>Obús pesado</c>"
+
+msgctxt "desc/entity/volvo_127d"
+msgid "Volvo LV 127D (Transport)"
+msgstr "Volvo LV 127D (Transporte)"
+
+msgctxt "info/special/volvo_127d"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/volvo_127d_itk40"
+msgid "Volvo LV 127D (20 ItK/40)"
+msgstr "Volvo LV 127D (20 ItK/40)"
+
+msgctxt "info/special/volvo_127d_itk40"
+msgid "<c(c3baae)>Light AA Truck</c>"
+msgstr "<c(c3baae)>Camión ligero AA</c>"
+
+msgctxt "desc/entity/maxim_m32_33"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "info/special/maxim_m32_33"
+msgid "<c(c3baae)>Medium MG</c>"
+msgstr "<c(c3baae)>MG media</c>"
+
+msgctxt "desc/entity/heavy_mg_maxim_m32_33"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "info/special/heavy_mg_maxim_m32_33"
+msgid "<c(c3baae)>Medium MG</c>"
+msgstr "<c(c3baae)>MG media</c>"
+
+msgctxt "desc/entity/76mm_m1927_fin_mid"
+msgid "76 RK/27 (Mid)"
+msgstr "76 RK/27 (Prod. media)"
+
+msgctxt "info/special/76mm_m1927_fin_mid"
+msgid "<c(c3baae)>Light Infantry Gun</c>"
+msgstr "<c(c3baae)>Cañón de infantería ligera</c>"
+
+msgctxt "desc/entity/76mm_k36_mid"
+msgid "76 K/36 (Mid)"
+msgstr "76 K/36 (Prod. media)"
+
+msgctxt "info/special/76mm_k36_mid"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/76mm_k36_late"
+msgid "76 K/36 (Late)"
+msgstr "76 K/36 (Prod. tardía)"
+
+msgctxt "info/special/76mm_k36_late"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/76mm_k02_30_40_mid"
+msgid "76 K/02-30/40 (Mid)"
+msgstr "76 K/02-30/40 (Prod. media)"
+
+msgctxt "info/special/76mm_k02_30_40_mid"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/76mm_k02_30_40_late"
+msgid "76 K/02-30/40 (Late)"
+msgstr "76 K/02-30/40 (Prod. tardía)"
+
+msgctxt "info/special/76mm_k02_30_40_late"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/76mm_k02_mid"
+msgid "76 K/02 (Mid)"
+msgstr "76 K/02 (Prod. media)"
+
+msgctxt "info/special/76mm_k02_mid"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/76mm_k02_late"
+msgid "76 K/02 (Late)"
+msgstr "76 K/02 (Prod. tardía)"
+
+msgctxt "info/special/76mm_k02_late"
+msgid "<c(c3baae)>Light Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña ligero</c>"
+
+msgctxt "desc/entity/45mm_pstk32_mid"
+msgid "45 PstK/32 (Mid)"
+msgstr "45 PstK/32 (Prod. media)"
+
+msgctxt "info/special/45mm_pstk32_mid"
+msgid "<c(c3baae)>Light AT Gun</c>"
+msgstr "<c(c3baae)>Cañón AT ligero</c>"
+
+msgctxt "desc/entity/ba10_fin_mid"
+msgid "BAF C (Mid)"
+msgstr "BAF C (Prod. media)"
+
+msgctxt "info/special/ba10_fin_mid"
+msgid "<c(c3baae)>Armored Car</c>"
+msgstr "<c(c3baae)>Vehículo blindado</c>"
+
+msgctxt "desc/entity/bt5_fin_mid"
+msgid "BT-5 (Mid)"
+msgstr "BT-5 (Prod. media)"
+
+msgctxt "info/special/bt5_fin_mid"
+msgid "<c(c3baae)>Fast Tank</c>"
+msgstr "<c(c3baae)>Carro rápido</c>"
+
+msgctxt "desc/entity/t26_33_fin_mid"
+msgid "T-26B (Mid)"
+msgstr "T-26B (Prod. media)"
+
+msgctxt "info/special/t26_33_fin_mid"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/t26e_mid"
+msgid "T-26E (Mid)"
+msgstr "T-26E (Prod. media)"
+
+msgctxt "info/special/t26e_mid"
+msgid "<c(c3baae)>Light Tank</c>"
+msgstr "<c(c3baae)>Tanque ligero</c>"
+
+msgctxt "desc/entity/t3476_41_fin_late"
+msgid "T-34B (Late)"
+msgstr "T-34B (Prod. tardía)"
+
+msgctxt "info/special/t3476_41_fin_late"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/kv1_40e_fin_late"
+msgid "KV-1B (Late)"
+msgstr "KV-1B (Prod. tardía)"
+
+msgctxt "info/special/kv1_40e_fin_late"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Carro pesado</c>"
+
+msgctxt "desc/entity/kv1_42_fin_late"
+msgid "KV-1A (Late)"
+msgstr "KV-1A (Prod. tardía)"
+
+msgctxt "info/special/kv1_42_fin_late"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Carro pesado</c>"
+
+msgctxt "desc/entity/300mm_krh42"
+msgid "300 Krh/42"
+msgstr "300 Krh/42"
+
+msgctxt "info/special/300mm_krh42"
+msgid "<c(c3baae)>Super-Heavy Mortar</c>"
+msgstr "<c(c3baae)>Mortero superpesado</c>"
+
+msgctxt "desc/entity/155mm_k17"
+msgid "155 K/17"
+msgstr "155 K/17"
+
+msgctxt "info/special/155mm_k17"
+msgid "<c(c3baae)>Heavy Field Gun</c>"
+msgstr "<c(c3baae)>Cañón de campaña pesado</c>"
+
+msgctxt "desc/entity/76mm_itk31"
+msgid "76 ItK/31"
+msgstr "76 ItK/31"
+
+msgctxt "info/special/76mm_itk31"
+msgid "<c(c3baae)>Heavy AA Gun</c>"
+msgstr "<c(c3baae)>Cañón AA pesado</c>"
+
+msgctxt "desc/entity/stug3g_fin_early"
+msgid "Stu 40 G"
+msgstr "Stu 40 G"
+
+msgctxt "info/special/stug3g_fin_early"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "desc/entity/20mm_flakvierling38"
+msgid "2cm Flakvierling 38"
+msgstr "2cm Flakvierling 38"
+
+msgctxt "info/special/20mm_flakvierling38"
+msgid "<c(c3baae)>Light AA Gun</c>"
+msgstr "<c(c3baae)>Cañón antiaéreo ligero</c>"
+
+msgctxt "desc/entity/105mm_lefh18_40"
+msgid "10.5cm LeFH 18/40"
+msgstr "10.5cm LeFH 18/40"
+
+msgctxt "info/special/105mm_lefh18_40"
+msgid "<c(c3baae)>Light Field Howitzer</c>"
+msgstr "<c(c3baae)>Artillería ligera de campo</c>"
+
+msgctxt "desc/entity/210mm_k39"
+msgid "21cm Kanone 39"
+msgstr "21cm Kanone 39"
+
+msgctxt "info/special/210mm_k39"
+msgid "<c(c3baae)>Heavy Howitzer</c>"
+msgstr "<c(c3baae)>Artillería pesada</c>"
+
+msgctxt "desc/entity/citroen_7_ger"
+msgid "Citroën 7 (WH)"
+msgstr "Citroën 7 (WH)"
+
+msgctxt "info/special/citroen_7_ger"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "desc/entity/sdkfz7_1"
+msgid "Sd.Kfz 7/1 (2cm)"
+msgstr "Sd.Kfz 7/1 (2cm)"
+
+msgctxt "info/special/sdkfz7_1"
+msgid "<c(c3baae)>AA Halftrack</c>"
+msgstr "<c(c3baae)>Semioruga antiaéreo</c>"
+
+msgctxt "desc/entity/kfz70"
+msgid "Kfz.70 (Transport)"
+msgstr "Kfz.70 (Transporte)"
+
+msgctxt "info/special/kfz70"
+msgid "<c(c3baae)>Transport</c>"
+msgstr "<c(c3baae)>Transporte</c>"
+
+msgctxt "info/special/drg_class75"
+msgid "<c(c3baae)>Locomotora</c>"
+msgstr ""
+
+msgctxt "info/special/drg_class75_rus"
+msgid "<c(c3baae)>Locomotora</c>"
+msgstr ""
+
+msgctxt "desc/entity/su152_late"
+msgid "SU-152"
+msgstr "SU-152"
+
+msgctxt "info/special/su152_late"
+msgid "<c(c3baae)>Heavy Tank</c>"
+msgstr "<c(c3baae)>Tanque pesado</c>"
+
+msgctxt "desc/entity/45mm_21k_naval"
+msgid "45mm 21-K"
+msgstr "45mm 21-K"
+
+msgctxt "info/special/45mm_21k_naval"
+msgid "<c(c3baae)>Medium AA</c>"
+msgstr "<c(c3baae)>Artillería AA autopropulsada</c>"
+
+msgctxt "desc/entity/mo4"
+msgid "MO-4"
+msgstr "MO-4"
+
+msgctxt "info/special/mo4"
+msgid "<c(c3baae)>Gun Boat</c>"
+msgstr "<c(c3baae)>Embarcación</c>"
+
+msgctxt "desc/entity/m4a3e4_rus"
+msgid "M4A3E4"
+msgstr "M4A3E4"
+
+msgctxt "info/special/m4a3e4_rus"
+msgid "<c(c3baae)>Medium Tank</c>"
+msgstr "<c(c3baae)>Tanque medio</c>"
+
+msgctxt "info/special/c47_d"
+msgid "<c(c3baae)>Transport Aircraft</c>"
+msgstr "<c(c3baae)>Avión de transporte</c>"
+
+msgctxt "desc/entity/c47_d"
+msgid "Douglas C-47 Skytrain"
+msgstr "Douglas C-47 Skytrain"
+
+msgctxt "desc/entity/m4a1_75_dd"
+msgid "M4A1 (DD)"
+msgstr "M4A1 (DD)"
+
+msgctxt "info/special/m4a1_75_dd"
+msgid "<c(c3baae)>Amphibious Tank</c>"
+msgstr "<c(c3baae)>Tanque anfibio</c>"
+
+msgctxt "desc/weapon/type/searchlight"
+msgid "Searchlight"
+msgstr "Reflector"
+
+msgctxt "desc/ammo/hei"
+msgid "High Explosive Incendiary"
+msgstr "Incendiarias alto explosivo"
+
+msgctxt "desc/weapon/pistol_no2_mk1"
+msgid "Pistol No.2 Mk.I*"
+msgstr "Pistola Nº 2 Mk.I*"
+
+msgctxt "desc/weapon/enfield_no2_mk1"
+msgid "Enfield No.2 Mk.I* Revolver"
+msgstr "Revólver Enfield Nº 2 Mk.I*"
+
+msgctxt "desc/weapon/flare_pistol_mk5"
+msgid "Pistol Flare 1-inch No.2 Mk.V"
+msgstr "Bengala de pistola de 1 pulgada Nº 2 Mk.V"
+
+msgctxt "desc/weapon/flare_pistol_mk5_sp"
+msgid "Pistol Flare 1-inch No.2 Mk.V"
+msgstr "Bengala de pistola de 1 pulgada Nº 2 Mk.V"
+
+msgctxt "desc/weapon/webley_mk4"
+msgid "Webley No.I Mk.IV Revolver"
+msgstr "Revólver Webley Nº I Mk.IV"
+
+msgctxt "desc/weapon/webley_mk6"
+msgid "Webley No.I Mk.VI Revolver"
+msgstr "Revólver Webley Nº I Mk.VI"
+
+msgctxt "desc/weapon/welrod"
+msgid "Welrod Mk.IIA"
+msgstr "Welrod Mk.IIA"
+
+msgctxt "desc/weapon/enfield_p14"
+msgid "Rifle P14 No.3 Mk.I"
+msgstr "Rifle P14 Nº 3 Mk.I"
+
+msgctxt "desc/weapon/enfield_p14t"
+msgid "Rifle P14 No.3 Mk.I (T)"
+msgstr "Rifle P14 Nº 3 Mk.I (T)"
+
+msgctxt "desc/weapon/enfield_m1917"
+msgid "Enfield cal .30 M1917"
+msgstr "Enfield calibre .30 M1917"
+
+msgctxt "desc/weapon/enfield_no1_mk3"
+msgid "SMLE No.1 Mk.III*"
+msgstr "SMLE Nº 1 Mk.III*"
+
+msgctxt "desc/weapon/enfield_no1_mk3_grenade_launcher"
+msgid "SMLE No.1 Mk.III* (No.1 Mk.1 Cup Discharger)"
+msgstr "SMLE Nº 1 Mk.III* (Lanzagranadas Nº 1 Mk.1)"
+
+msgctxt "desc/weapon/enfield_no1_mk3t"
+msgid "SMLE No.1 Mk.III* (HT)"
+msgstr "SMLE Nº 1 Mk.III* (HT)"
+
+msgctxt "desc/weapon/enfield_no4_mk1"
+msgid "Rifle No.4 Mk.I"
+msgstr "Rifle Nº 4 Mk.I"
+
+msgctxt "desc/weapon/enfield_no4_mk1_grenade_launcher"
+msgid "Rifle No.4 Mk.I (No.1 Mk.1 Cup Discharger)"
+msgstr "Rifle Nº 4 Mk.I (Lanzagranadas Nº 1 Mk.1)"
+
+msgctxt "desc/weapon/enfield_no4_mk1t"
+msgid "Rifle No.4 Mk.I (T)"
+msgstr "Rifle Nº 4 Mk.I (T)"
+
+msgctxt "desc/weapon/de_lisle_carbine"
+msgid "De Lisle Carbine"
+msgstr "Carabina De Lisle"
+
+msgctxt "desc/weapon/lanchester_mk1"
+msgid "Lanchester Mk.I"
+msgstr "Lanchester Mk.I"
+
+msgctxt "desc/weapon/lanchester_mk1_2"
+msgid "Lanchester Mk.I*"
+msgstr "Lanchester Mk.I*"
+
+msgctxt "desc/weapon/patchett"
+msgid "Patchett Machine Carbine Mk.I"
+msgstr "Carabina Patchett Mk.I"
+
+msgctxt "desc/weapon/sten_mk1"
+msgid "STEN Mk.I"
+msgstr "STEN Mk.I"
+
+msgctxt "desc/weapon/sten_mk2"
+msgid "STEN Mk.II"
+msgstr "STEN Mk.II"
+
+msgctxt "desc/weapon/sten_mk2_can"
+msgid "STEN Mk.II (Canadian)"
+msgstr "STEN Mk.II (canadiense)"
+
+msgctxt "desc/weapon/sten_mk2s"
+msgid "Sten Mk.II(S)"
+msgstr "Sten Mk.II(S)"
+
+msgctxt "desc/weapon/sten_mk3"
+msgid "STEN Mk.III"
+msgstr "STEN Mk.III"
+
+msgctxt "desc/weapon/sten_mk5"
+msgid "STEN Mk.V"
+msgstr "STEN Mk.V"
+
+msgctxt "desc/weapon/sten_mk6"
+msgid "STEN Mk.VI"
+msgstr "STEN Mk.VI"
+
+msgctxt "desc/weapon/besa_x4"
+msgid "Quad BESA"
+msgstr "Cuádruple BESA"
+
+msgctxt "desc/weapon/15mm_besa"
+msgid "15mm BESA Mk.II"
+msgstr "15 mm BESA Mk. II"
+
+msgctxt "desc/weapon/browning_303_mk2_x8"
+msgid "8x Browning .303 Mk.II"
+msgstr "8x Browning .303 Mk.II"
+
+msgctxt "desc/weapon/vickers"
+msgid "Vickers Mk.I"
+msgstr "Vickers Mk.I"
+
+msgctxt "desc/weapon/vickers_tank"
+msgid "Vickers Mk.I"
+msgstr "Vickers Mk.I"
+
+msgctxt "desc/weapon/vickers_50"
+msgid "Vickers .5-inch Mk.II"
+msgstr "Vickers Mk.II de 0,5 pulgadas"
+
+msgctxt "desc/weapon/vickers_go_no1"
+msgid "Vickers GO No.1 Mk.I"
+msgstr "Vickers GO Nº 1 Mk.I"
+
+msgctxt "desc/weapon/vickers_go_no2"
+msgid "Vickers GO No.2 Mk.I"
+msgstr "Vickers GO Nº 2 Mk.I"
+
+msgctxt "desc/weapon/vickers_berthier_mk3"
+msgid "Vickers-Berthier Mk.III"
+msgstr "Vickers-Berthier Mk.III"
+
+msgctxt "desc/weapon/bren_mk1"
+msgid "BREN Mk.I"
+msgstr "BREN Mk.I"
+
+msgctxt "desc/weapon/bren_mk1_drum"
+msgid "BREN Mk.I (Drum)"
+msgstr "BREN Mk.I (Tambor)"
+
+msgctxt "desc/weapon/bren_mk2_drum"
+msgid "BREN Mk.II (Drum)"
+msgstr "BREN Mk.II (tambor)"
+
+msgctxt "desc/weapon/bren_mk3"
+msgid "BREN Mk.III"
+msgstr "BREN Mk.III"
+
+msgctxt "desc/weapon/lewis_gun"
+msgid "Lewis Gun"
+msgstr "Ametralladora Lewis"
+
+msgctxt "desc/weapon/piat"
+msgid "PIAT"
+msgstr "PIAT"
+
+msgctxt "desc/weapon/20mm_hispano_mk2_hur_x4"
+msgid "20mm Hispano Mk.II"
+msgstr "Hispano Mk.II de 20 mm"
+
+msgctxt "desc/weapon/20mm_hispano_mk2_x4"
+msgid "20mm Hispano Mk.II"
+msgstr "Hispano Mk.II de 20 mm"
+
+msgctxt "desc/weapon/20mm_oerlikon_mk1"
+msgid "20mm Oerlikon Mk.I L/70"
+msgstr "20 mm Oerlikon Mk.I L/70"
+
+msgctxt "desc/weapon/20mm_oerlikon_mk2"
+msgid "20mm Oerlikon Mk.II L/70"
+msgstr "20 mm Oerlikon Mk.II L/70"
+
+msgctxt "desc/weapon/20mm_polsten"
+msgid "20mm Polsten L/72"
+msgstr "20 mm Polsten L/72"
+
+msgctxt "desc/weapon/25mm_hotchkiss"
+msgid "25mm Hotchkiss Mk.I L/72"
+msgstr "Hotchkiss Mk.I L/72 de 25 mm"
+
+msgctxt "desc/weapon/37mm_m6_littlejohn"
+msgid "37mm Gun M6 L/53.5 'Littlejohn'"
+msgstr "Cañón de 37 mm M6 L/53,5 «Littlejohn»"
+
+msgctxt "desc/weapon/37mm_qf_mk1"
+msgid "QF 37mm Mk.I L/72"
+msgstr "QF 37 mm Mk.I L/72"
+
+msgctxt "desc/weapon/40mm_qf_mk3"
+msgid "QF 40mm Mk.III L/60"
+msgstr "QF 40 mm Mk.III L/60"
+
+msgctxt "desc/weapon/40mm_qf_mk6"
+msgid "QF 40mm Mk.VI L/60"
+msgstr "QF 40 mm Mk.VI L/60"
+
+msgctxt "desc/weapon/40mm_qf2_vickers"
+msgid "40mm Vickers QF 2-pdr Mk.II* L/39"
+msgstr "40 mm Vickers QF 2-pdr Mk.II* L/39"
+
+msgctxt "desc/weapon/40mm_qf2_littlejohn"
+msgid "40mm QF 2-pounder L/50 'Littlejohn'"
+msgstr "40 mm QF 2 libras L/50 «Littlejohn»"
+
+msgctxt "desc/weapon/51mm_sbml_2in"
+msgid "51mm SBML 2-inch Mortar"
+msgstr "Mortero SBML de 51 mm, 2 pulgadas"
+
+msgctxt "desc/weapon/57mm_qf6_hotchkiss"
+msgid "57mm QF Hotchkiss 6-pdr Mk.I"
+msgstr "57 mm QF Hotchkiss 6 libras Mk.I"
+
+msgctxt "desc/weapon/75mm_qf"
+msgid "QF 75mm Mk.V L/40"
+msgstr "QF 75 mm Mk.V L/40"
+
+msgctxt "desc/weapon/76mm_qf3"
+msgid "76mm QF 3-inch howitzer Mk.I L/25"
+msgstr "Obús QF de 76 mm, 3 pulgadas Mk.I L/25"
+
+msgctxt "desc/weapon/76mm_qf17"
+msgid "76mm QF 17-pounder Mk.I L/55"
+msgstr "76 mm QF 17 libras Mk.I L/55"
+
+msgctxt "desc/weapon/76mm_qf17_mk2"
+msgid "76mm QF 17-pounder Mk.II L/55"
+msgstr "76 mm QF 17 libras Mk.II L/55"
+
+msgctxt "desc/weapon/76mm_qf17_mk4"
+msgid "76mm QF 17-pounder Mk.IV L/55"
+msgstr "76 mm QF 17 libras Mk.IV L/55"
+
+msgctxt "desc/weapon/76mm_qf17_mk5"
+msgid "76mm QF 17-pounder Mk.V L/55"
+msgstr "76 mm QF 17 libras Mk.V L/55"
+
+msgctxt "desc/weapon/76mm_landmattress"
+msgid "Projector Rocket 3-inch No.8 Mk.I"
+msgstr "Lanzacohetes de 3 pulgadas Nº 8 Mk.I"
+
+msgctxt "desc/weapon/77mm_qf_hv"
+msgid "QF 77mm HV L/55"
+msgstr "QF 77 mm HV L/55"
+
+msgctxt "desc/weapon/81mm_ml_3in"
+msgid "ML 3-inch Mortar"
+msgstr "Mortero ML de 3 pulgadas"
+
+msgctxt "desc/weapon/84mm_qf18_mk2"
+msgid "84mm QF 18-pounder Mk.II L/29.4"
+msgstr "84 mm QF 18 libras Mk.II L/29,4"
+
+msgctxt "desc/weapon/84mm_qf18_mk4"
+msgid "84mm QF 18-pounder Mk.IV L/29.4"
+msgstr "84 mm QF 18 libras Mk.IV L/29,4"
+
+msgctxt "desc/weapon/88mm_qf25_mk1"
+msgid "88mm QF 25-pounder Mk.I L/28"
+msgstr "88 mm QF 25 libras Mk.I L/28"
+
+msgctxt "desc/weapon/88mm_qf25_bishop"
+msgid "88mm QF 25-pounder Mk.I L/28"
+msgstr "88 mm QF 25 libras Mk.I L/28"
+
+msgctxt "desc/weapon/88mm_qf25_mk2"
+msgid "88mm QF25-pounder Mk.II L/28"
+msgstr "88 mm QF25-pounder Mk.II L/28"
+
+msgctxt "desc/weapon/88mm_qf25_mk2_late"
+msgid "88mm QF 25-pounder Mk.II L/28"
+msgstr "88 mm QF 25 libras Mk.II L/28"
+
+msgctxt "desc/weapon/94mm_qf3_7_how"
+msgid "94mm QF 3.7-inch howitzer L/11.8"
+msgstr "Obús QF de 94 mm 3,7 pulgadas L/11,8"
+
+msgctxt "desc/weapon/94mm_qf3_7_cs"
+msgid "94mm QF 3.7-inch Mk.IV howitzer L/15"
+msgstr "Obús QF de 94 mm 3,7 pulgadas Mk.IV L/15"
+
+msgctxt "desc/weapon/94mm_qf3_7_aa"
+msgid "94mm QF 3.7-inch AA L/50"
+msgstr "94 mm QF 3,7 pulgadas AA L/50"
+
+msgctxt "desc/weapon/95mm_qf95"
+msgid "QF 95mm L/21.5"
+msgstr "QF 95 mm L/21,5"
+
+msgctxt "desc/weapon/107mm_ml_42in"
+msgid "ML 4.2-inch Mortar"
+msgstr "Mortero ML de 4,2 pulgadas"
+
+msgctxt "desc/weapon/114mm_bl4_5"
+msgid "114mm BL 4.5-inch medium gun L/42.8"
+msgstr "Cañón mediano BL de 114 mm 4,5 pulgadas L/42,8"
+
+msgctxt "desc/weapon/114mm_qf4_5"
+msgid "114mm QF 4.5-inch howitzer L/13.2"
+msgstr "Obús QF de 114 mm 4,5 pulgadas L/13,2"
+
+msgctxt "desc/weapon/120mm_qf4_7_mk9"
+msgid "120mm QF 4.7-inch Mk.IX Gun L/45"
+msgstr "Cañón QF de 120 mm Mk.IX de 4,7 pulgadas L/45"
+
+msgctxt "desc/weapon/127mm_bl60"
+msgid "127mm BL 60-pounder L/36.8"
+msgstr "127 mm BL 60 libras L/36,8"
+
+msgctxt "desc/weapon/140mm_bl5_5"
+msgid "140mm BL 5.5-inch medium gun L/30"
+msgstr "Cañón mediano BL de 140 mm 5,5 pulgadas L/30"
+
+msgctxt "desc/weapon/152mm_bl6_mk19"
+msgid "152mm BL 6-inch Mk.XIX L/35"
+msgstr "152 mm BL 6 pulgadas Mk.XIX L/35"
+
+msgctxt "desc/weapon/152mm_bl6_26cwt"
+msgid "152mm BL 6-inch 26cwt howitzer L/13.3"
+msgstr "Obús BL de 152 mm 6 pulgadas, 26cwt, L/13,3"
+
+msgctxt "desc/weapon/183mm_bl7_2"
+msgid "183mm BL 7.2-inch howitzer Mk.III L/22.4"
+msgstr "Obús BL de 183 mm 7,2 pulgadas Mk.III L/22,4"
+
+msgctxt "desc/weapon/183mm_bl7_2_mk6"
+msgid "183mm BL 7.2-inch howitzer Mk.VI L/33.1"
+msgstr "Obús BL de 183 mm 7,2 pulgadas Mk.VI L/33,1"
+
+msgctxt "desc/weapon/203mm_bl8"
+msgid "203mm BL 8-inch howitzer Mk.VIII L/17"
+msgstr "Obús BL de 203 mm 8 pulgadas Mk.VIII L/17"
+
+msgctxt "desc/weapon/230mm_spigot_mortar"
+msgid "29mm Spigot Mortar"
+msgstr "Mortero de espiga de 29 mm"
+
+msgctxt "desc/weapon/bomb_dropper_eng_100x2"
+msgid "2x GP 250lb Bomb"
+msgstr "2x bombas GP de 250 lb"
+
+msgctxt "desc/weapon/76mm_rp3_x2"
+msgid "Rocket Launcher Rails Mk.I 'Tulip'"
+msgstr "Lanzacohetes Mk.I «Tulip»"
+
+msgctxt "desc/weapon/76mm_rp3_x4"
+msgid "Rocket Launcher Rails Mk.I 'Tulip'"
+msgstr "Lanzacohetes Mk.I «Tulip»"
+
+msgctxt "desc/weapon/no2_flame_thrower"
+msgid "Flamethrower Portable No.2"
+msgstr "Lanzallamas portátil Nº 2"
+
+msgctxt "desc/weapon/croc_flame_thrower"
+msgid "Flame Projector"
+msgstr "Lanzallamas"
+
+msgctxt "desc/weapon/wasp_flame_thrower"
+msgid "Flamethrower Wasp Mk.II"
+msgstr "Lanzallamas Wasp Mk.II"
+
+msgctxt "desc/weapon/suomi_m31_sjr_drum"
+msgid "Suomi KP/31 SJR (Drum)"
+msgstr "Suomi KP/31 SJR (Tambor)"
+
+msgctxt "desc/weapon/suomi_m31_sjr_stick"
+msgid "Suomi KP/31 SJR (Stick)"
+msgstr "Suomi KP/31 SJR (Tira)"
+
+msgctxt "desc/weapon/pist_07"
+msgid "900 PIST 07 FN"
+msgstr "900 PIST 07 FN"
+
+msgctxt "desc/weapon/pk_21"
+msgid "650 PK 21"
+msgstr "650 PK 21"
+
+msgctxt "desc/weapon/kiv_96"
+msgid "650 KIV 96"
+msgstr "650 KIV 96"
+
+msgctxt "desc/weapon/mg08"
+msgid "7.92 Maxim MG 08"
+msgstr "7.92 Maxim MG 08"
+
+msgctxt "desc/weapon/maxim_m32"
+msgid "7.62 Maxim M/32"
+msgstr "7.62 Maxim M/32"
+
+msgctxt "desc/weapon/25mm_pstk37"
+msgid "25 PstK/37 L/77"
+msgstr "25 PstK/37 L/77"
+
+msgctxt "desc/weapon/76mm_k00"
+msgid "76 K/00 L/30"
+msgstr "76 K/00 L/30"
+
+msgctxt "desc/weapon/76mm_lk13"
+msgid "76 LK/13 L/16.5"
+msgstr "76 LK/13 L/16,5"
+
+msgctxt "desc/weapon/76mm_itk31"
+msgid "76 ItK/31 L/55"
+msgstr "76 ItK/31 L/55"
+
+msgctxt "desc/weapon/114mm_h18"
+msgid "114 H/18 L/15.6"
+msgstr "114 H/18 L/15,6"
+
+msgctxt "desc/weapon/155mm_k17"
+msgid "155 K/18 L/31.9"
+msgstr "155 K/18 L/31,9"
+
+msgctxt "desc/weapon/210mm_h17"
+msgid "210 H/17 L/14.5"
+msgstr "210 H/17 L/14,5"
+
+msgctxt "desc/weapon/300mm_krh42"
+msgid "300 Krh/42"
+msgstr "300 Krh/42"
+
+msgctxt "desc/weapon/berthier_m1916"
+msgid "Berthier Mle.1907/15 M16"
+msgstr "Berthier Mle.1907/15 M16"
+
+msgctxt "desc/weapon/fm_24_29"
+msgid "FM 24/29"
+msgstr "FM 24/29"
+
+msgctxt "desc/weapon/88mm_kwk43_2"
+msgid "8.8cm KwK 43 L/71"
+msgstr "KwK 43 L/71 de 8,8 cm"
+
+msgctxt "desc/weapon/88mm_pak43_2"
+msgid "8.8cm PaK 43/2 L/71"
+msgstr "PaK 43/2 L/71 de 8,8 cm"
+
+msgctxt "desc/weapon/88mm_pak43_3"
+msgid "8.8cm PaK 43/3 L/71"
+msgstr "PaK 43/3 L/71 de 8,8 cm"
+
+msgctxt "desc/weapon/210mm_k39"
+msgid "21cm K39 L/45.4"
+msgstr "21cm K39 L/45.4"
+
+msgctxt "desc/weapon/ds39_fin"
+msgid "DS-39/VKT"
+msgstr "DS-39/VKT"
+
+msgctxt "desc/weapon/122mm_d25_early"
+msgid "122mm D-25T L/48.5"
+msgstr "D-25T L/48.5 122 mm"
+
+msgctxt "desc/weapon/bomb_dropper_rus_250x2"
+msgid "2x FAB-250"
+msgstr "2x FAB-250"
+
+msgctxt "desc/weapon/45mm_21k"
+msgid "45mm (21-K) L/46"
+msgstr "45mm (21-K) L/46"
+
+msgctxt "desc/weapon/osp30_signal_sp"
+msgid "OSP-30 Flare Pistol"
+msgstr "Pistola de bengalas OSP-30"
+
+msgctxt "desc/weapon/90mm_m3_1"
+msgid "90mm Gun M3 L/53"
+msgstr "Cañón de 90 mm M3 L/53"
+
+msgctxt "main_menu2/singleplayer/select_campaign_army"
+msgid "Browse singleplayer campaigns by faction"
+msgstr "Escoge la nación con la que quieres jugar las campañas"
+
+msgctxt "options/video/preset#/maximum"
+msgid "Maximum (32GB+ RAM)"
+msgstr "Máximo (32GB+ RAM)"
+
+msgctxt "main_menu2/library/vehicles/gun/penetration_explosive"
+msgid "%s#-<x(75)>-<x(150)>-<x(225)>(%1%m)"
+msgstr "%s#-<x(75)>-<x(150)>-<x(225)>(%1%m)"
+
+msgctxt "main_menu2/library/tex_mod_none"
+msgid "standard"
+msgstr "Normal"
+
+msgctxt "main_menu2/library/tex_mod_auto"
+msgid "Automatic (based on battle location)"
+msgstr "Automático (Basado en la localización de la batalla)"
+
+msgctxt "options/workshop/tag/fx"
+msgid "FX"
+msgstr "Efectos Especiales"
+
+msgctxt "options/workshop/tag/gamemode"
+msgid "Gamemode"
+msgstr "Modalidad de juego"
+
+msgctxt "options/workshop/tag/interface"
+msgid "Interface"
+msgstr "Interfaz"
+
+msgctxt "options/workshop/tag/sound"
+msgid "Sound"
+msgstr "Sonido"
+
+msgctxt "options/workshop/tag/mp map"
+msgid "MP Map"
+msgstr "Mapa multijugador"
+
+msgctxt "options/workshop/tag/sp map"
+msgid "SP Map"
+msgstr "Mapa de campaña"
+
+msgctxt "options/workshop/tag/unit set"
+msgid "Unit Set"
+msgstr "Nuevas unidades"
+
+msgctxt "options/workshop/tag/mp compatible"
+msgid "MP Compatible"
+msgstr "Compatible en multijugador"
+
+msgctxt "options/workshop/tag/total conversion"
+msgid "Total Conversion"
+msgstr "Transformación total"
+
+msgctxt "options/keys/actions/toggle_auto_medic"
+msgid "Medic revive"
+msgstr "Reanimación automática"
+
+msgctxt "options/keys/actions/toggle_auto_medic#desc"
+msgid "Toggle on/off the automatic revival of friendly soldiers close to the medic"
+msgstr "Activa o desactiva la reanimación automática de soldados amigos cerca del médico"
+
+msgctxt "options/keys/actions/auto_medic_place_flag"
+msgid "Medic revive location"
+msgstr "Localización de la reanimación automática"
+
+msgctxt "options/keys/actions/auto_medic_place_flag#desc"
+msgid "Place a custom boundary for the medic to revive friendly soldiers in"
+msgstr "Coloca un perímetro personalizado en donde los soldados pueden ser revividos"
+
+msgctxt "options/keys/actions/suppression_fire"
+msgid "Suppression Fire"
+msgstr "Fuego de supresión"
+
+msgctxt "options/keys/actions/suppression_fire#desc"
+msgid "Unleash intense firepower at the overall vicinity of a designated target or location for 60 seconds"
+msgstr "Desata fuego intenso en la zona alrededor de un objetivo o ubicación designada durante 60 segundos"
+
+msgctxt "options/keys/actions/mine_ap"
+msgid "Anti-personal mine"
+msgstr "Mina antipersonal"
+
+msgctxt "options/keys/actions/mine_ap#desc"
+msgid "Place anti-personal mine"
+msgstr "Coloca una mina antipersona"
+
+msgctxt "options/keys/actions/mine_at"
+msgid "Anti-tank mine"
+msgstr "Mina antitanque"
+
+msgctxt "options/keys/actions/mine_at#desc"
+msgid "Place anti-tank mine"
+msgstr "Coloca una mina antitanque"
+
+msgctxt "options/keys/actions/mine_detection"
+msgid "Mine Detection"
+msgstr "Detección de minas"
+
+msgctxt "options/keys/actions/mine_detection#desc"
+msgid "Use minesweeper to detect enemy mines"
+msgstr "Usa un detector de minas para detectar minas enemigas"
+
+msgctxt "options/keys/actions/put_dynamite"
+msgid "Plant explosives"
+msgstr "Colocar explosivos"
+
+msgctxt "options/keys/actions/put_dynamite#desc"
+msgid "Plant explosives at specific a location"
+msgstr "Coloca explosivos en una ubicación específica"
+
+msgctxt "options/keys/actions/sandbag_vehicle"
+msgid "Vehicle sandbag"
+msgstr "Sacos de arena para vehículos"
+
+msgctxt "options/keys/actions/sandbag_vehicle#desc"
+msgid "Build sandbag emplacement around vehicle"
+msgstr "Construye una posición con sacos de arena alrededor del vehículo"
+
+msgctxt "options/keys/actions/engine_toggle"
+msgid "Toggle engine"
+msgstr "Encender/apagar motor"
+
+msgctxt "options/keys/actions/engine_toggle#desc"
+msgid "Toggle selected vehicle engine on and off"
+msgstr "Enciende o apaga el motor del vehículo seleccionado"
+
+msgctxt "options/keys/actions/foxhole"
+msgid "Small foxhole"
+msgstr "Zanja pequeña"
+
+msgctxt "options/keys/actions/foxhole#desc"
+msgid "Build a small foxhole"
+msgstr "Construye una zanja pequeña"
+
+msgctxt "options/keys/actions/foxhole_big"
+msgid "Large foxhole"
+msgstr "Zanja grande"
+
+msgctxt "options/keys/actions/foxhole_big#desc"
+msgid "Build a large foxhole"
+msgstr "Construye una zanja grande"
+
+msgctxt "options/keys/actions/mortar_pit"
+msgid "Mortar trench"
+msgstr "Trinchera para mortero"
+
+msgctxt "options/keys/actions/mortar_pit#desc"
+msgid "Build a mortar trench"
+msgstr "Construye una trinchera para mortero"
+
+msgctxt "options/keys/actions/tank_cover"
+msgid "Tank trench"
+msgstr "Trinchera para tanques"
+
+msgctxt "options/keys/actions/tank_cover#desc"
+msgid "Build a tank trench"
+msgstr "Construye una trinchera para tanques"
+
+msgctxt "options/keys/actions/fin_bunker"
+msgid "Concrete bunker"
+msgstr "Búnker de hormigón"
+
+msgctxt "options/keys/actions/fin_bunker#desc"
+msgid "Place concrete bunker"
+msgstr "Coloca un búnker de hormigón"
+
+msgctxt "options/keys/actions/fin_coastal_gun"
+msgid "Coastal gun emplacement"
+msgstr "Emplazamiento costero de artillería"
+
+msgctxt "options/keys/actions/fin_coastal_gun#desc"
+msgid "Place coastal gun emplacement"
+msgstr "Coloca un emplazamiento costero de artillería"
+
+msgctxt "options/keys/actions/medic_rally"
+msgid "Medical tent"
+msgstr "Tienda de campaña médica"
+
+msgctxt "options/keys/actions/medic_rally#desc"
+msgid "Place a medic tent that resupplies healing equipment."
+msgstr "Coloca una tienda de canmmpaña médica que repone el equipo para curar y revivir"
+
+msgctxt "options/keys/actions/barricade"
+msgid "Big barricade"
+msgstr "Barricada grande"
+
+msgctxt "options/keys/actions/barricade#desc"
+msgid "Place big barricade"
+msgstr "Coloca una barricada grande"
+
+msgctxt "options/keys/actions/barricade_sq"
+msgid "Small barricade"
+msgstr "Barricada pequeña"
+
+msgctxt "options/keys/actions/barricade_sq#desc"
+msgid "Place small barricade"
+msgstr "Coloca una barricada pequeña"
+
+msgctxt "options/keys/actions/hedgehog"
+msgid "Anti-tank barrier"
+msgstr "Barrera antitanque"
+
+msgctxt "options/keys/actions/hedgehog#desc"
+msgid "Place anti-tank barrier"
+msgstr "Coloca una barrera antitanque"
+
+msgctxt "options/keys/actions/barbwire"
+msgid "Barbed wire"
+msgstr "Alambre de espinas"
+
+msgctxt "options/keys/actions/barbwire#desc"
+msgid "Place barbed wire"
+msgstr "Coloca alambre de espinas"
+
+msgctxt "options/keys/actions/collect"
+msgid "Take"
+msgstr "Recoger"
+
+msgctxt "options/keys/actions/collect#desc"
+msgid "Click on an object to order the soldier to pick it up"
+msgstr "Pincha en un objeto y ordena a un soldado que lo recoja"
+
+msgctxt "options/game/disable_mouse_actor_hints"
+msgid "Disable Mouse Cursor Tips"
+msgstr "Desactivar sugerencias del cursor"
+
+msgctxt "options/game/disable_mouse_actor_hints#desc"
+msgid "Disables tips on mouse cursor for units: Name, Main gun, Armor thickness"
+msgstr "Desactiva las sugerencias en el cursor del ratón para las unidades: Nombre, armamento principal, grosor del blindaje"
+
+msgctxt "options/keys/actions/vehicle_toggle_reverse"
+msgid "Toggle Reverse mode"
+msgstr "Alternar marcha atrás"
+
+msgctxt "options/keys/actions/vehicle_toggle_reverse#desc"
+msgid "Toggle vehicle to move in reverse only mode or automatically choose to move in forward or reverse gears"
+msgstr "Poner el vehículo en modo solo marcha atrás o permitir que decida automáticamente si moverse hacia adelante o hacia atrás."
+
+msgctxt "options/keys/control_manual/vault"
+msgid "Vault"
+msgstr "Saltar obstáculos"
+
+msgctxt "options/keys/control_manual/vault#desc"
+msgid "Climb over vault-able objects while in third person control of infantry."
+msgstr "Trepa o salta obstáculos mientras controlas a la infantería en tercera persona."
+
+msgctxt "entity_info/weapon_primary_range"
+msgid "Range (current ammo): %g m"
+msgstr "Alcance (munición actual): %g m"
+
+msgctxt "entity_info/weapon_secondary_range"
+msgid "Range: %g m"
+msgstr "Alcance: %g m"
+
+msgctxt "entity_info/human_weapon_primary_range"
+msgid "Range: %g m"
+msgstr "Alcance: %g m"
+
+msgctxt "actionbar/mortar_pit"
+msgid "Place mortar trench"
+msgstr "Cavar trinchera de mortero"
+
+msgctxt "actionbar/mortar_pit/usage"
+msgid "After clicking this button, click and drag on the map to define the position for building a mortar trench."
+msgstr "Haz click en el botón y seguidamente haz click y mantén pulsado escoger la ubicación y orientación la trinchera a cavar."
+
+msgctxt "actionbar/mortar_pit/action"
+msgid "Place mortar trench"
+msgstr "Cavar trinchera de mortero"
+
+msgctxt "actionbar/auto_medic/enabled"
+msgid "Automatic Revive"
+msgstr "Reanimación automática"
+
+msgctxt "actionbar/auto_medic/enabled/action"
+msgid "Auto-revive DISABLED"
+msgstr "Reanimación automática DESACTIVADA"
+
+msgctxt "actionbar/auto_medic/enabled/usage"
+msgid "Click this button to toggle automatic revive of nearby soldiers"
+msgstr "Haz clic aquí para activar o desactivar la reanimación automática de soldados cercanos"
+
+msgctxt "actionbar/auto_medic/disabled"
+msgid "Automatic Revive"
+msgstr "Reanimación automática"
+
+msgctxt "actionbar/auto_medic/disabled/action"
+msgid "Auto-revive ENABLED"
+msgstr "Reanimación automática ACTIVADA"
+
+msgctxt "actionbar/auto_medic/disabled/usage"
+msgid "Click this button to toggle automatic revive of nearby soldiers"
+msgstr "Haz clic aquí para activar o desactivar la reanimación automática de soldados cercanos"
+
+msgctxt "actionbar/auto_medic_place_flag"
+msgid "Place auto-revive location"
+msgstr "Especificar localización de reanimación automática"
+
+msgctxt "actionbar/auto_medic_place_flag/usage"
+msgid "After clicking this button, click and drag on the ground to scale a custom boundary for the medic to auto-revive soldiers."
+msgstr "Después de hacer clic en la opción, haz clic y arrastra el ratón en el terreno para ajustar la zona personalizada en la que el médico realizará la reanimación automática"
+
+msgctxt "actionbar/burn"
+msgid "Start Fire"
+msgstr "Hacer una hoguera"
+
+msgctxt "actionbar/burn/usage"
+msgid "Click on the button, then choose a place to start a fire."
+msgstr "Haz click en el botón, y luego haz click en el lugar de la hoguera"
+
+msgctxt "actionbar/squad/call_ally"
+msgid "Recruit ally soldier"
+msgstr "Reclutar un soldado a tus filas"
+
+msgctxt "actionbar/reverse_state/forced"
+msgid "Reverse Mode"
+msgstr "Marcha atrás"
+
+msgctxt "actionbar/reverse_state/forced/action"
+msgid "Reverse Automatic"
+msgstr "Marcha atrás automática"
+
+msgctxt "actionbar/reverse_state/forced/usage"
+msgid "Vehicle will automatically choose to move in forward or reverse gears"
+msgstr "El vehículo usará la marcha hacia delante o marcha atrás automáticamente"
+
+msgctxt "actionbar/reverse_state/auto"
+msgid "Reverse Mode"
+msgstr "Modo marcha atrás"
+
+msgctxt "actionbar/reverse_state/auto/action"
+msgid "Reverse Only"
+msgstr "Solo marcha atrás"
+
+msgctxt "actionbar/reverse_state/auto/usage"
+msgid "Vehicle will only move in reverse"
+msgstr "El vehículo solo se moverá marcha atrás"
+
+msgctxt "mp/lobby/setup/settings.manualControlMode#/any_mode"
+msgid "Classic and Third Person (Interchangable)"
+msgstr "Clásico y en tercera persona (intercambiable)"
+
+msgctxt "mp/army/tutorial"
+msgid "Tutorial"
+msgstr "TUTORIALES"
+
+msgctxt "mp/presets/spec/cp_60"
+msgid "60 CP"
+msgstr "60 PC"
+
+msgctxt "mp/gs/copy_message"
+msgid "Copy text"
+msgstr "Copiar texto"
+
+msgctxt "mp/unit_info/gun/explosive"
+msgid "%1%<x(275)>-<x(325)>-<x(375)>-<x(425)>(%2%m)"
+msgstr "%1%<x(275)>-<x(325)>-<x(375)>-<x(425)>(%2%m)"
+
+msgctxt "mp/scene/hint_armor_thickness"
+msgid "Armor: %.1f mm"
+msgstr "Blindaje: %.1f (mm)"
+
+msgctxt "mp/chat2/goh"
+msgid "MAIN LOBBY"
+msgstr "SALA COMÚN"
+
+msgctxt "mp/lobby/setup/settings.manualControlMode#/tpc_mode"
+msgid "Third Person"
+msgstr "Tercera persona"
+
+msgctxt "mp/lobby/setup/settings.manualControlMode#/dc_mode"
+msgid "Classic Top-down"
+msgstr "Clásico jerárquico"
+
+msgctxt "mp/lobby/setup/settings.manualControlMode#/rts_mode"
+msgid "No Direct Control"
+msgstr "Modo RTS"
+
+msgctxt "mp/lobby/setup/settings.assignReinforcementsToPlayer"
+msgid "Buyer gets units"
+msgstr "Refuerzos individuales"
+
+msgctxt "mp/lobby/setup/settings.assignReinforcementsToPlayer#hint"
+msgid "If on, enables reinforcements to go to the player who buys the unit.\nIf off, reinforcements are distributed evenly to all players regardless of who buys the unit."
+msgstr "Con la opción activada, el jugador que pida unidades de refuerzos se las queda.\nCon la opción desactivada, los refuerzos se reparten entre todos los jugadores, indistintivamente de quien los haya solicitado."
+
+msgctxt "mp/scene/unit_spawn/skip_preparation_ger"
+msgid "Skip preparation phase"
+msgstr "Omitir fase de preparación"
+
+msgctxt "mp/scene/unit_spawn/skip_preparation_rus"
+msgid "Skip preparation phase"
+msgstr "Omitir fase de preparación"
+
+msgctxt "mp/scene/unit_spawn/skip_preparation_fin"
+msgid "Skip preparation phase"
+msgstr "Omitir fase de preparación"
+
+msgctxt "mp/scene/unit_spawn/skip_preparation_usa"
+msgid "Skip preparation phase"
+msgstr "Omitir fase de preparación"
+
+msgctxt "mp/scene/unit_spawn/skip_preparation_eng"
+msgid "Skip preparation phase"
+msgstr "Omitir fase de preparación"
+
+msgctxt "mp/scene/unit_spawn/move_spawn_ger"
+msgid "Move Deployment Point"
+msgstr "Mover punto de despliegue"
+
+msgctxt "mp/scene/unit_spawn/move_spawn_rus"
+msgid "Move Deployment Point"
+msgstr "Mover punto de despliegue"
+
+msgctxt "mp/scene/unit_spawn/move_spawn_fin"
+msgid "Move Deployment Point"
+msgstr "Mover punto de despliegue"
+
+msgctxt "mp/scene/unit_spawn/move_spawn_usa"
+msgid "Move Deployment Point"
+msgstr "Mover punto de despliegue"
+
+msgctxt "mp/scene/unit_spawn/move_spawn_eng"
+msgid "Move Deployment Point"
+msgstr "Mover punto de despliegue"
+
+msgctxt "mp/army/usa2"
+msgid "USA"
+msgstr "EE.UU. (Airborne)"
+
+msgctxt "mission/multi/1v1_balzerweg/name"
+msgid "Balzerweg swamp"
+msgstr "Pantano de Balzerweg"
+
+msgctxt "mission/multi/3v3_voronezh/name"
+msgid "Voronezh"
+msgstr "Voronezh"
+
+msgctxt "mission/multi/0_frontlines/1v1_barbarossa/name"
+msgid "Operation Barbarossa"
+msgstr "Operación Barbarroja"
+
+msgctxt "mission/multi/0_frontlines/2v2_stalingrad_factory/name"
+msgid "Stalingrad Factory"
+msgstr "Fábrica de Stalingrado"
+
+msgctxt "mission/multi/0_frontlines/3v3_crimea/name"
+msgid "Crimea"
+msgstr "Crimea"
+
+msgctxt "mission/multi/0_frontlines/4v4_kursk/name"
+msgid "Kursk"
+msgstr "Kursk"
+
+msgctxt "mission/multi/0_frontlines/1v1_karjala/name"
+msgid "Karjala <c(7e5be4)>[Talvisota]"
+msgstr "Carelia <c(7e5be4)>[Talvisota]"
+
+msgctxt "mission/multi/0_frontlines/2v2_tali_ihantala/name"
+msgid "Tali-Ihantala <c(7e5be4)>[Talvisota]"
+msgstr "Tali-Ihantala <c(7e5be4)>[Talvisota]"
+
+msgctxt "mission/multi/0_frontlines/3v3_volga/name"
+msgid "Volga <c(7e5be4)>[Talvisota]"
+msgstr "Volga <c(7e5be4)>[Talvisota]"
+
+msgctxt "mission/multi/0_frontlines/4v4_mannerheim/name"
+msgid "Mannerheim Line <c(7e5be4)>[Talvisota]"
+msgstr "Línea Mannerheim <c(7e5be4)>[Talvisota]"
+
+msgctxt "mission/multi/minefield_alert1"
+msgid "Bloody hell! I see a minefield sign!"
+msgstr "¡Maldición! ¡Un cartel de campo de minas!"
+
+msgctxt "mission/multi/minefield_alert2"
+msgid "Careful, there are mines nearby!"
+msgstr "¡Cuidado! Hay minas cerca..."
+
+msgctxt "mission/multi/minefield_alert3"
+msgid "Damn! Enemy planted mines around here! Watch out!"
+msgstr "Maldita sea, el enemigo ha puesto minas ¡Tened cuidado!"
+
+msgctxt "mission/multi/display_defense_rus"
+msgid "Intelligence reports confirm the enemy is arriving soon from the areas indicated on the map"
+msgstr "Los informes de inteligencia confirman que el enemigo llegará pronto desde las zonas indicadas en el mapa."
+
+msgctxt "mission/multi/display_defense_ger"
+msgid "Intelligence reports confirm the enemy is arriving soon from the areas indicated on the map"
+msgstr "Los informes de inteligencia confirman que el enemigo llegará pronto desde las zonas indicadas en el mapa."
+
+msgctxt "mission/multi/display_defense_fin"
+msgid "Intelligence reports confirm the enemy is arriving soon from the areas indicated on the map"
+msgstr "Los informes de inteligencia confirman que el enemigo llegará pronto desde las zonas indicadas en el mapa."
+
+msgctxt "mission/multi/display_defense_usa"
+msgid "Intelligence reports confirm the enemy is arriving soon from the areas indicated on the map"
+msgstr "Los informes de inteligencia confirman que el enemigo llegará pronto desde las zonas indicadas en el mapa."
+
+msgctxt "mission/multi/display_defense_eng"
+msgid "Intelligence reports confirm the enemy is arriving soon from the areas indicated on the map"
+msgstr "Los informes de inteligencia confirman que el enemigo llegará pronto desde las zonas indicadas en el mapa."
+
+msgctxt "mission/multi/enemy_retreat"
+msgid "They are retreating! We’ve held the line! Good work!"
+msgstr ""
+
+msgctxt "mission/multi/enemy_retreat2"
+msgid "We have won! They're running away!"
+msgstr "¡Les hemos vencido! ¡Están huyendo!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/00"
+msgid "Looks like Baker Company landed too close to the machine guns on the cliffs. Destroy the MGs so that they can begin their assault!"
+msgstr "Parece que la Compañía Baker desembarcó demasiado cerca de las ametralladoras de los acantilados. ¡Destruye las ametralladoras para que puedan iniciar el asalto!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/01"
+msgid "Good work, men! Machine guns are down. Baker Company will conduct their assault now!"
+msgstr "¡Buen trabajo, muchachos! Las ametralladoras han caído. ¡La Compañía Baker comenzará ahora su asalto!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/02"
+msgid "That Flak gun won't be bothering us anymore!"
+msgstr "¡Esa flak ya no nos molestará!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/03"
+msgid "They are falling back! The Cliffs are now in our control!"
+msgstr "¡Están retrocediendo! ¡Los acantilados están ahora bajo nuestro control!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/04"
+msgid "Baker Company is getting hammered over there! They won't last much longer without some help. We need to knock out those Kraut Mortars and AA Guns."
+msgstr "¡Están machacando a la Compañía Baker! No aguantarán mucho más sin ayuda. Tenemos que tumbar esos morteros y cañones AA alemanes."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/05"
+msgid "B Company is getting chewed up! Support them from the flank!"
+msgstr "¡La Compañía B está siendo destrozada! ¡Apóyalos desde el flanco!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/06"
+msgid "All guns have been destroyed! Excellent work, men!"
+msgstr "¡Todos los cañones han sido destruidos! ¡Excelente trabajo, hombres!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/07"
+msgid "Well done. This kraut Gun will definitely come in handy."
+msgstr "Bien hecho. Este emplazamiento boche será muy útil."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/08"
+msgid "We're expecting a Jerry counter-attack any moment now. Dig in and use whatever you can to hold the line."
+msgstr "Esperamos un contraataque de los alemanes en cualquier momento. Atrinchérate y utiliza todo lo que puedas para mantener la línea."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/09"
+msgid "Move your asses, get off the beach! Go!"
+msgstr "Moved el culo. ¡Salid de la playa! ¡Vamos!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/10"
+msgid "You're easy targets for those Kraut MGs! Get away from the cliff! Move, move!"
+msgstr "Sois un blanco fácil para las ametralladoras alemanas ¡Aléjate del acantilado! ¡Moveos, moveos!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/11"
+msgid "Take down these mortars before they slaughter us!"
+msgstr "¡Tumbad esos morteros antes de que nos masacren!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/12"
+msgid "We can't hold them here any longer. Everyone, fall back to the trench lines! Grab what you can and fall back!"
+msgstr "No podemos retenerlos aquí más tiempo. ¡Que todo el mundo retroceda a las líneas de trincheras! ¡Tomad lo que podáis y retroceded!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/13"
+msgid "Damn, they got too many vehicles, we can't hold them on the open ground! Fall back to the rear trenches!"
+msgstr "¡Maldita sea, tienen demasiados vehículos, no podemos contenerlos en campo abierto! ¡Replegaos a las trincheras de retaguardia!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/14"
+msgid "Jerry is pushing our line! Hold your ground!"
+msgstr "¡Los boches están presionando nuestra línea! ¡Mantened las posiciones!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/15"
+msgid "Hey hot-shot, leave some glory for the rest of us."
+msgstr "Oye genio, deja algo de gloria para los demás."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/16"
+msgid "We don't know what the enemy will throw at us, be prepared for anything. Set up defensive positions overlooking any choke points."
+msgstr "No sabemos con qué nos atacará el enemigo, prepárate para cualquier cosa. Establece posiciones defensivas aprovechando el terreno."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/17"
+msgid "More Kraut tanks! We don't have very many rockets for the bazookas, so make every shot count!"
+msgstr "¡Más tanques alemanes! No tenemos muchos cohetes para los bazookas, ¡así que haz que cada disparo cuente!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/18"
+msgid "Kraut Mortars! Get to cover, incoming!"
+msgstr "¡Morteros alemanes! ¡Poneos a cubierto!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/19"
+msgid "Looks like Jerry has brought up mobile Flak guns! Everyone, get to cover!"
+msgstr "¡Parece que los alemanes han traído cañones Flak móviles! ¡Todos a cubierto!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/20"
+msgid "Hold tight, men! We can't let 'em get this ground! The reinforcements are on the way!"
+msgstr "¡Aguantad, muchachos! ¡No podemos dejar que capturen esta zona! ¡Los refuerzos están en camino!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/21"
+msgid "That's it, there's nowhere else to go, we'll make our last stand here!"
+msgstr "Esta es nuestra última línea, no tenemos a donde ir. ¡De aquí no nos moverán!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/22"
+msgid "Well look who decided to show up. Cavalry's finally here. Well done boys, I'm proud of each and every one of you. Rangers lead the way!"
+msgstr "Pues mira quién ha decidido aparecer. Por fin ha llegado la caballería. Bien hecho chicos, estoy orgulloso de todos y cada uno de vosotros. ¡Los Rangers van en cabeza!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/23"
+msgid "Dog Company will begin their assault once you're ready. Just give the word."
+msgstr "La Compañía Dog comenzará su asalto cuando estés preparado. Sólo tienes que dar la orden."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/24"
+msgid "Lieutenant, over there! Looks like there are some Paratroopers pinned down at the workshop. They're a ways away from their drop-zones, we need to help those boys out!"
+msgstr "¡Allí, Teniente! Parece que hay algunos paracaidistas inmovilizados en ese taller. Están lejos de sus zonas de lanzamiento, ¡tenemos que ayudarles!"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/gameover_units_dead"
+msgid "You lost all your units."
+msgstr "Has perdido todas las unidades."
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/mission_fallback_beach"
+msgid "Fallback to the positions on the beach"
+msgstr "Regresa a las posiciones en la playa"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/mission_mguns"
+msgid "Eliminate the machine gunners on the cliff"
+msgstr "Elimina a los ametralladores del acantilado"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/reinf_ally_assault"
+msgid "Order allied units to attack"
+msgstr "Ordena a las unidades aliadas que ataquen"
+
+msgctxt "mission/single/04-usa/1944_06_pointe_du_hoc/v2/opt01_101st"
+msgid "Rescue two stranded 101st airborne men"
+msgstr "Rescata a los dos paracaidistas 101 aerotransportada"
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/hint_allied_ai"
+msgid "In this mission, you will be assisted by an allied infantry of 3rd armored division. On the reinforcements tab you can give an order to assault one of the available enemy positions."
+msgstr "En esta misión, contarás con la ayuda de la infantería aliada de la 3ª división acorazada. En la pestaña de refuerzos, puedes dar la orden de asaltar una de las posiciones enemigas disponibles."
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/mission_opt_aa"
+msgid "Neutralize German air defense to unlock air support"
+msgstr "Neutraliza la defensa aérea alemana para desbloquear el apoyo aéreo"
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/order_911"
+msgid "<c(B29557)>Assault order:</c> Hill 91-1"
+msgstr "<c(B29557)>Orden de asalto:</c> Colina 91-1"
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/order_912"
+msgid "<c(B29557)>Assault order:</c> Hill 91-2"
+msgstr "<c(B29557)>Orden de asalto:</c> Colina 91-2"
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/order_fusbat275"
+msgid "<c(B29557)>Assault order:</c> Fus Bat 275 Pos."
+msgstr "<c(B29557)>Orden de asalto:</c> Fus Bat 275 Pos."
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/order_pzrgt902"
+msgid "<c(B29557)>Assault order:</c> Pz Gen Rgt 902 Pos."
+msgstr "<c(B29557)>Orden de asalto:</c> Pz Gen Rgt 902 Pos."
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/order_rgt984"
+msgid "<c(B29557)>Assault order:</c> Gren Rgt 984 Pos."
+msgstr "<c(B29557)>Orden de asalto:</c> Gren Rgt 984 Pos."
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/support_air"
+msgid "Call-in air support"
+msgstr "Pedir apoyo aéreo"
+
+msgctxt "mission/single/04-usa/1944_07_hedgerow_hell/v2/reinf/support_barrage"
+msgid "Call-in artillery barrage 155mm"
+msgstr "Pedir ráfaga de artillería de 155 mm"
+
+msgctxt "mission/single/04-usa/1944_07_skirmish_operation_cobra/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/04-usa/1944_07_skirmish_operation_cobra/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/04-usa/1944_08_skirmish_falaise_pocket/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/04-usa/1944_08_skirmish_falaise_pocket/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/1944_10_skirmish_hurtgen_forest/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/1944_10_skirmish_hurtgen_forest/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/04-usa/1944_12_skirmish_bulge/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/04-usa/1944_12_skirmish_bulge/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/03-fin_skirmish/1940_02-fin_honkaniemi/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/03-fin_skirmish/1940_02-fin_honkaniemi/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/03-fin_skirmish/1941_07-fin_petrozavodsk/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/03-fin_skirmish/1941_07-fin_petrozavodsk/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/01-rus_skirmish/1941_07-rus_smolensk/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/01-rus_skirmish/1941_07-rus_smolensk/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/03-fin_skirmish/1941_08-fin_polar_fox_alakurtti/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/03-fin_skirmish/1941_08-fin_polar_fox_alakurtti/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/02-ger_skirmish/1941_11-ger_moscow/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/02-ger_skirmish/1941_11-ger_moscow/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/01-rus_skirmish/1942_10-rus_stalingrad_volga/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/01-rus_skirmish/1942_10-rus_stalingrad_volga/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/02-ger_skirmish/1942_11-ger_mamayev_kurgan/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/02-ger_skirmish/1942_11-ger_mamayev_kurgan/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/02-ger_skirmish/1943_02-ger_kharkov/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/02-ger_skirmish/1943_02-ger_kharkov/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/03-fin_skirmish/1944_07-fin_ilomantsi/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/03-fin_skirmish/1944_07-fin_ilomantsi/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/01-rus_skirmish/1944_07-rus_op_bagration/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/01-rus_skirmish/1944_07-rus_op_bagration/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/02-ger_skirmish/1945-04-ger_berlin/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/02-ger_skirmish/1945-04-ger_berlin/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/01-rus_skirmish/1945_04-rus_seelow_heights/mission_buys_stay_flag"
+msgid "Reinforcement Menu:"
+msgstr "Menú de refuerzos:"
+
+msgctxt "mission/single/01-rus_skirmish/1945_04-rus_seelow_heights/buys_on_after_flag"
+msgid "Units unlock permanently"
+msgstr "Desbloqueo de unidades permanente"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/76mm_rk27_39"
+msgid "76 RK/27-39"
+msgstr "76 RK/27-39"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/76mm_lk13"
+msgid "76 LK/13"
+msgstr "76 LK/13"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/maxim_m32_33"
+msgid "Maxim M/32-33"
+msgstr "Maxim M/32-33"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/114mm_h18_how_early"
+msgid "114 H/18"
+msgstr "114 H/18"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/114mm_h18_how_late"
+msgid "114 H/18"
+msgstr "114 H/18"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/25mm_pstk37"
+msgid "25 PstK/37"
+msgstr "25 PstK/37"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/mg08_fin"
+msgid "Maxim MG 08"
+msgstr "Maxim MG 08"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/volvo_127d_itk40"
+msgid "Volvo LV 127D (20 ItK/40)"
+msgstr "Volvo LV 127D (20 ItK/40)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/300mm_krh42"
+msgid "300 Krh/42"
+msgstr "300 Krh/42"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/155mm_k17"
+msgid "155 K/17"
+msgstr "155 K/17"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/210mm_h17"
+msgid "210 H/17"
+msgstr "210 H/17"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/76mm_itk31"
+msgid "76 ItK/31"
+msgstr "76 ItK/31"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/76mm_itk31tow"
+msgid "76 ItK/31(towed)"
+msgstr "76 ItK/31(remolcado)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/76mm_k02_late"
+msgid "76 K/02 (Late)"
+msgstr "76 K/02 (Prod. tardía)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/45mm_pstk32_mid"
+msgid "45 PstK/32 (Mid)"
+msgstr "45 PstK/32 (Prod. media)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/ba10m_fin"
+msgid "BAF C"
+msgstr "BAF C"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/t26_33_fin_mid"
+msgid "T-26B (Mid)"
+msgstr "T-26B (Prod. media)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/t26e_mid"
+msgid "T-26E (Mid)"
+msgstr "T-26E (Prod. media)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/t28e_fin_late"
+msgid "T-28E (Late)"
+msgstr "T-28E (Prod. tardía)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/t3476_41_fin_late"
+msgid "T-34B (Late)"
+msgstr "T-34B (Prod. tardía)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/kv1_40e_fin_late"
+msgid "KV-1B (Late)"
+msgstr "KV-1B (Prod. tardía)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/kv1_42_fin_late"
+msgid "KV-1A (Late)"
+msgstr "KV-1A (Prod. tardía)"
+
+msgctxt "mission/single/0x-skirmish/menu_fin/stug3g_fin_early"
+msgid "Stu 40 G"
+msgstr "Stu 40 G"
+
+msgctxt "mission/multi/2v2_mortain/name"
+msgid "Mortain <c(7e5be4)>[Liberation]"
+msgstr "Mortain <c(7e5be4)>[Liberation]"
+
+msgctxt "mission/multi/4v4_fields/name"
+msgid "Fields <c(7e5be4)>[Liberation]"
+msgstr "Fields <c(7e5be4)>[Liberation]"
+
+msgctxt "mission/multi/0_frontlines/1v1_cobra/name"
+msgid "Operation Cobra <c(7e5be4)>[Liberation]"
+msgstr "Operación Cobra <c(7e5be4)>[Liberation]"
+
+msgctxt "mission/multi/0_frontlines/2v2_bastogne/name"
+msgid "Bastogne <c(7e5be4)>[Liberation]"
+msgstr "Bastoña <c(7e5be4)>[Liberation]"
+
+msgctxt "mission/multi/0_frontlines/3v3_normandy/name"
+msgid "Normandy <c(7e5be4)>[Liberation]"
+msgstr "Normandía <c(7e5be4)>[Liberation]"
+
+msgctxt "mission/multi/0_frontlines/4v4_siegfried/name"
+msgid "Siegfried Line <c(7e5be4)>[Liberation]"
+msgstr "Línea Sigfrido <c(7e5be4)>[Liberation]"
+
