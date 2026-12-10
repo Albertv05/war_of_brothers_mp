@@ -1,0 +1,19 @@
+{from "pattern mgun"
+	{desc "Browning M1917"}
+	{filling "mgun_rus" 250}
+	{entity "browningm1917a1"}
+	{inventory {size 7 2}}
+	{fireSound "smallarms/s3/d1/USA/M1919A4/Head/"}
+	{fireSoundclose "smallarms/s3/d1/USA/M1919A4/Head/"}
+	{reloadSound "dt"}
+	{calibre 7.62}
+	{mass 27.2}
+
+	("fire rate" rpm(600))
+	("velocity" mps(740))
+
+	("reload_belt")
+
+	("burst_stand")
+	("spreading_mounted_low")
+}

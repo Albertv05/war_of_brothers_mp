@@ -35,6 +35,18 @@ Mod complementario para **Call to Arms – Gates of Hell** que añade multijugad
   pintura nacional del mod original (`t26_33#nat2`): franja rojigualda en la torre y aspa blanca
   en el techo, como el BT-5 capturado. Textura regenerada con 12 mipmaps. Mismo blindaje, armas,
   tripulación y coste.
+- **Hotchkiss y otras ametralladoras sin sonido al disparar:**
+  - **Causa:** el juego base movió los sonidos de ametralladora a subcarpetas `Head/` y `Tail/`,
+    y quitó `Shared/Maxim_gun`. El mod original seguía apuntando a las carpetas antiguas, así
+    que el arma disparaba sin sonido.
+  - **Arreglo:** el mod MP trae su propia copia de las armas afectadas (`resource/set/stuff/`),
+    con solo la ruta del sonido cambiada; tapa a la del original sin modificarlo:
+    - añadido `Head/`: Hotchkiss M1909 y M1922, Lewis, Chauchat, BAR, MG 08/15, MG 08/18,
+      Erma MP35, MP 18 y C96 carabina;
+    - antes `Maxim_gun`: MG 08 y MG 18 → MG 08 del juego; Vickers → Vickers; Schwarzlose →
+      Maxim; Browning M1917 → Browning M1919;
+    - erratas: Astra 400 y C96 (`PO8` → `P08`) y fusil T-Gewehr (`3p/PTR` → `d1/PTR`).
+  - 19 armas en total; una comprobación automática confirma que todas las rutas existen.
 - **Iconos con la esquina extranjera** (hoz y martillo o esvástica) en unidades que ya estaban:
   - República → tricolor: Maxim, Schwarzlose, GAZ-AA con Maxim cuádruple, cañón de 107 mm,
     BT-5 y T-26 de 1931.

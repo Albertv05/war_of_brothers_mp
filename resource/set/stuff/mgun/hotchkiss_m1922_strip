@@ -1,0 +1,19 @@
+{from "pattern mgun"
+	{desc "Hotchkiss M1922"}
+	{tag "mgun_light"}
+	{filling "mgun_rus" 20}
+	{entity "hotchkiss_m1922_strip"}
+	{fireSound "smallarms/s3/d1/Shared/MAC1931/Head/"}
+	{fireSoundclose "smallarms/s3/3p/Shared/MAC1931/"}
+	{reloadSound "mg34"}
+	{calibre 8}
+	{mass 9.3}
+
+	("fire rate" rpm(240))
+	("velocity" mps(744))
+
+	("burst_short")
+	("spreading_mounted_low")
+	("reload time" seconds(10))
+}
+

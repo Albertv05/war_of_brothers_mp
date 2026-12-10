@@ -1,0 +1,17 @@
+{from "pattern mgun"
+	{tag "mgun_light"}
+	{filling "mgun_rus" 20}
+	{entity "chauchat1"}
+	{fireSound "smallarms/s3/d1/Shared/MAC1931/Head/"}
+	{fireSoundclose "smallarms/s3/3p/Shared/MAC1931/"}
+	{reloadSound "mg34"}
+	{calibre 8}
+	{mass 9.3}
+
+	("fire rate" rpm(240))
+	("velocity" mps(630))
+
+	("burst_short")
+	("spreading_mounted_low")
+	("reload time" seconds(4))
+}
