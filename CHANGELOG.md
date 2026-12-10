@@ -21,10 +21,25 @@ Mod complementario para **Call to Arms – Gates of Hell** que añade multijugad
   - **Camión de munición GAZ-AA** (`gaz_aaa_supply`): la República no tenía camión de
     suministro y el Bando Nacional sí (`blitz3_art_ammo`).
 - Las cinco están en la IA de su bando y tienen nombre en inglés y español.
-- **Iconos:** son los del juego base, con la cruz alemana o la hoz y el martillo cambiados
-  por la bandera del bando (rojigualda o tricolor), también en el estado desactivado.
+- **Iconos:**
+  - leFH 18 y GrW 34: iconos del mod *Spanish Civil War* (`lefh18early` y `sgrw_34`), con la
+    esquina de la esvástica cambiada por la rojigualda.
+  - MG 34, obús de 122 mm y camión GAZ-AA: el SCW no tiene icono para ellos, así que llevan el
+    del juego base con la cruz alemana o la hoz y el martillo cambiados por la bandera del bando.
 - Costes y tiempos ajustados a la escala del mod: obuses 550, mortero 300, MG 34 110 y
   camión de munición 100, como el Opel nacional.
+
+### Corregido
+- **T-26 del Bando Nacional sin distintivos** (llevaba la pintura por defecto, con estrellas rojas):
+  ahora es un modelo aparte (`entity/wob_mp/tank_light/t26_33_nat/`, clave `t26_33_nat`) con la
+  pintura nacional del mod original (`t26_33#nat2`): franja rojigualda en la torre y aspa blanca
+  en el techo, como el BT-5 capturado. Textura regenerada con 12 mipmaps. Mismo blindaje, armas,
+  tripulación y coste.
+- **Iconos con la esquina extranjera** (hoz y martillo o esvástica) en unidades que ya estaban:
+  - República → tricolor: Maxim, Schwarzlose, GAZ-AA con Maxim cuádruple, cañón de 107 mm,
+    BT-5 y T-26 de 1931.
+  - Bando Nacional → rojigualda: Flak 18 de 88 mm.
+  - La esquina se copia de otro icono del mod del mismo bando, en los 4 estados y los 2 tamaños.
 
 ### Descartado
 - **Maxim en afuste alto** (`maxim_stand`): en el juego base es una posición fija que no se

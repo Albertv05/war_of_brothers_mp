@@ -18,7 +18,7 @@ Purchases["1918.ger"] = {
 			{priority = 1.0, type = {"Class3", "Vehicle", "Unarmed", "Supply", "Ammo",}, unit = "blitz3_art_ammo"},
 			{priority = 1.0, type = {"Class2", "Armored", "MG",}, unit = "blindado_tipo_bilbao_capturado"},
 			{priority = 1.0, type = {"Class3", "Tank", "Light",}, unit = "panzer1b_nat"},
-			{priority = 1.0, type = {"Class1", "Tank", "Medium",}, unit = "t26_33"},
+			{priority = 1.0, type = {"Class1", "Tank", "Medium",}, unit = "t26_33_nat"},
 			{priority = 1.0, type = {"Class1", "Doctrine", "Tier1", "Infantry", "Squad",}, unit = "doctrine_squad_tercio_1918(ger)"},
 			{priority = 1.0, type = {"Class2", "Doctrine", "Tier1", "Cannon", "Artillery",}, unit = "doctrine_155mm_nacional_1918"},
 			{priority = 1.0, type = {"Class3", "Doctrine", "Tier1", "Cannon", "Artillery",}, unit = "doctrine_150mm_nacional_1918"},

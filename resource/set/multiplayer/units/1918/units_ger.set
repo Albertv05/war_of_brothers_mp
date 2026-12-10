@@ -84,7 +84,7 @@
 	("vehicle" period(1918) cd(180) ci(120) t(light) side(ger) crew(tank_crew:2) g(light1) b(tanks) cw(3) cp(20)
 	cost(280))
 }
-{"t26_33"
+{"t26_33_nat"
 	("vehicle" period(1918) cd(420) ci(240) t(medium) side(ger) crew(tank_crew:3) g(medium1) b(tanks) cw(4) cp(30)
 	cost(480))
 }

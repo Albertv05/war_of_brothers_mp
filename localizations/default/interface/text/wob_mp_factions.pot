@@ -168,7 +168,7 @@ msgctxt "desc/squad/panzer1b_nat"
 msgid "Panzer I"
 msgstr ""
 
-msgctxt "desc/squad/t26_33"
+msgctxt "desc/squad/t26_33_nat"
 msgid "T-26 (captured)"
 msgstr ""
 

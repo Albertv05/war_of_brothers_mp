@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "dt"}
+	{bump "dt_bp"}
+	{specular "dt_sp"}
+	{color "230 230 230 25"}
+	{blend test}
+}

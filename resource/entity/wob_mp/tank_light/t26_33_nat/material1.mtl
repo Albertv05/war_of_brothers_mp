@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "t26_33_nat"}
+	{bump "t26_33_bp"}
+	{specular "t26_33_sp"}
+	{color "230 230 230 20"}
+	{blend test}
+}
