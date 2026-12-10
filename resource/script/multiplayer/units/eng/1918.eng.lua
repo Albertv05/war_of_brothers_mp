@@ -29,6 +29,8 @@ Purchases["1918.eng"] = {
 			{priority = 1.0, type = {"Class3", "Armored", "MG",}, unit = "fai_m"},
 			{priority = 1.0, type = {"Class2", "Armored", "MG",}, unit = "ba6"},
 			{priority = 1.0, type = {"Class1", "Infantry", "Team", "Sniper",}, unit = "single_sniper(eng)"},
+			{priority = 1.0, type = {"Class3", "Cannon", "Artillery",}, unit = "122mm_m1910"},
+			{priority = 1.0, type = {"Class3", "Vehicle", "Unarmed", "Supply", "Ammo",}, unit = "gaz_aaa_supply"},
 		}
 	}
 }

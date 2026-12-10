@@ -117,3 +117,15 @@
 	("vehicle" period(1918) cd(150) ci(90) t(light) side(ger) crew(tank_crew:2) g(light2) b(tanks) cw(2) cp(15)
 	cost(200))
 }
+{"105mm_lefh18"
+	("vehicle" period(1918) cd(300) ci(120) t(cannon) side(ger) crew(artilleryman:4) g(empl10) b(empl) cw(1) cp(14)
+	cost(550))
+}
+{"80mm_sgrw34"
+	("vehicle" period(1918) cd(120) ci(100) t(cannon) side(ger) crew(artilleryman:2) g(empl9) b(empl) cw(1) cp(10)
+	cost(300))
+}
+{"mg34_lafette"
+	("vehicle" period(1918) cd(0) ci(30) t(cannon) side(ger) crew(machinegun_crew:2) g(empl2) b(empl) cw(2) cp(6)
+	cost(110))
+}

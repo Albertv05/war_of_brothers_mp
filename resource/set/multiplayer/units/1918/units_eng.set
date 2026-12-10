@@ -125,3 +125,11 @@
 	("vehicle" period(1918) cd(180) ci(120) t(vehicle light) side(eng) crew(tank_crew:4) g(btr2) b(vehicles) cw(2) cp(10)
 	cost(270))
 }
+{"122mm_m1910"
+	("vehicle" period(1918) cd(300) ci(120) t(cannon) side(eng) crew(artilleryman:4) g(empl9) b(empl) cw(1) cp(14)
+	cost(550))
+}
+{"gaz_aaa_supply"
+	("vehicle" period(1918) cd(60) ci(60) t(vehicle supply) side(eng) crew(artilleryman:1) g(supply1) b(vehicles) cw(1) cp(4)
+	cost(100))
+}

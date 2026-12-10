@@ -30,6 +30,9 @@ Purchases["1918.ger"] = {
 			{priority = 1.0, type = {"Class1", "Tank", "Medium",}, unit = "bt5_nat"},
 			{priority = 1.0, type = {"Class3", "Tank", "Light",}, unit = "ft17_nat"},
 			{priority = 1.0, type = {"Class1", "Infantry", "Team", "Sniper",}, unit = "single_sniper(ger)"},
+			{priority = 1.0, type = {"Class3", "Cannon", "Artillery",}, unit = "105mm_lefh18"},
+			{priority = 1.0, type = {"Class1", "Cannon", "Mortar",}, unit = "80mm_sgrw34"},
+			{priority = 1.0, type = {"Class2", "Cannon", "MG",}, unit = "mg34_lafette"},
 		}
 	}
 }

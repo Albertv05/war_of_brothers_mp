@@ -299,3 +299,23 @@ msgstr "Ejército Nacional"
 msgctxt "mp/lobby/doctrine/latest_ger_doctrine#hint"
 msgid "Units and support of the Nationalist side."
 msgstr "Unidades y apoyos del Bando Nacional."
+
+msgctxt "desc/squad/105mm_lefh18"
+msgid "10.5 cm leFH 18 (Condor Legion)"
+msgstr "Obús leFH 18 de 105 mm (Legión Cóndor)"
+
+msgctxt "desc/squad/80mm_sgrw34"
+msgid "8 cm GrW 34 mortar (Condor Legion)"
+msgstr "Mortero GrW 34 de 81 mm (Legión Cóndor)"
+
+msgctxt "desc/squad/mg34_lafette"
+msgid "MG 34 on tripod (Condor Legion)"
+msgstr "Ametralladora MG 34 con trípode (Legión Cóndor)"
+
+msgctxt "desc/squad/122mm_m1910"
+msgid "122 mm howitzer M1910/30"
+msgstr "Obús de 122 mm M1910/30"
+
+msgctxt "desc/squad/gaz_aaa_supply"
+msgid "GAZ-AA ammunition truck"
+msgstr "Camión de munición GAZ-AA"

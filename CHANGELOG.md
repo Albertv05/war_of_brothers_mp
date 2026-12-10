@@ -9,6 +9,33 @@ Mod complementario para **Call to Arms – Gates of Hell** que añade multijugad
 
 ---
 
+## [0.14] – 2026-12-10 · Más material del juego base
+
+### Añadido
+- **Bando Nacional (Legión Cóndor):**
+  - Obús **leFH 18 de 105 mm** (`105mm_lefh18`).
+  - Mortero **GrW 34 de 81 mm** (`80mm_sgrw34`).
+  - Ametralladora **MG 34 con trípode** (`mg34_lafette`).
+- **República (ayuda soviética):**
+  - Obús **M1910/30 de 122 mm** (`122mm_m1910`).
+  - **Camión de munición GAZ-AA** (`gaz_aaa_supply`): la República no tenía camión de
+    suministro y el Bando Nacional sí (`blitz3_art_ammo`).
+- Las cinco están en la IA de su bando y tienen nombre en inglés y español.
+- **Iconos:** son los del juego base, con la cruz alemana o la hoz y el martillo cambiados
+  por la bandera del bando (rojigualda o tricolor), también en el estado desactivado.
+- Costes y tiempos ajustados a la escala del mod: obuses 550, mortero 300, MG 34 110 y
+  camión de munición 100, como el Opel nacional.
+
+### Descartado
+- **Maxim en afuste alto** (`maxim_stand`): en el juego base es una posición fija que no se
+  puede mover, así que no serviría en multijugador.
+
+### Sin probar
+- Nada de esta versión se ha probado aún en el juego (tripulación, munición, compra por la IA).
+- `mod.info`: versión 0.14.
+
+---
+
 ## [0.13] – 2026-12-06 · Iconos de categoría españoles en la doctrina
 
 ### Corregido
